@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Nureen Faiza Anisha — PhD Candidate in Geography at Oregon State University. Water resources, wetlands, climate adaptation and system dynamics modeling of coupled human–natural systems.">
+<title>Nureen Faiza Anisha — Water, Wetlands &amp; Climate Adaptation</title>
+<meta property="og:title" content="Nureen Faiza Anisha">
+<meta property="og:description" content="PhD Candidate in Geography, Oregon State University. Water resources, wetlands, climate adaptation and system dynamics modeling.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/hero-field.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d6a6c'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='white' text-anchor='middle'%3ENA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f2f5f4;
+  --surface:#ffffff;
+  --surface-2:#e7eeec;
+  --ink:#10222a;
+  --ink-soft:#3b555d;
+  --muted:#6b8288;
+  --line:#d3dedc;
+  --accent:#0d6a6c;
+  --accent-soft:#dbeae7;
+  --gold:#9b6a24;
+  --shadow:0 1px 2px rgba(16,34,42,.05), 0 8px 24px -16px rgba(16,34,42,.35);
+  --display:"Newsreader", "Iowan Old Style", Georgia, serif;
+  --body:"Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#0b1517;
+    --surface:#111f22;
+    --surface-2:#17282c;
+    --ink:#e3ecea;
+    --ink-soft:#b0c3c2;
+    --muted:#88a1a2;
+    --line:#22373a;
+    --accent:#5fb7ad;
+    --accent-soft:#16312f;
+    --gold:#d0a05d;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#0b1517;
+  --surface:#111f22;
+  --surface-2:#17282c;
+  --ink:#e3ecea;
+  --ink-soft:#b0c3c2;
+  --muted:#88a1a2;
+  --line:#22373a;
+  --accent:#5fb7ad;
+  --accent-soft:#16312f;
+  --gold:#d0a05d;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.8);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb, var(--accent) 35%, transparent)}
+a:hover{border-bottom-color:var(--accent)}
+a:focus-visible, button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+h1,h2,h3,h4{font-family:var(--display);font-weight:500;text-wrap:balance;margin:0}
+
+/* ---------- shell ---------- */
+.shell{
+  max-width:1180px;
+  margin:0 auto;
+  padding-inline:20px;
+  padding-block:0;
+  display:grid;
+  grid-template-columns:minmax(0,280px) minmax(0,1fr);
+  gap:56px;
+  align-items:start;
+}
+@media (max-width:900px){
+  .shell{grid-template-columns:1fr;gap:0}
+}
+
+/* ---------- sidebar ---------- */
+.side{
+  position:sticky;
+  top:env(safe-area-inset-top, 0px);
+  padding-block:40px 32px;
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+  max-height:100vh;
+  overflow-y:auto;
+  scrollbar-width:thin;
+}
+@media (max-width:900px){
+  .side{position:static;max-height:none;overflow:visible;padding-block:28px 8px}
+}
+.portrait{
+  width:132px;height:172px;flex-shrink:0;
+  object-fit:cover;
+  border-radius:3px;
+  background:var(--surface-2);
+  box-shadow:var(--shadow);
+}
+.ident h1{font-size:30px;line-height:1.15;letter-spacing:-.01em}
+.ident .role{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--accent);margin-top:10px;line-height:1.6;
+}
+.ident .place{color:var(--muted);font-size:14.5px;margin-top:8px}
+.side nav{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:18px}
+.side nav a{
+  border:0;color:var(--ink-soft);font-size:15px;padding:3px 0;
+  display:flex;align-items:baseline;gap:10px;
+}
+.side nav a .n{font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+.side nav a:hover{color:var(--accent)}
+.side nav a[aria-current="true"]{color:var(--accent);font-weight:600}
+.side-links{display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);padding-top:18px}
+.chip{
+  font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;
+  border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--ink-soft);background:var(--surface);
+}
+a.chip:hover{border-color:var(--accent);color:var(--accent)}
+.cv-btn{
+  display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:3px;
+  padding:11px 18px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+  text-align:center;
+}
+:root[data-theme="dark"] .cv-btn, .cv-btn{color:#f6fbfa}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .cv-btn{color:#06201f}}
+:root[data-theme="dark"] .cv-btn{color:#06201f}
+.cv-btn:hover{opacity:.9}
+
+/* ---------- main ---------- */
+main{padding-block:40px 80px;min-width:0}
+section{padding-block:38px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0;padding-top:0}
+.eyebrow{
+  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:14px;
+}
+h2{font-size:27px;letter-spacing:-.01em;margin-bottom:18px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 15px;max-width:66ch;color:var(--ink-soft)}
+.lede{font-size:21px;line-height:1.55;color:var(--ink);font-family:var(--display);max-width:32ch}
+.hero-figure{
+  margin:0 0 28px;border-radius:4px;overflow:hidden;background:var(--surface-2);
+  box-shadow:var(--shadow);
+}
+.hero-figure img{display:block;width:100%;aspect-ratio:16/7;object-fit:cover}
+figcaption{font-size:13.5px;color:var(--muted);padding:9px 12px;font-family:var(--body)}
+
+/* placeholder image slots */
+.ph{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  background:
+    repeating-linear-gradient(45deg, var(--surface-2) 0 10px, transparent 10px 20px),
+    var(--surface);
+  border:1px dashed var(--line);
+  color:var(--muted);font-family:var(--mono);font-size:11px;letter-spacing:.04em;
+  padding:12px;
+}
+.ph.portrait{width:132px;height:172px}
+.ph.hero{width:100%;aspect-ratio:16/7}
+.ph.square{width:100%;aspect-ratio:4/3;border-radius:3px}
+
+/* image slots: show the placeholder until the real file exists in /images */
+.slot{position:relative;overflow:hidden}
+.slot::before{content:attr(data-label);white-space:pre-line}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
+.slot:has(img){border-style:solid}
+
+/* published mode: hides the banner and every gold "to confirm" note */
+.published .draft-bar,
+.published .tbc{display:none !important}
+
+/* to-be-confirmed marker */
+.tbc{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--gold);border-bottom:1px dashed var(--gold);
+}
+.draft-off .tbc{color:var(--muted);border-bottom-color:transparent}
+
+/* education / timeline lists */
+.stack{display:flex;flex-direction:column;gap:18px}
+.row{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:baseline;
+}
+.row .year{font-family:var(--mono);font-size:12.5px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.row .where{color:var(--muted);font-size:15px;grid-column:1/-1;margin-top:-4px}
+
+/* expertise grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:20px;
+}
+.card h3{font-size:17px;margin-bottom:8px}
+.card p{font-size:15px;margin:0;color:var(--ink-soft)}
+
+/* methods + skills tags */
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px;padding:0;list-style:none}
+.tags li{
+  font-size:13.5px;background:var(--accent-soft);color:var(--ink);
+  border-radius:3px;padding:4px 10px;
+}
+.subhead{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--accent);margin:26px 0 10px;
+}
+.subhead:first-child{margin-top:0}
+
+/* publications */
+.pubs{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:16px}
+.pubs li{
+  padding-left:16px;border-left:2px solid var(--line);font-size:15.5px;color:var(--ink-soft);max-width:70ch;
+}
+.pubs li .t{color:var(--ink)}
+.status{
+  font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 7px;margin-left:6px;
+  white-space:nowrap;
+}
+
+/* talks */
+.talks{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
+.talks li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-items:baseline;font-size:15.5px}
+.talks .venue{grid-column:1;color:var(--muted);font-size:14px}
+.talks .when{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+
+/* experience */
+.job{border-left:2px solid var(--accent-soft);padding-left:18px}
+.job h3{font-size:18px}
+.job .meta{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.job ul{margin:0;padding-left:18px;color:var(--ink-soft);font-size:15.5px}
+.job li{margin-bottom:4px}
+
+/* affiliations */
+.affil{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.affil li{font-size:15.5px;color:var(--ink-soft)}
+.affil .org{color:var(--ink);font-weight:600}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.gallery figure{margin:0}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;display:block}
+.gallery figcaption{padding:7px 0 0;font-size:13px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-bottom:22px}
+.contact-grid div{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:16px}
+.contact-grid .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.contact-grid .v{font-size:15.5px;word-break:break-word}
+
+footer{
+  border-top:1px solid var(--line);padding-block:24px 8px;margin-top:38px;
+  font-size:13.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;
+}
+
+/* draft banner */
+.draft-bar{
+  position:sticky;top:env(safe-area-inset-top, 0px);z-index:20;
+  background:var(--gold);color:#fff;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;
+  padding:8px 16px;
+}
+.draft-bar button{
+  font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;
+  background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.5);
+  border-radius:3px;padding:3px 9px;cursor:pointer;
+}
+.draft-off .draft-bar{display:none}
+
+@media (prefers-reduced-motion: no-preference){
+  a, .card, .chip{transition:color .15s ease, border-color .15s ease, opacity .15s ease}
+}
+</style>
+</head>
+<body>
+
+<div id="site">
+
+<div class="draft-bar" id="draftBar">
+  <span>Draft preview — items in gold still need confirming. Set DRAFT = false at the bottom of index.html to hide this.</span>
+  <button type="button" id="draftToggle">Hide markers</button>
+</div>
+
+<div class="shell">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="side">
+    <!-- Upload your photo as images/profile.jpg and it appears here automatically -->
+    <div class="ph portrait slot" data-label="images/profile.jpg&#10;(formal portrait)">
+      <img src="images/profile.jpg" alt="Nureen Faiza Anisha" onerror="this.remove()">
+    </div>
+
+    <div class="ident">
+      <h1>Nureen Faiza Anisha</h1>
+      <div class="role">PhD Candidate in Geography<br>Oregon State University</div>
+      <div class="place">Philomath / Corvallis, Oregon, USA</div>
+    </div>
+
+    <nav aria-label="Sections">
+      <a href="#about"><span class="n">01</span> About</a>
+      <a href="#research"><span class="n">02</span> Dissertation</a>
+      <a href="#expertise"><span class="n">03</span> Expertise</a>
+      <a href="#publications"><span class="n">04</span> Publications</a>
+      <a href="#talks"><span class="n">05</span> Talks &amp; Presentations</a>
+      <a href="#awards"><span class="n">06</span> Awards</a>
+      <a href="#experience"><span class="n">07</span> Experience</a>
+      <a href="#skills"><span class="n">08</span> Skills</a>
+      <a href="#affiliations"><span class="n">09</span> Affiliations</a>
+      <a href="#gallery"><span class="n">10</span> Field &amp; Gallery</a>
+      <a href="#contact"><span class="n">11</span> Contact</a>
+    </nav>
+
+    <div class="side-links">
+      <a class="chip" href="https://www.linkedin.com/in/nureen-faiza-anisha-2b6716a1/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="chip" href="#contact">Email</a>
+      <span class="chip tbc">Scholar — add URL</span>
+      <span class="chip tbc">ORCID — add URL</span>
+    </div>
+
+    <a class="cv-btn" href="assets/Nureen-Faiza-Anisha-CV.pdf">Download full CV</a>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <figure class="hero-figure">
+        <!-- Upload images/hero-field.jpg and it appears here automatically -->
+        <div class="ph hero slot" data-label="images/hero-field.jpg&#10;(portrait in the flooded landscape)">
+          <img src="images/hero-field.jpg" alt="Fieldwork in a flooded haor landscape" onerror="this.remove()">
+        </div>
+        <figcaption>Fieldwork in the haor wetlands, Bangladesh. <span class="tbc">confirm caption &amp; location</span></figcaption>
+      </figure>
+
+      <p class="lede">I study how water, ecosystems, climate, and communities interact.</p>
+      <p>Using system dynamics modeling, geospatial analysis, and stakeholder-engaged research, I develop practical insights for managing complex environmental systems.</p>
+      <p>I am an environmental scientist and water-resources researcher specializing in coupled human–natural systems, integrated water-resources management, wetlands, and climate adaptation. My work combines system dynamics modeling, geospatial and large-dataset analysis, and stakeholder-engaged research to understand environmental change at basin, watershed, wetland, and landscape scales. I am particularly interested in how water systems interact with climate change, carbon dynamics, gender, institutions, and community livelihoods. My experience spans academic research, international organizations, interdisciplinary collaboration, and community-level engagement.</p>
+
+      <div class="subhead">Education</div>
+      <div class="stack">
+        <div class="row">
+          <div><strong>PhD, Geography</strong></div>
+          <div class="year">Expected <span class="tbc">year</span></div>
+          <div class="where">Oregon State University</div>
+        </div>
+        <div class="row">
+          <div><strong><span class="tbc">Graduate degree — confirm exact title &amp; field</span></strong></div>
+          <div class="year"><span class="tbc">year</span></div>
+          <div class="where">Oregon State University</div>
+        </div>
+        <div class="row">
+          <div><strong>Master's, Water Resources Engineering <span class="tbc">confirm wording</span></strong></div>
+          <div class="year"><span class="tbc">year</span></div>
+          <div class="where">Bangladesh University of Engineering and Technology</div>
+        </div>
+        <div class="row">
+          <div><strong>Bachelor's, Environmental Science <span class="tbc">confirm wording</span></strong></div>
+          <div class="year"><span class="tbc">year</span></div>
+          <div class="where">Independent University, Bangladesh</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research">
+      <div class="eyebrow">Dissertation</div>
+      <h2>System dynamics analysis of a coupled human–natural wetland system</h2>
+      <p>My doctoral research examines the interactions among hydrological change, wetland ecosystems, land use, carbon dynamics, institutions, and community livelihoods in Tanguar Haor, Bangladesh. I use a coupled human–natural systems framework to investigate how environmental and socioeconomic processes influence one another over time. The research is designed to support more integrated, equitable, and adaptive approaches to wetland and water-resource management.</p>
+      <p><strong>Advisor:</strong> <span class="tbc">add advisor's full name and title</span></p>
+
+      <div class="subhead">Modeling</div>
+      <ul class="tags">
+        <li>System dynamics modeling</li><li>Vensim</li><li>Causal-loop diagrams</li>
+        <li>Stock-and-flow models</li><li>Scenario &amp; policy analysis</li>
+      </ul>
+      <div class="subhead">Spatial &amp; data</div>
+      <ul class="tags">
+        <li>Geographic information systems</li><li>Land-use / land-cover analysis</li>
+        <li>Remote sensing</li><li>Large environmental &amp; socioeconomic datasets</li>
+      </ul>
+      <div class="subhead">Qualitative &amp; engaged</div>
+      <ul class="tags">
+        <li>Stakeholder engagement</li><li>Community-level &amp; participatory research</li>
+        <li>Literature &amp; document analysis</li><li>Interdisciplinary synthesis</li>
+      </ul>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section id="expertise">
+      <div class="eyebrow">Areas of work</div>
+      <h2>Expertise</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Water resources</h3>
+          <p>Integrated water-resources management; basin- and watershed-scale analysis; water accessibility; water governance; transboundary water; socio-hydrology; environmental policy.</p>
+        </div>
+        <div class="card">
+          <h3>Wetlands &amp; carbon</h3>
+          <p>Wetland management; haor ecosystems; wetland carbon dynamics; land-use and land-cover change; ecosystem services; nature-based solutions; conservation.</p>
+        </div>
+        <div class="card">
+          <h3>Climate adaptation</h3>
+          <p>Climate–water interactions; vulnerability; adaptation planning; resilience; nationally determined contributions; environmental justice; climate policy.</p>
+        </div>
+        <div class="card">
+          <h3>Gender &amp; communities</h3>
+          <p>Gender dimensions of climate and water impacts; community vulnerability; water access; stakeholder engagement; grassroots collaboration; participatory research.</p>
+        </div>
+        <div class="card">
+          <h3>Systems modeling</h3>
+          <p>System dynamics; coupled human–natural systems; causal-loop analysis; stock-and-flow models; feedback analysis; scenario development; policy simulation.</p>
+        </div>
+        <div class="card">
+          <h3>Landscape &amp; forestry</h3>
+          <p>Landscape-scale environmental change; forestry-related systems; invasive species; coastal and terrestrial ecosystems; geospatial environmental analysis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+      <div class="eyebrow">Peer-reviewed articles, chapters and reports</div>
+      <h2>Publications</h2>
+      <p><span class="tbc">Copy each entry verbatim from your newest CV — title, author order, year, DOI.</span> The format below is Anisha, N. F., Co-author, A., &amp; Co-author, B. (Year). “Title.” <em>Journal</em>, volume(issue), pages. DOI.</p>
+
+      <div class="subhead">Peer-reviewed journal articles</div>
+      <ul class="pubs">
+        <li><span class="t">Anisha, N. F., et al. (<span class="tbc">year</span>). “<span class="tbc">full title</span>.”</span> <em>Scientific Reports</em>. <span class="tbc">volume, pages, DOI</span></li>
+        <li><span class="t">Anisha, N. F., et al. (<span class="tbc">year</span>). “<span class="tbc">full title</span>.”</span> <span class="tbc">ASCE journal / proceedings — confirm venue</span></li>
+      </ul>
+
+      <div class="subhead">Book chapters</div>
+      <ul class="pubs">
+        <li><span class="t">Anisha, N. F., et al. (<span class="tbc">year</span>). “<span class="tbc">chapter title</span>.”</span> In <em><span class="tbc">book title</span></em>. Elsevier. <span class="tbc">pages, DOI</span></li>
+      </ul>
+
+      <div class="subhead">Technical &amp; policy reports</div>
+      <ul class="pubs">
+        <li><span class="t">“<span class="tbc">report title</span>.”</span> Stockholm International Water Institute, <span class="tbc">year</span>. <span class="tbc">link</span></li>
+        <li><span class="t">“<span class="tbc">report title</span>.”</span> GIZ, <span class="tbc">year</span>. <span class="tbc">link</span></li>
+      </ul>
+
+      <div class="subhead">Under review &amp; in preparation</div>
+      <ul class="pubs">
+        <li><span class="t">“<span class="tbc">manuscript title</span>.”</span> <span class="tbc">target journal</span> <span class="status">Under review</span></li>
+        <li><span class="t">“<span class="tbc">manuscript title</span>.”</span> <span class="status">In preparation</span></li>
+      </ul>
+    </section>
+
+    <!-- TALKS -->
+    <section id="talks">
+      <div class="eyebrow">Conferences, panels and invited sessions</div>
+      <h2>Talks &amp; presentations</h2>
+
+      <div class="subhead">Invited and panel talks</div>
+      <ul class="talks">
+        <li><span><span class="tbc">exact talk title</span></span><span class="when"><span class="tbc">month year</span></span>
+          <span class="venue">COP27, Sharm el-Sheikh, Egypt</span></li>
+        <li><span><span class="tbc">exact talk title</span></span><span class="when"><span class="tbc">month year</span></span>
+          <span class="venue">UNFCCC Bonn Climate Change Conference, Bonn, Germany</span></li>
+        <li><span><span class="tbc">exact talk title</span></span><span class="when"><span class="tbc">month year</span></span>
+          <span class="venue">World Water Week, Stockholm</span></li>
+      </ul>
+
+      <div class="subhead">Academic presentations</div>
+      <ul class="talks">
+        <li><span><span class="tbc">presentation title</span></span><span class="when"><span class="tbc">date</span></span>
+          <span class="venue"><span class="tbc">conference, location</span></span></li>
+        <li><span><span class="tbc">presentation title</span></span><span class="when"><span class="tbc">date</span></span>
+          <span class="venue"><span class="tbc">conference, location</span></span></li>
+      </ul>
+
+      <div class="subhead">Panels and expert engagements</div>
+      <ul class="talks">
+        <li><span>Panel expert — <span class="tbc">panel title</span></span><span class="when"><span class="tbc">date</span></span>
+          <span class="venue"><span class="tbc">organizer / event</span></span></li>
+        <li><span>Moderator — <span class="tbc">session title</span></span><span class="when"><span class="tbc">date</span></span>
+          <span class="venue"><span class="tbc">organizer / event</span></span></li>
+      </ul>
+    </section>
+
+    <!-- AWARDS -->
+    <section id="awards">
+      <div class="eyebrow">Recognition</div>
+      <h2>Awards &amp; fellowships</h2>
+      <div class="stack">
+        <div class="row">
+          <div><strong>American Association of University Women</strong> — <span class="tbc">official award name</span></div>
+          <div class="year"><span class="tbc">year</span></div>
+        </div>
+        <div class="row">
+          <div><strong>The Asia Foundation</strong> — <span class="tbc">official award name</span></div>
+          <div class="year"><span class="tbc">year</span></div>
+        </div>
+        <div class="row">
+          <div><strong>Society of Wetland Scientists</strong> — research / student grant <span class="tbc">confirm</span></div>
+          <div class="year"><span class="tbc">year</span></div>
+        </div>
+        <div class="row">
+          <div><strong>Project Management Institute, South Asia</strong> — <span class="tbc">official award name</span></div>
+          <div class="year"><span class="tbc">year</span></div>
+        </div>
+        <div class="row">
+          <div><strong>Oregon State University</strong> — <span class="tbc">scholarships / awards</span></div>
+          <div class="year"><span class="tbc">year</span></div>
+        </div>
+        <div class="row">
+          <div><strong>Conference travel and research grants</strong> <span class="tbc">list or remove</span></div>
+          <div class="year"><span class="tbc">year</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="eyebrow">Research, policy and outreach</div>
+      <h2>Experience</h2>
+      <div class="stack" style="gap:26px">
+
+        <div class="job">
+          <h3>Oregon State University</h3>
+          <div class="meta">Graduate Researcher / PhD Candidate · <span class="tbc">dates</span></div>
+          <ul>
+            <li>Conduct interdisciplinary research on coupled human–natural wetland systems.</li>
+            <li>Develop system dynamics models and environmental scenarios using Vensim.</li>
+            <li>Analyze spatial, environmental, social, and land-use datasets.</li>
+            <li>Integrate stakeholder knowledge with quantitative and systems-based research.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Oregon Sea Grant</h3>
+          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <ul>
+            <li>Supported invasive-species research, outreach, and public education.</li>
+            <li>Contributed to the “Don't Pack a Pest” and related invasive-species programming.</li>
+            <li>Collaborated with researchers, agencies, stakeholders, and community audiences.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Stockholm International Water Institute</h3>
+          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <ul>
+            <li>Contributed to international water-policy and integrated water-resources initiatives.</li>
+            <li>Worked across organizational and disciplinary boundaries on complex water challenges.</li>
+            <li>Supported research, writing, coordination, and stakeholder engagement.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Alliance for Global Water Adaptation</h3>
+          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <ul>
+            <li>Contributed to climate-adaptation and water-resilience initiatives.</li>
+            <li>Supported research, knowledge products, project coordination, and international engagement.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>BRAC Centre for Climate Change and Environmental Research (C3ER)</h3>
+          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <ul>
+            <li>Conducted research on climate change, water, vulnerability, and adaptation.</li>
+            <li>Worked with communities and stakeholders to understand local environmental challenges.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Daahuk</h3>
+          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <ul>
+            <li><span class="tbc">add two or three outcome-focused bullets: work, collaborators, results</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="eyebrow">Methods, tools and languages</div>
+      <h2>Skills</h2>
+
+      <div class="subhead">Research &amp; analysis</div>
+      <ul class="tags">
+        <li>System dynamics modeling</li><li>Coupled human–natural systems analysis</li>
+        <li>Qualitative &amp; quantitative research</li><li>Scenario and policy analysis</li>
+        <li>Large-dataset management</li><li>Literature reviews</li>
+        <li>Technical &amp; policy writing</li><li>Stakeholder analysis</li>
+        <li>Participatory and community-based research</li><li>Project management</li>
+      </ul>
+
+      <div class="subhead">Software &amp; tools</div>
+      <ul class="tags">
+        <li>Vensim</li><li>Geographic information systems</li>
+        <li>Remote sensing &amp; land-cover analysis</li><li>Microsoft Excel</li>
+        <li class="tbc" style="background:none;padding-left:0">statistical tools — name R / Python / SPSS / Stata</li>
+        <li class="tbc" style="background:none;padding-left:0">reference manager — Zotero / EndNote / Mendeley</li>
+      </ul>
+
+      <div class="subhead">Subject expertise</div>
+      <ul class="tags">
+        <li>Integrated water-resources management</li><li>Basin &amp; watershed management</li>
+        <li>Wetland ecosystems</li><li>Climate adaptation</li><li>Wetland carbon dynamics</li>
+        <li>Water accessibility</li><li>Gender, climate and water</li><li>Environmental policy</li>
+        <li>Invasive species</li><li>Landscape-scale environmental change</li>
+      </ul>
+
+      <div class="subhead">Languages</div>
+      <ul class="tags">
+        <li>Bengali — native</li><li>English — professional / advanced</li>
+        <li class="tbc" style="background:none;padding-left:0">add any others</li>
+      </ul>
+    </section>
+
+    <!-- AFFILIATIONS -->
+    <section id="affiliations">
+      <div class="eyebrow">Institutions and networks</div>
+      <h2>Groups &amp; affiliations</h2>
+      <ul class="affil">
+        <li><span class="org">Oregon State University</span> — doctoral research and interdisciplinary environmental scholarship.</li>
+        <li><span class="org">Oregon Sea Grant</span> — invasive-species outreach and environmental programming.</li>
+        <li><span class="org">Stockholm International Water Institute (SIWI)</span> — water policy and international water-resources work.</li>
+        <li><span class="org">Alliance for Global Water Adaptation (AGWA)</span> — climate-resilient water management and adaptation.</li>
+        <li><span class="org">BRAC Centre for Climate Change and Environmental Research (C3ER)</span> — climate and environmental research.</li>
+        <li><span class="org">Society of Wetland Scientists</span> — wetland research and professional engagement.</li>
+        <li><span class="org">Daahuk</span> — <span class="tbc">role; current or former</span></li>
+        <li><span class="org">City of Corvallis</span> — <span class="tbc">confirm official board or commission name</span></li>
+      </ul>
+      <p style="margin-top:16px;font-size:14.5px"><span class="tbc">Before linking, confirm membership status and link the organization's official page for your role rather than its homepage. Label former affiliations clearly.</span></p>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="eyebrow">Field, community and professional work</div>
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <figure>
+          <div class="ph square slot" data-label="images/gallery-1.jpg"><img src="images/gallery-1.jpg" alt="Leadership or workshop engagement" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Leadership, workshop or professional engagement. <span class="tbc">caption</span></figcaption>
+        </figure>
+        <figure>
+          <div class="ph square slot" data-label="images/gallery-2.jpg"><img src="images/gallery-2.jpg" alt="Environmental fieldwork" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Environmental fieldwork. <span class="tbc">caption</span></figcaption>
+        </figure>
+        <figure>
+          <div class="ph square slot" data-label="images/gallery-3.jpg"><img src="images/gallery-3.jpg" alt="Water and community field context" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Water, community and field context. <span class="tbc">caption</span></figcaption>
+        </figure>
+        <figure>
+          <div class="ph square slot" data-label="images/gallery-4.jpg"><img src="images/gallery-4.jpg" alt="Environmental portrait" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Environmental portrait. <span class="tbc">caption</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="eyebrow">Get in touch</div>
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <div class="k">Email</div>
+          <div class="v"><a id="emailLink" href="#">add preferred professional email</a></div>
+        </div>
+        <div>
+          <div class="k">LinkedIn</div>
+          <div class="v"><a href="https://www.linkedin.com/in/nureen-faiza-anisha-2b6716a1/" target="_blank" rel="noopener">nureen-faiza-anisha</a></div>
+        </div>
+        <div>
+          <div class="k">Google Scholar</div>
+          <div class="v tbc">add profile URL</div>
+        </div>
+        <div>
+          <div class="k">ORCID</div>
+          <div class="v tbc">add ORCID URL</div>
+        </div>
+        <div>
+          <div class="k">Department</div>
+          <div class="v">Geography, College of Earth, Ocean, and Atmospheric Sciences <span class="tbc">confirm program name</span>, Oregon State University</div>
+        </div>
+        <div>
+          <div class="k">Based in</div>
+          <div class="v">Philomath / Corvallis, Oregon, USA</div>
+        </div>
+      </div>
+      <a class="cv-btn" href="assets/Nureen-Faiza-Anisha-CV.pdf">Download full CV</a>
+    </section>
+
+    <footer>
+      <span>© <span id="yr">2026</span> Nureen Faiza Anisha</span>
+      <span>Last updated <span class="tbc">month year</span></span>
+    </footer>
+
+  </main>
+</div>
+</div>
+
+<script>
+/* ============================================================
+   SETTINGS — the only two lines you normally need to change
+   ============================================================ */
+var DRAFT = true;                 // set to false when every gold note is filled in
+var EMAIL = "";                   // e.g. "anishan@oregonstate.edu"
+
+(function(){
+  var site = document.getElementById('site');
+
+  // Published mode hides the banner and gold notes.
+  // Add ?draft to the address (…github.io/?draft) to preview the notes again.
+  var forceDraft = /[?&]draft\b/.test(location.search);
+  if (!DRAFT && !forceDraft) site.classList.add('published');
+
+  var btn = document.getElementById('draftToggle');
+  if (btn) {
+    btn.addEventListener('click', function(){
+      var off = site.classList.toggle('draft-off');
+      btn.textContent = off ? 'Show markers' : 'Hide markers';
+    });
+  }
+
+  if (EMAIL) {
+    var e = document.getElementById('emailLink');
+    if (e) { e.href = 'mailto:' + EMAIL; e.textContent = EMAIL; }
+    var chip = document.querySelector('.side-links a[href="#contact"]');
+    if (chip) chip.href = 'mailto:' + EMAIL;
+  }
+  var yr = document.getElementById('yr');
+  if (yr) yr.textContent = new Date().getFullYear();
+
+  // highlight the section currently in view in the sidebar nav
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side nav a'));
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var a = map[e.target.id];
+        if (!a) return;
+        if (e.isIntersecting) {
+          links.forEach(function(l){ l.removeAttribute('aria-current'); });
+          a.setAttribute('aria-current','true');
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    Object.keys(map).forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) obs.observe(el);
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
