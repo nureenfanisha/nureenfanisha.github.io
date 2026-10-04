@@ -6,7 +6,7 @@
 <meta name="description" content="Nureen Faiza Anisha — PhD Candidate in Geography at Oregon State University. Water resources, wetlands, climate adaptation and system dynamics modeling of coupled human–natural systems.">
 <title>Nureen Faiza Anisha — Water, Wetlands &amp; Climate Adaptation</title>
 <meta property="og:title" content="Nureen Faiza Anisha">
-<meta property="og:description" content="PhD Candidate in Geography, Oregon State University. Water resources, wetlands, climate adaptation and system dynamics modeling.">
+<meta property="og:description" content="PhD Candidate in Environmental Sciences, Oregon State University. Water resources, freshwater wetlands, climate adaptation and mitigation, and system dynamics modeling.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/hero-field.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d6a6c'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='white' text-anchor='middle'%3ENA%3C/text%3E%3C/svg%3E">
@@ -210,6 +210,46 @@ figcaption{font-size:13.5px;color:var(--muted);padding:9px 12px;font-family:var(
 .card h3{font-size:17px;margin-bottom:8px}
 .card p{font-size:15px;margin:0;color:var(--ink-soft)}
 
+/* clickable expertise cards */
+.xp{position:relative;display:flex;flex-direction:column;transition:border-color .15s, transform .15s, box-shadow .15s}
+.xp p{flex:1}
+.xp:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 6px 18px rgba(16,34,42,.07)}
+.xp-open{
+  align-self:flex-start;margin-top:14px;padding:0;border:0;background:none;cursor:pointer;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+}
+.xp-open::after{content:"";position:absolute;inset:0;border-radius:4px}  /* whole card is clickable */
+.xp-open span{display:inline-block;transition:transform .15s}
+.xp:hover .xp-open span{transform:translateX(3px)}
+
+.xp-dialog{
+  width:min(640px, calc(100vw - 32px));max-height:min(86vh, 760px);padding:0;
+  border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);
+  box-shadow:0 24px 60px rgba(0,0,0,.25);
+}
+.xp-dialog::backdrop{background:rgba(11,21,23,.55)}
+.xp-dialog[open]{animation:xp-in .18s ease-out}
+@keyframes xp-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.xp-head{
+  position:sticky;top:0;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;
+  padding:22px 26px 14px;background:var(--surface);border-bottom:1px solid var(--line);
+}
+.xp-head .eyebrow{margin-bottom:4px}
+.xp-head h3{font-size:24px;margin:0}
+.xp-close{
+  flex-shrink:0;width:34px;height:34px;border:1px solid var(--line);border-radius:999px;
+  background:var(--surface);color:var(--ink-soft);font-size:20px;line-height:1;cursor:pointer;
+}
+.xp-close:hover{border-color:var(--accent);color:var(--accent)}
+.xp-body{padding:18px 26px 26px;overflow-y:auto}
+.xp-body h4{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.xp-lede{font-size:16.5px;line-height:1.65;margin:0}
+.xp-tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.xp-tags li{font-size:13.5px;padding:4px 11px;border-radius:999px;background:var(--accent-soft);color:var(--ink)}
+.xp-list{margin:0;padding-left:18px}
+.xp-list li{margin-bottom:6px;font-size:15px;color:var(--ink-soft)}
+@media (prefers-reduced-motion: reduce){.xp,.xp-open span,.xp-dialog[open]{transition:none;animation:none}}
+
 /* methods + skills tags */
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px;padding:0;list-style:none}
 .tags li{
@@ -308,7 +348,7 @@ footer{
 
     <div class="ident">
       <h1>Nureen Faiza Anisha</h1>
-      <div class="role">PhD Candidate in Geography<br>Oregon State University</div>
+      <div class="role">PhD Candidate<br>Environmental Sciences<br>Oregon State University</div>
       <div class="place">Philomath / Corvallis, Oregon, USA</div>
     </div>
 
@@ -321,7 +361,7 @@ footer{
       <a href="#awards"><span class="n">06</span> Awards</a>
       <a href="#experience"><span class="n">07</span> Experience</a>
       <a href="#skills"><span class="n">08</span> Skills</a>
-      <a href="#affiliations"><span class="n">09</span> Affiliations</a>
+      <a href="#affiliations"><span class="n">09</span> Service &amp; Affiliations</a>
       <a href="#gallery"><span class="n">10</span> Field &amp; Gallery</a>
       <a href="#contact"><span class="n">11</span> Contact</a>
     </nav>
@@ -356,24 +396,24 @@ footer{
       <div class="subhead">Education</div>
       <div class="stack">
         <div class="row">
-          <div><strong>PhD, Geography</strong></div>
-          <div class="year">Expected <span class="tbc">year</span></div>
+          <div><strong>PhD, Environmental Sciences — Water Resources concentration, minor in Geography</strong></div>
+          <div class="year">2019–<span class="tbc">2025? confirm completion or expected date</span></div>
           <div class="where">Oregon State University</div>
         </div>
         <div class="row">
-          <div><strong><span class="tbc">Graduate degree — confirm exact title &amp; field</span></strong></div>
-          <div class="year"><span class="tbc">year</span></div>
+          <div><strong>MS, Environmental Sciences (Water Resources)</strong></div>
+          <div class="year">2018–2019</div>
           <div class="where">Oregon State University</div>
         </div>
         <div class="row">
-          <div><strong>Master's, Water Resources Engineering <span class="tbc">confirm wording</span></strong></div>
-          <div class="year"><span class="tbc">year</span></div>
-          <div class="where">Bangladesh University of Engineering and Technology</div>
+          <div><strong>MSc, Climate Change and Development</strong></div>
+          <div class="year">2016–2017</div>
+          <div class="where">Independent University, Bangladesh · Dean’s List, highest GPA in class</div>
         </div>
         <div class="row">
-          <div><strong>Bachelor's, Environmental Science <span class="tbc">confirm wording</span></strong></div>
-          <div class="year"><span class="tbc">year</span></div>
-          <div class="where">Independent University, Bangladesh</div>
+          <div><strong>BSc, Water Resources Engineering</strong></div>
+          <div class="year">2010–2015</div>
+          <div class="where">Bangladesh University of Engineering and Technology (BUET)</div>
         </div>
       </div>
     </section>
@@ -381,9 +421,9 @@ footer{
     <!-- RESEARCH -->
     <section id="research">
       <div class="eyebrow">Dissertation</div>
-      <h2>System dynamics analysis of a coupled human–natural wetland system</h2>
+      <h2>Understanding the system dynamics of Tanguar Wetland, northeast Bangladesh</h2>
       <p>My doctoral research examines the interactions among hydrological change, wetland ecosystems, land use, carbon dynamics, institutions, and community livelihoods in Tanguar Haor, Bangladesh. I use a coupled human–natural systems framework to investigate how environmental and socioeconomic processes influence one another over time. The research is designed to support more integrated, equitable, and adaptive approaches to wetland and water-resource management.</p>
-      <p><strong>Advisor:</strong> <span class="tbc">add advisor's full name and title</span></p>
+      <p><strong>Advisor:</strong> Dr. Carolyn Fonyo, Director, Environmental Science Graduate Program, Oregon State University<br><strong>Support:</strong> Society of Wetland Scientists Research Grant; Evans Family Fellowship in Humanitarian Engineering; The Asia Foundation Changemakers Development Grant</p>
 
       <div class="subhead">Modeling</div>
       <ul class="tags">
@@ -406,61 +446,177 @@ footer{
     <section id="expertise">
       <div class="eyebrow">Areas of work</div>
       <h2>Expertise</h2>
+      <!-- Click any card to open its details. To edit a pop-up, change the
+           <div class="xp-detail"> inside that card. -->
       <div class="grid">
-        <div class="card">
-          <h3>Water resources</h3>
-          <p>Integrated water-resources management; basin- and watershed-scale analysis; water accessibility; water governance; transboundary water; socio-hydrology; environmental policy.</p>
-        </div>
-        <div class="card">
-          <h3>Wetlands &amp; carbon</h3>
-          <p>Wetland management; haor ecosystems; wetland carbon dynamics; land-use and land-cover change; ecosystem services; nature-based solutions; conservation.</p>
-        </div>
-        <div class="card">
-          <h3>Climate adaptation</h3>
-          <p>Climate–water interactions; vulnerability; adaptation planning; resilience; nationally determined contributions; environmental justice; climate policy.</p>
-        </div>
-        <div class="card">
-          <h3>Gender &amp; communities</h3>
-          <p>Gender dimensions of climate and water impacts; community vulnerability; water access; stakeholder engagement; grassroots collaboration; participatory research.</p>
-        </div>
-        <div class="card">
-          <h3>Systems modeling</h3>
-          <p>System dynamics; coupled human–natural systems; causal-loop analysis; stock-and-flow models; feedback analysis; scenario development; policy simulation.</p>
-        </div>
-        <div class="card">
-          <h3>Landscape &amp; forestry</h3>
-          <p>Landscape-scale environmental change; forestry-related systems; invasive species; coastal and terrestrial ecosystems; geospatial environmental analysis.</p>
-        </div>
+        <article class="card xp" id="xp-water">
+          <h3>Water resources &amp; river basins</h3>
+          <p>Integrated water-resources management; watershed and river-basin management; surface-water quality; river morphology; drinking-water access; source-to-sea approaches.</p>
+          <button type="button" class="xp-open" aria-haspopup="dialog">View details <span aria-hidden="true">→</span></button>
+          <div class="xp-detail" hidden>
+            <p class="xp-lede">I trained as a water-resources engineer and have worked on rivers, watersheds and water access across South Asia, from surface-water quality in Bangladesh’s major rivers to water security for communities in the Karnali–Ganges basin.</p>
+            <h4>Topics</h4>
+            <ul class="xp-tags"><li>Integrated water-resources management</li><li>Watershed and river-basin management</li><li>Surface-water quality</li><li>River morphology</li><li>Drinking-water access</li><li>Source-to-sea approaches</li></ul>
+            <h4>Projects &amp; experience</h4>
+            <ul class="xp-list">
+              <li><strong>Advancing Water Security of Marginalized Communities, Karnali–Ganges Basin</strong> (Nepal, India, Bangladesh) — Research Associate, BRAC University C3ER with WaterAid Bangladesh; funded by The Asia Foundation, 2016</li>
+              <li><strong>The Value of the Source-to-Sea Approach in National Climate Adaptation and Mitigation Planning</strong> — Lead researcher, Stockholm International Water Institute, 2019</li>
+              <li><strong>Climate change impacts on river morphology and water quality</strong> — Research Associate, BRAC University C3ER, 2016–2017</li>
+              <li><strong>Effects of Climate Change on River Morphology of Bangladesh</strong> — Research assistant, 2014</li>
+            </ul>
+            <h4>Related publications &amp; talks</h4>
+            <ul class="xp-list">
+              <li>Anisha &amp; Yunus (2015). Climatic, hydrologic and surface-water quality parameters in the Jamuna River. ASCE.</li>
+              <li>Anisha, Hauque &amp; Yunus (2015). Climatic and hydrological parameters and surface-water quality in the Buriganga River. <em>Global Science and Technology Journal</em>.</li>
+              <li>Anisha &amp; Sharif (2017). Climate change and rapid urban development on a peripheral river: the Halda River, Chittagong. IAUP Triennial Conference.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card xp" id="xp-wetlands">
+          <h3>Wetlands &amp; nature-based solutions</h3>
+          <p>Freshwater and riparian wetlands; haor ecosystems; wetland valuation; ecosystem services; nature-based solution design; wetland conservation.</p>
+          <button type="button" class="xp-open" aria-haspopup="dialog">View details <span aria-hidden="true">→</span></button>
+          <div class="xp-detail" hidden>
+            <p class="xp-lede">Freshwater wetlands are the center of my research, from the Tanguar haor in northeast Bangladesh to international work on valuing wetlands and putting nature-based solutions into practice.</p>
+            <h4>Topics</h4>
+            <ul class="xp-tags"><li>Freshwater and riparian wetlands</li><li>Haor ecosystems</li><li>Wetland valuation</li><li>Ecosystem services</li><li>Nature-based solution design</li><li>Wetland conservation</li></ul>
+            <h4>Projects &amp; experience</h4>
+            <ul class="xp-list">
+              <li><strong>PhD dissertation: system dynamics of Tanguar Wetland</strong> — Oregon State University, supported by a Society of Wetland Scientists Research Grant</li>
+              <li><strong>Valuing Wetlands: An Untapped Resource for Achieving a 1.5 Degree Future</strong> — Lead researcher and author, for GIZ’s Sector Program for Sustainable Water Policy, 2019</li>
+              <li><strong>Nature-based Solutions in Water</strong> — Coordinator, Scientific Programme Committee, World Water Week (SIWI), 2020–2021</li>
+              <li><strong>Short-term Technical Advisor</strong> — National Wetland Trust, New Zealand, 2021</li>
+            </ul>
+            <h4>Related publications &amp; talks</h4>
+            <ul class="xp-list">
+              <li>Mauroner, Anisha, et al. (2021). Operationalizing NBS in low- and middle-income countries. In <em>Nature-Based Solutions and Water Security</em>. Elsevier.</li>
+              <li>Anisha, Mauroner, et al. <em>Valuing Wetlands: An Untapped Resource for Achieving Climate and Biodiversity Goals.</em> AGWA &amp; Wetlands International.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card xp" id="xp-mitigation">
+          <h3>Freshwater &amp; climate mitigation</h3>
+          <p>Greenhouse-gas emissions from freshwater systems; wetland and river carbon; net-zero pathways; mitigation–adaptation synergies; Paris Agreement targets.</p>
+          <button type="button" class="xp-open" aria-haspopup="dialog">View details <span aria-hidden="true">→</span></button>
+          <div class="xp-detail" hidden>
+            <p class="xp-lede">I led research on how freshwater systems both emit and store greenhouse gases, and what that means for countries’ net-zero plans. This work has taken me to the UN climate conferences and World Water Week.</p>
+            <h4>Topics</h4>
+            <ul class="xp-tags"><li>Greenhouse-gas emissions from freshwater systems</li><li>Wetland and river carbon</li><li>Net-zero pathways</li><li>Mitigation–adaptation synergies</li><li>Paris Agreement targets</li></ul>
+            <h4>Projects &amp; experience</h4>
+            <ul class="xp-list">
+              <li><strong>The essential drop to Net-Zero: Unpacking freshwater’s role in climate change mitigation</strong> — Lead researcher and author of the mitigation chapter, Stockholm International Water Institute, 2022–2023</li>
+              <li><strong>Greenhouse-gas emissions from freshwater systems</strong> — Consultant, SIWI: led research with international experts and developed net-zero guidance for policymakers, 2020–2023</li>
+              <li><strong>Synergies between adaptation and mitigation</strong> — Coordinated World Water Week seminar sessions, 2020 and 2021</li>
+            </ul>
+            <h4>Related publications &amp; talks</h4>
+            <ul class="xp-list">
+              <li>Anisha, et al. (2022). Mitigation measures in freshwater ecosystems. In <em>The essential drop to Net-Zero</em>. SIWI.</li>
+              <li>Keynote: Rivers’ Role in Climate Change — World Water Week, Aug 2022</li>
+              <li>Panelist: global launch of <em>Unpacking freshwater’s role in climate change mitigation</em> — UNFCCC SB56, Bonn, Jun 2022</li>
+              <li>Speaker: State of the Science: Water and Climate Mitigation — US Water Alliance, Aug 2022</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card xp" id="xp-climate">
+          <h3>Climate adaptation &amp; risk</h3>
+          <p>Climate impact and vulnerability assessment; adaptation planning; NDCs and NAPs; climate-resilient water management; adaptation project design; climate finance.</p>
+          <button type="button" class="xp-open" aria-haspopup="dialog">View details <span aria-hidden="true">→</span></button>
+          <div class="xp-detail" hidden>
+            <p class="xp-lede">My adaptation work connects water management with national climate planning, and turns climate-risk evidence into practical, fundable projects for vulnerable places.</p>
+            <h4>Topics</h4>
+            <ul class="xp-tags"><li>Climate impact and vulnerability assessment</li><li>Adaptation planning</li><li>NDCs and NAPs</li><li>Climate-resilient water management</li><li>Adaptation project design</li><li>Climate finance</li></ul>
+            <h4>Projects &amp; experience</h4>
+            <ul class="xp-list">
+              <li><strong>Research Fellow, Alliance for Global Water Adaptation</strong> — led research and policy recommendations on climate adaptation and mitigation in the water sector, with partners including IUCN, TNC, Pacific Institute, UNFCCC and UNDP, 2019–2020</li>
+              <li><strong>The Prominence of Source-to-Sea Approaches in NDCs and NAPs</strong> — Research fellow, SIWI, 2019</li>
+              <li><strong>Adaptation Initiative for Climate-Vulnerable Offshore Small Islands and Charlands</strong> — Research associate (social dimension and hydrology) on a bankable proposal for UNDP Bangladesh and the Department of Environment, 2016–2017</li>
+              <li><strong>Climate Finance Transparency Mechanism</strong> — Researcher, British Council Bangladesh (DFID-funded), 2017</li>
+              <li><strong>Climate Action Advisory Board, City of Corvallis</strong> — Board member, 2018–2020</li>
+            </ul>
+            <h4>Related publications &amp; talks</h4>
+            <ul class="xp-list">
+              <li>Smith, Matthews, … Anisha (2019). Adaptation’s thirst: Accelerating the convergence of water and climate action. Background paper, Global Commission on Adaptation.</li>
+              <li>Anisha &amp; Hossain (2014). Water logging problems and probable solutions: Teknaf Pourashava. ICACE, CUET.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card xp" id="xp-gender">
+          <h3>Communities, gender &amp; water access</h3>
+          <p>Water access for marginalized communities; gender, water and climate; community-based adaptation; stakeholder engagement; science outreach.</p>
+          <button type="button" class="xp-open" aria-haspopup="dialog">View details <span aria-hidden="true">→</span></button>
+          <div class="xp-detail" hidden>
+            <p class="xp-lede">Across my projects I work directly with communities most affected by water and climate change, and I make sure their experience reaches decision-makers.</p>
+            <h4>Topics</h4>
+            <ul class="xp-tags"><li>Water access for marginalized communities</li><li>Gender, water and climate</li><li>Community-based adaptation</li><li>Stakeholder engagement</li><li>Science outreach</li></ul>
+            <h4>Projects &amp; experience</h4>
+            <ul class="xp-list">
+              <li><strong>Consultant (Sociohydrology), Daahuk</strong> — co-designed and helped implement a project for climate-vulnerable communities in a Bangladesh wetland region; the team won the PMI South Asia Award 2023 (Contribution to Community), 2022–2023</li>
+              <li><strong>Master’s thesis</strong> — access to safe drinking water in coastal districts of Bangladesh, Independent University, Bangladesh, 2017</li>
+              <li><strong>Don’t Pack a Pest for Academic Travelers</strong> — co-designed outreach to international students and researchers, Oregon Sea Grant, 2020–2024</li>
+              <li><strong>Water and Climate Expert</strong> — advocacy and outreach, Water Hub, 2022–present</li>
+            </ul>
+            <h4>Related publications &amp; talks</h4>
+            <ul class="xp-list">
+              <li>Panelist: We Can Do It: Water and Gender — Nature Pavilion, COP27, Egypt, Nov 2022</li>
+              <li>Anisha, Khanum, et al. (2016). Comparative study of access to safe drinking water in two coastal districts of Bangladesh. AIT, Thailand.</li>
+              <li>Chair: Session on Building Community — 18th International Conference on Environmental, Cultural, Economic &amp; Social Sustainability, Granada</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card xp" id="xp-modeling">
+          <h3>Systems modeling &amp; analysis</h3>
+          <p>System dynamics; coupled human–natural systems; hydrologic modeling; scenario analysis; GIS and spatial statistics; sustainability assessment.</p>
+          <button type="button" class="xp-open" aria-haspopup="dialog">View details <span aria-hidden="true">→</span></button>
+          <div class="xp-detail" hidden>
+            <p class="xp-lede">I use systems modeling to understand how water, ecosystems and people shape each other over time, and to test where different management choices might lead.</p>
+            <h4>Topics</h4>
+            <ul class="xp-tags"><li>System dynamics</li><li>Coupled human–natural systems</li><li>Hydrologic modeling</li><li>Scenario analysis</li><li>GIS and spatial statistics</li><li>Sustainability assessment</li></ul>
+            <h4>Projects &amp; experience</h4>
+            <ul class="xp-list">
+              <li><strong>PhD dissertation</strong> — system dynamics model of Tanguar Wetland as a coupled human–natural system, Oregon State University</li>
+              <li><strong>Graduate teaching</strong> — ENSC 520 Environmental Analysis and ENSC 517 Sustainability Assessment, Oregon State University</li>
+            </ul>
+            <h4>Related publications &amp; talks</h4>
+            <ul class="xp-list">
+              <li><span class="tbc">add papers or presentations from your dissertation modeling</span></li>
+            </ul>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- PUBLICATIONS -->
     <section id="publications">
-      <div class="eyebrow">Peer-reviewed articles, chapters and reports</div>
+      <div class="eyebrow">Reports, chapters and articles</div>
       <h2>Publications</h2>
-      <p><span class="tbc">Copy each entry verbatim from your newest CV — title, author order, year, DOI.</span> The format below is Anisha, N. F., Co-author, A., &amp; Co-author, B. (Year). “Title.” <em>Journal</em>, volume(issue), pages. DOI.</p>
 
-      <div class="subhead">Peer-reviewed journal articles</div>
+      <div class="subhead">Scientific and policy reports</div>
       <ul class="pubs">
-        <li><span class="t">Anisha, N. F., et al. (<span class="tbc">year</span>). “<span class="tbc">full title</span>.”</span> <em>Scientific Reports</em>. <span class="tbc">volume, pages, DOI</span></li>
-        <li><span class="t">Anisha, N. F., et al. (<span class="tbc">year</span>). “<span class="tbc">full title</span>.”</span> <span class="tbc">ASCE journal / proceedings — confirm venue</span></li>
+        <li><span class="t">Anisha, N. F., Anshari, G. Z., Chmura, G. L., Hebart-Coleman, D., Helbig, M., Kumar, R., Rudebeck, T., &amp; Servos, M. (2022). “Chapter 5: Mitigation measures in freshwater ecosystems.”</span> In <em>The essential drop to Net-Zero: Unpacking freshwater’s role in climate change mitigation</em>. Stockholm International Water Institute.</li>
+        <li><span class="t">Anisha, N. F., Mauroner, A., Neher, A., Minelli, L., Lovett, G., &amp; Servos, M. (<span class="tbc">year</span>). <em>Valuing Wetlands: An Untapped Resource for Achieving Climate and Biodiversity Goals.</em></span> Corvallis, Oregon and Wageningen, Netherlands: Alliance for Global Water Adaptation and Wetlands International.</li>
+        <li><span class="t">Smith, D. M., Matthews, J. H., Bharati, L., Borgomeo, E., McCartney, M., Mauroner, A., Nicol, A., Rodriguez, D., Sadoff, C., Suhardiman, D., Timboe, I., Amarnath, G., &amp; Anisha, N. (2019). “Adaptation’s thirst: Accelerating the convergence of water and climate action.”</span> Background paper for the 2019 report of the Global Commission on Adaptation, Rotterdam and Washington, DC.</li>
       </ul>
 
       <div class="subhead">Book chapters</div>
       <ul class="pubs">
-        <li><span class="t">Anisha, N. F., et al. (<span class="tbc">year</span>). “<span class="tbc">chapter title</span>.”</span> In <em><span class="tbc">book title</span></em>. Elsevier. <span class="tbc">pages, DOI</span></li>
+        <li><span class="t">Mauroner, A., Anisha, N. F., Cruz, E. D., Barrios, E., &amp; Guntoju, S. S. (2021). “Operationalizing NBS in low- and middle-income countries: Redefining and ‘greening’ project development.”</span> In J. Cassin, J. H. Matthews, &amp; E. L. Gunn (Eds.), <em>Nature-Based Solutions and Water Security</em> (pp. 423–440). Elsevier.</li>
       </ul>
 
-      <div class="subhead">Technical &amp; policy reports</div>
+      <div class="subhead">Journal and conference papers</div>
       <ul class="pubs">
-        <li><span class="t">“<span class="tbc">report title</span>.”</span> Stockholm International Water Institute, <span class="tbc">year</span>. <span class="tbc">link</span></li>
-        <li><span class="t">“<span class="tbc">report title</span>.”</span> GIZ, <span class="tbc">year</span>. <span class="tbc">link</span></li>
+        <li><span class="t">Anisha, N. F., &amp; Sharif, I. (2017). “Collective impact of climate change and rapid urban development on peripheral river: A case study of Halda River in Chittagong, Bangladesh.”</span> <em>Proceedings of the IAUP Triennial Conference 2017</em>, Vienna, Austria.</li>
+        <li><span class="t">Anisha, N. F., Khanum, R., Khan, M. R. U., &amp; Khan, A. S. M. (2016). “Comparative study of access to safe drinking water in two coastal districts of Bangladesh.”</span> <em>Conference on Water Security and Climate Change: Challenges and Opportunities in Asia</em>, Asian Institute of Technology, Thailand.</li>
+        <li><span class="t">Anisha, N. F., &amp; Yunus, A. (2015). “Assessment of relationship of climatic, hydrologic and surface water quality parameters in Jamuna River.”</span> <em>International Perspective on Water Resources and Environment</em>, American Society of Civil Engineers (ASCE), Colombo, Sri Lanka.</li>
+        <li><span class="t">Anisha, N. F., Hauque, R., &amp; Yunus, A. (2015). “The relationship of climatic and hydrological parameters to surface water quality in the Buriganga River, Bangladesh.”</span> <em>Global Science and Technology Journal</em>.</li>
+        <li><span class="t">Hossain, S., Rahman, M., Nusrat, F., Rahman, R., &amp; Anisha, N. F. (2014). “Effects of climate change on river morphology of Bangladesh and a morphological assessment of Sitalakhya River.”</span> <em>Journal of River Research Institute</em>, Faridpur, Bangladesh.</li>
+        <li><span class="t">Anisha, N. F., &amp; Hossain, S. (2014). “Water logging problems and probable analytical solutions: A case of Teknaf Pouroshava.”</span> <em>Proceedings of the International Conference on Advancement in Civil Engineering</em>, Chittagong University of Engineering and Technology.</li>
       </ul>
 
-      <div class="subhead">Under review &amp; in preparation</div>
+      <div class="subhead">Theses</div>
       <ul class="pubs">
-        <li><span class="t">“<span class="tbc">manuscript title</span>.”</span> <span class="tbc">target journal</span> <span class="status">Under review</span></li>
-        <li><span class="t">“<span class="tbc">manuscript title</span>.”</span> <span class="status">In preparation</span></li>
+        <li><span class="t">“Understanding System Dynamics of Tanguar Wetland in Northeast Bangladesh.”</span> PhD dissertation, Environmental Sciences, Oregon State University. Advisor: Dr. Carolyn Fonyo.</li>
+        <li><span class="t">“Oh Water, Where Art Thou: A Study on Access to Safe Drinking Water in Selected Coastal Districts of Bangladesh.”</span> MSc thesis, Independent University, Bangladesh. Advisor: Dr. Feisal Rahman.</li>
+        <li><span class="t">“Assessment of Relationship of Surface Water Quality to Climatic and Hydrologic Parameters in the Brahmaputra River Basin in Bangladesh.”</span> BSc thesis, Bangladesh University of Engineering and Technology. Advisor: Dr. Anika Yunus.</li>
       </ul>
     </section>
 
@@ -469,30 +625,36 @@ footer{
       <div class="eyebrow">Conferences, panels and invited sessions</div>
       <h2>Talks &amp; presentations</h2>
 
-      <div class="subhead">Invited and panel talks</div>
+      <div class="subhead">Keynotes and invited talks</div>
       <ul class="talks">
-        <li><span><span class="tbc">exact talk title</span></span><span class="when"><span class="tbc">month year</span></span>
-          <span class="venue">COP27, Sharm el-Sheikh, Egypt</span></li>
-        <li><span><span class="tbc">exact talk title</span></span><span class="when"><span class="tbc">month year</span></span>
-          <span class="venue">UNFCCC Bonn Climate Change Conference, Bonn, Germany</span></li>
-        <li><span><span class="tbc">exact talk title</span></span><span class="when"><span class="tbc">month year</span></span>
+        <li><span>Keynote — Rivers’ Role in Climate Change</span><span class="when">Aug 2022</span>
           <span class="venue">World Water Week, Stockholm</span></li>
+        <li><span>Speaker — State of the Science: Water and Climate Mitigation</span><span class="when">Aug 2022</span>
+          <span class="venue">International Water and Climate Mitigation Symposium, US Water Alliance</span></li>
+        <li><span>Subject-matter specialist — Aligned for Action: Water as Part of the Climate Solution</span><span class="when">Sep 2022</span>
+          <span class="venue">One Water Summit, US Water Alliance</span></li>
       </ul>
 
-      <div class="subhead">Academic presentations</div>
+      <div class="subhead">Panels</div>
       <ul class="talks">
-        <li><span><span class="tbc">presentation title</span></span><span class="when"><span class="tbc">date</span></span>
-          <span class="venue"><span class="tbc">conference, location</span></span></li>
-        <li><span><span class="tbc">presentation title</span></span><span class="when"><span class="tbc">date</span></span>
-          <span class="venue"><span class="tbc">conference, location</span></span></li>
+        <li><span>How to close the nature financing gap through water: outcomes from the climate, biodiversity and land COPs</span><span class="when">Dec 2024</span>
+          <span class="venue">Water Initiative for Net Zero, online</span></li>
+        <li><span>Unpacking Freshwater’s Role in Climate Change Mitigation (webinar series)</span><span class="when">Mar 2023</span>
+          <span class="venue">Stockholm International Water Institute</span></li>
+        <li><span>We Can Do It: Water and Gender</span><span class="when">Nov 2022</span>
+          <span class="venue">Nature Pavilion, COP27, Sharm el-Sheikh, Egypt</span></li>
+        <li><span>Global launch: Unpacking freshwater’s role in climate change mitigation</span><span class="when">Jun 2022</span>
+          <span class="venue">SB56 side event, UNFCCC Bonn Climate Change Conference, Germany</span></li>
+        <li><span>Achieving the Paris Agreement Mitigation Targets Through Water</span><span class="when">Aug 2021</span>
+          <span class="venue">World Water Week, Stockholm International Water Institute</span></li>
       </ul>
 
-      <div class="subhead">Panels and expert engagements</div>
+      <div class="subhead">Session leadership</div>
       <ul class="talks">
-        <li><span>Panel expert — <span class="tbc">panel title</span></span><span class="when"><span class="tbc">date</span></span>
-          <span class="venue"><span class="tbc">organizer / event</span></span></li>
-        <li><span>Moderator — <span class="tbc">session title</span></span><span class="when"><span class="tbc">date</span></span>
-          <span class="venue"><span class="tbc">organizer / event</span></span></li>
+        <li><span>Coordinator — sessions on nature-based solutions and adaptation–mitigation synergies</span><span class="when">2020–2021</span>
+          <span class="venue">World Water Week, Stockholm International Water Institute</span></li>
+        <li><span>Chairperson — Session on Building Community</span><span class="when"><span class="tbc">date</span></span>
+          <span class="venue">18th International Conference on Environmental, Cultural, Economic &amp; Social Sustainability, Granada, Spain</span></li>
       </ul>
     </section>
 
@@ -502,28 +664,40 @@ footer{
       <h2>Awards &amp; fellowships</h2>
       <div class="stack">
         <div class="row">
-          <div><strong>American Association of University Women</strong> — <span class="tbc">official award name</span></div>
-          <div class="year"><span class="tbc">year</span></div>
+          <div><strong>Project Management Institute South Asia</strong> — PMI South Asia Award, Champion — Contribution to Community (with Daahuk)</div>
+          <div class="year">2023</div>
         </div>
         <div class="row">
-          <div><strong>The Asia Foundation</strong> — <span class="tbc">official award name</span></div>
-          <div class="year"><span class="tbc">year</span></div>
+          <div><strong>The Asia Foundation</strong> — Changemakers Development Grant (PhD research)</div>
+          <div class="year">2020, 2023</div>
         </div>
         <div class="row">
-          <div><strong>Society of Wetland Scientists</strong> — research / student grant <span class="tbc">confirm</span></div>
-          <div class="year"><span class="tbc">year</span></div>
+          <div><strong>On Sustainability Research Network</strong> — Emerging Scholar Award</div>
+          <div class="year">2022</div>
         </div>
         <div class="row">
-          <div><strong>Project Management Institute, South Asia</strong> — <span class="tbc">official award name</span></div>
-          <div class="year"><span class="tbc">year</span></div>
+          <div><strong>Society of Wetland Scientists</strong> — Research Grant (PhD research)</div>
+          <div class="year">2020–2022</div>
         </div>
         <div class="row">
-          <div><strong>Oregon State University</strong> — <span class="tbc">scholarships / awards</span></div>
-          <div class="year"><span class="tbc">year</span></div>
+          <div><strong>Oregon State University</strong> — Evans Family Fellowship, Humanitarian Engineering (PhD research)</div>
+          <div class="year">2020–2022</div>
         </div>
         <div class="row">
-          <div><strong>Conference travel and research grants</strong> <span class="tbc">list or remove</span></div>
-          <div class="year"><span class="tbc">year</span></div>
+          <div><strong>Alliance for Global Water Adaptation</strong> — AGWA Research Fellowship</div>
+          <div class="year">2019–2020</div>
+        </div>
+        <div class="row">
+          <div><strong>American Association of University Women</strong> — International Fellowship</div>
+          <div class="year">2018–2019</div>
+        </div>
+        <div class="row">
+          <div><strong>The Asia Foundation</strong> — Asia Foundation Development Fellowship</div>
+          <div class="year">2017</div>
+        </div>
+        <div class="row">
+          <div><strong>Independent University, Bangladesh</strong> — Dean’s List, highest GPA, MSc in Climate Change and Development</div>
+          <div class="year">2016–2017</div>
         </div>
       </div>
     </section>
@@ -536,9 +710,9 @@ footer{
 
         <div class="job">
           <h3>Oregon State University</h3>
-          <div class="meta">Graduate Researcher / PhD Candidate · <span class="tbc">dates</span></div>
+          <div class="meta">PhD Researcher · 2019–<span class="tbc">present / end date</span></div>
           <ul>
-            <li>Conduct interdisciplinary research on coupled human–natural wetland systems.</li>
+            <li>Research coupled human–natural wetland systems in Tanguar Haor, Bangladesh.</li>
             <li>Develop system dynamics models and environmental scenarios using Vensim.</li>
             <li>Analyze spatial, environmental, social, and land-use datasets.</li>
             <li>Integrate stakeholder knowledge with quantitative and systems-based research.</li>
@@ -546,48 +720,71 @@ footer{
         </div>
 
         <div class="job">
-          <h3>Oregon Sea Grant</h3>
-          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <h3>Oregon State University</h3>
+          <div class="meta">Graduate Teaching Assistant, Environmental Sciences Graduate Program · Sep 2020–<span class="tbc">present / end date</span></div>
           <ul>
-            <li>Supported invasive-species research, outreach, and public education.</li>
-            <li>Contributed to the “Don't Pack a Pest” and related invasive-species programming.</li>
-            <li>Collaborated with researchers, agencies, stakeholders, and community audiences.</li>
+            <li>Taught and helped design graduate courses: ENSC 515 Environmental Perspectives and Methods, ENSC 520 Environmental Analysis, ENSC 517 Sustainability Assessment, and HEST 412/512 Case Studies in Humanitarian Engineering, Science, and Technology.</li>
+            <li>Worked with a team of teaching assistants supporting more than a thousand students, and mentored students on term projects.</li>
           </ul>
         </div>
 
         <div class="job">
-          <h3>Stockholm International Water Institute</h3>
-          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <h3>Oregon Sea Grant, Oregon State University</h3>
+          <div class="meta">Graduate Researcher and Student Ambassador · Sep 2020–Aug 2024</div>
           <ul>
-            <li>Contributed to international water-policy and integrated water-resources initiatives.</li>
-            <li>Worked across organizational and disciplinary boundaries on complex water challenges.</li>
-            <li>Supported research, writing, coordination, and stakeholder engagement.</li>
+            <li>Co-designed and implemented outreach for the “Don’t Pack a Pest for Academic Travelers” program.</li>
+            <li>Researched, published and presented work on invasive-species prevention for international academic travelers.</li>
+            <li>Engaged state and national partners, domestic and international students, and Extension professionals.</li>
           </ul>
         </div>
 
         <div class="job">
-          <h3>Alliance for Global Water Adaptation</h3>
-          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <h3>Daahuk, Bangladesh</h3>
+          <div class="meta">Consultant (Sociohydrology) · Aug 2022–Sep 2023</div>
           <ul>
-            <li>Contributed to climate-adaptation and water-resilience initiatives.</li>
-            <li>Supported research, knowledge products, project coordination, and international engagement.</li>
+            <li>Co-designed a project for climate-vulnerable communities in a wetland region of Bangladesh, and supervised parts of its implementation.</li>
+            <li>Wrote grant proposals that secured national and international funding.</li>
+            <li>Assessed project impact and climate resilience. The project won the PMI South Asia Award 2023 (Contribution to Community).</li>
           </ul>
         </div>
 
         <div class="job">
-          <h3>BRAC Centre for Climate Change and Environmental Research (C3ER)</h3>
-          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <h3>Stockholm International Water Institute, Sweden</h3>
+          <div class="meta">Consultant and Scientific Programme Committee Member · Jan 2020–Nov 2023</div>
           <ul>
-            <li>Conducted research on climate change, water, vulnerability, and adaptation.</li>
-            <li>Worked with communities and stakeholders to understand local environmental challenges.</li>
+            <li>Led research on greenhouse-gas emissions from freshwater systems with a team of international experts, and identified mitigation strategies.</li>
+            <li>Analyzed large environmental datasets and national climate plans (NDCs and NAPs), and developed net-zero guidance for policymakers and practitioners.</li>
+            <li>Coordinated World Water Week sessions on adaptation–mitigation synergies (2020, 2021), working with high-level government and UN speakers.</li>
+            <li>Presented research at COP27, the Bonn Climate Conference, World Water Week and the One Water Summit.</li>
           </ul>
         </div>
 
         <div class="job">
-          <h3>Daahuk</h3>
-          <div class="meta"><span class="tbc">official role title</span> · <span class="tbc">dates</span></div>
+          <h3>Alliance for Global Water Adaptation (AGWA)</h3>
+          <div class="meta">Research Fellow · May 2019–Sep 2020</div>
           <ul>
-            <li><span class="tbc">add two or three outcome-focused bullets: work, collaborators, results</span></li>
+            <li>Led research on climate adaptation and mitigation in the water sector.</li>
+            <li>Developed policy recommendations on water management, infrastructure, stakeholder involvement, and nature-based solutions.</li>
+            <li>Worked with partners including the Pacific Institute, IUCN, TNC, UNFCCC and UNDP; wrote reports, book chapters and media briefings.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Centre for Climate Change and Environmental Research (C3ER), BRAC University, Bangladesh</h3>
+          <div class="meta">Research Associate · Jan 2016–Aug 2017</div>
+          <ul>
+            <li>Led research on climate impacts on river morphology, surface and groundwater quality, and water access in vulnerable regions; coordinated field research.</li>
+            <li>Published and presented findings in national and international journals and conferences, and contributed to evidence-based policy.</li>
+            <li>Designed training modules and curricula for students, professionals and policymakers.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Channel I, Bangladesh</h3>
+          <div class="meta">TV Show Host, <em>Projonmo Agami</em> · Mar 2014–Jun 2016</div>
+          <ul>
+            <li>Hosted a USAID-funded social-awareness TV program and contributed to research, scripts and program design.</li>
+            <li>Led outreach campaigns for young adults across the country.</li>
           </ul>
         </div>
 
@@ -601,27 +798,31 @@ footer{
 
       <div class="subhead">Research &amp; analysis</div>
       <ul class="tags">
-        <li>System dynamics modeling</li><li>Coupled human–natural systems analysis</li>
-        <li>Qualitative &amp; quantitative research</li><li>Scenario and policy analysis</li>
-        <li>Large-dataset management</li><li>Literature reviews</li>
-        <li>Technical &amp; policy writing</li><li>Stakeholder analysis</li>
-        <li>Participatory and community-based research</li><li>Project management</li>
+        <li>Complex systems modeling</li><li>System dynamics</li><li>Hydrologic modeling</li>
+        <li>Climate impact assessment</li><li>Climate vulnerability and risk analysis</li><li>Scenario analysis</li>
+        <li>Statistical and numerical analysis</li><li>Spatial statistics</li><li>Qualitative analysis</li>
+        <li>Sustainability analysis</li><li>Research design</li>
+      </ul>
+
+      <div class="subhead">Policy &amp; project design</div>
+      <ul class="tags">
+        <li>Environment and climate policy analysis</li><li>Evidence-based policy design</li><li>International climate frameworks (NDCs, NAPs)</li>
+        <li>Integrated water-resources management</li><li>Watershed management</li><li>Adaptation and mitigation project design</li>
+        <li>Feasibility studies</li><li>Nature-based solution design</li><li>Low-carbon development strategies</li>
+        <li>Grant proposal writing</li>
+      </ul>
+
+      <div class="subhead">Engagement &amp; leadership</div>
+      <ul class="tags">
+        <li>Community engagement</li><li>Stakeholder engagement</li><li>Cross-sector collaboration</li>
+        <li>Interdisciplinary team leadership</li><li>International project coordination</li><li>Client and donor engagement</li>
+        <li>Science communication</li><li>Teaching and curriculum design</li>
       </ul>
 
       <div class="subhead">Software &amp; tools</div>
       <ul class="tags">
-        <li>Vensim</li><li>Geographic information systems</li>
-        <li>Remote sensing &amp; land-cover analysis</li><li>Microsoft Excel</li>
-        <li class="tbc" style="background:none;padding-left:0">statistical tools — name R / Python / SPSS / Stata</li>
-        <li class="tbc" style="background:none;padding-left:0">reference manager — Zotero / EndNote / Mendeley</li>
-      </ul>
-
-      <div class="subhead">Subject expertise</div>
-      <ul class="tags">
-        <li>Integrated water-resources management</li><li>Basin &amp; watershed management</li>
-        <li>Wetland ecosystems</li><li>Climate adaptation</li><li>Wetland carbon dynamics</li>
-        <li>Water accessibility</li><li>Gender, climate and water</li><li>Environmental policy</li>
-        <li>Invasive species</li><li>Landscape-scale environmental change</li>
+        <li>Vensim</li><li>Geographic information systems (GIS)</li><li>Remote sensing &amp; land-cover analysis</li><li>Microsoft Excel</li>
+        <li class="tbc" style="background:none;padding-left:0">add any others, e.g. R, Python, ArcGIS, QGIS</li>
       </ul>
 
       <div class="subhead">Languages</div>
@@ -633,19 +834,17 @@ footer{
 
     <!-- AFFILIATIONS -->
     <section id="affiliations">
-      <div class="eyebrow">Institutions and networks</div>
-      <h2>Groups &amp; affiliations</h2>
+      <div class="eyebrow">Institutions, boards and networks</div>
+      <h2>Service &amp; affiliations</h2>
       <ul class="affil">
-        <li><span class="org">Oregon State University</span> — doctoral research and interdisciplinary environmental scholarship.</li>
-        <li><span class="org">Oregon Sea Grant</span> — invasive-species outreach and environmental programming.</li>
-        <li><span class="org">Stockholm International Water Institute (SIWI)</span> — water policy and international water-resources work.</li>
-        <li><span class="org">Alliance for Global Water Adaptation (AGWA)</span> — climate-resilient water management and adaptation.</li>
-        <li><span class="org">BRAC Centre for Climate Change and Environmental Research (C3ER)</span> — climate and environmental research.</li>
-        <li><span class="org">Society of Wetland Scientists</span> — wetland research and professional engagement.</li>
-        <li><span class="org">Daahuk</span> — <span class="tbc">role; current or former</span></li>
-        <li><span class="org">City of Corvallis</span> — <span class="tbc">confirm official board or commission name</span></li>
+        <li><span class="org">Water Hub, United States</span> — Water and Climate Expert, advocacy and outreach (2022–present)</li>
+        <li><span class="org">Stockholm International Water Institute (SIWI)</span> — Scientific Programme Committee Member, World Water Week (2020–2021)</li>
+        <li><span class="org">National Wetland Trust, New Zealand</span> — Short-term Technical Advisor (2021)</li>
+        <li><span class="org">City of Corvallis, Oregon</span> — Board Member, Climate Action Advisory Board (2018–2020)</li>
+        <li><span class="org">Oregon State University</span> — Graduate Advisor, Graduate School Advisory Council (2019–2021)</li>
+        <li><span class="org">International Journal of Climate Change</span> — Peer reviewer (2022)</li>
+        <li><span class="org">Society of Wetland Scientists</span> — Research grant recipient (2020–2022) <span class="tbc">add “member” if you are one</span></li>
       </ul>
-      <p style="margin-top:16px;font-size:14.5px"><span class="tbc">Before linking, confirm membership status and link the organization's official page for your role rather than its homepage. Label former affiliations clearly.</span></p>
     </section>
 
     <!-- GALLERY -->
@@ -679,7 +878,7 @@ footer{
       <div class="contact-grid">
         <div>
           <div class="k">Email</div>
-          <div class="v"><a id="emailLink" href="#">add preferred professional email</a></div>
+          <div class="v"><a id="emailLink" href="#">nureen.anisha2905@gmail.com</a></div>
         </div>
         <div>
           <div class="k">LinkedIn</div>
@@ -694,8 +893,8 @@ footer{
           <div class="v tbc">add ORCID URL</div>
         </div>
         <div>
-          <div class="k">Department</div>
-          <div class="v">Geography, College of Earth, Ocean, and Atmospheric Sciences <span class="tbc">confirm program name</span>, Oregon State University</div>
+          <div class="k">Program</div>
+          <div class="v">Environmental Sciences Graduate Program, Oregon State University</div>
         </div>
         <div>
           <div class="k">Based in</div>
@@ -714,12 +913,20 @@ footer{
 </div>
 </div>
 
+<dialog class="xp-dialog" id="xpDialog" aria-labelledby="xpTitle">
+  <div class="xp-head">
+    <div><div class="eyebrow">Expertise</div><h3 id="xpTitle"></h3></div>
+    <button type="button" class="xp-close" aria-label="Close">&times;</button>
+  </div>
+  <div class="xp-body" id="xpBody"></div>
+</dialog>
+
 <script>
 /* ============================================================
    SETTINGS — the only two lines you normally need to change
    ============================================================ */
 var DRAFT = true;                 // set to false when every gold note is filled in
-var EMAIL = "";                   // e.g. "anishan@oregonstate.edu"
+var EMAIL = "nureen.anisha2905@gmail.com";                   // e.g. "anishan@oregonstate.edu"
 
 (function(){
   var site = document.getElementById('site');
@@ -765,6 +972,37 @@ var EMAIL = "";                   // e.g. "anishan@oregonstate.edu"
       var el = document.getElementById(id);
       if (el) obs.observe(el);
     });
+  }
+
+  // expertise cards: click to open details in a pop-up
+  var dlg = document.getElementById('xpDialog');
+  if (dlg && dlg.showModal) {
+    var xpTitle = document.getElementById('xpTitle'), xpBody = document.getElementById('xpBody');
+    var lastCard = null;
+    function openXp(card, push){
+      lastCard = card;
+      xpTitle.innerHTML = card.querySelector('h3').innerHTML;
+      xpBody.innerHTML = card.querySelector('.xp-detail').innerHTML;
+      if (!dlg.open) dlg.showModal();
+      xpBody.scrollTop = 0;
+      if (push) history.replaceState(null, '', '#' + card.id);
+    }
+    document.querySelectorAll('.xp').forEach(function(card){
+      card.querySelector('.xp-open').addEventListener('click', function(){ openXp(card, true); });
+    });
+    dlg.querySelector('.xp-close').addEventListener('click', function(){ dlg.close(); });
+    dlg.addEventListener('click', function(e){ if (e.target === dlg) dlg.close(); }); // click outside
+    dlg.addEventListener('close', function(){
+      if (/^#xp-/.test(location.hash)) history.replaceState(null, '', '#expertise');
+      if (lastCard) lastCard.querySelector('.xp-open').focus();
+    });
+    // a link like …github.io/#xp-wetlands opens that card directly
+    var h = location.hash.match(/^#(xp-[\w-]+)$/);
+    if (h) { var c = document.getElementById(h[1]); if (c) openXp(c, false); }
+  } else {
+    // very old browsers: show details inline instead
+    document.querySelectorAll('.xp-detail').forEach(function(d){ d.hidden = false; });
+    document.querySelectorAll('.xp-open').forEach(function(b){ b.hidden = true; });
   }
 })();
 </script>
