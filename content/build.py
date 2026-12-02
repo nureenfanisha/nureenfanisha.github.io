@@ -44,7 +44,7 @@ def page(title, desc, body):
 <footer id="contact"><div class="wrap">
   <h2>Get in touch</h2>
   <p>{e(P['location'])}</p>
-  <p class="links"><a href="mailto:{e(P['email'])}">{e(P['email'])}</a> <a href="{e(P['linkedin'])}">LinkedIn</a>{' <a href="' + CV + '">Download CV</a>' if HAS_CV else ''}</p>
+  <p class="links"><a href="mailto:{e(P['email'])}">{e(P['email'])}</a> <a href="{e(P['linkedin'])}">LinkedIn</a></p>
   <p class="fine">© {e(P['name'])}</p>
 </div></footer>
 </body>
@@ -124,7 +124,7 @@ def build_home():
     <p class="eyebrow">{e(P['title'])}</p>
     <h1>{e(P['tagline'])}</h1>
     <p class="lead">{e(P['summary'])}</p>
-    <p class="actions"><a class="btn primary" href="#areas">Explore my work</a>{cv_btn}<a class="btn" href="{e(P['linkedin'])}">LinkedIn</a></p>
+    <p class="actions"><a class="btn primary" href="#areas">Explore my work</a><a class="btn" href="{e(P['linkedin'])}">LinkedIn</a></p>
   </div>
 </div></section>
 
