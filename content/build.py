@@ -48,7 +48,6 @@ def page(title, desc, body):
     <li><span>Email</span><a href="mailto:{e(P['email'])}">{e(P['email'])}</a></li>
     <li><span>Phone</span><a href="tel:+1{e(P['phone'].replace('-', ''))}">{e(P['phone'])}</a></li>
     <li><span>LinkedIn</span><a href="{e(P['linkedin'])}">linkedin.com/in/nureen-faiza-anisha</a></li>
-    <li><span>Location</span>{e(P['location'])}</li>
   </ul>
   <p class="fine">© {e(P['name'])}</p>
 </div></footer>
