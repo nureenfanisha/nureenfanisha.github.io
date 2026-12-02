@@ -98,7 +98,7 @@ def area_cards(exclude=None):
 
 def build_home():
     stats = "".join(f'<div class="stat"><b>{e(n)}</b><span>{e(t)}</span></div>' for n, t in DATA["stats"])
-    feat = "".join(f"<li>{e(f)}</li>" for f in DATA["featured_at"])
+    caps = "".join(f'<div class="cap"><h3>{e(t)}</h3><p>{e(x)}</p></div>' for t, x in DATA["capabilities"])
     hl = "".join(item_html(BY_ID[i], show_type=True) for i in DATA["highlights"])
     awards = "".join(f'<li><span>{e(a)}</span><span class="yr">{e(y)}</span></li>' for a, y in DATA["awards"])
     cv_btn = f'<a class="btn" href="{CV}">Download CV</a>' if HAS_CV else ""
@@ -116,8 +116,8 @@ def build_home():
 <section class="band"><div class="wrap stats">{stats}</div></section>
 
 <section><div class="wrap">
-  <h2>Featured at</h2>
-  <ul class="featured">{feat}</ul>
+  <h2>What I bring</h2>
+  <div class="caps">{caps}</div>
 </div></section>
 
 <section class="alt" id="areas"><div class="wrap">
