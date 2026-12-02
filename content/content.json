@@ -79,29 +79,32 @@
     {
       "id": "mitigation",
       "slug": "climate-mitigation",
-      "name": "Climate mitigation and net zero",
+      "name": "Climate mitigation and net-zero emissions",
       "short": "Greenhouse gases from freshwater systems, wetland carbon, and net-zero pathways.",
-      "summary": "I led global research on how freshwater systems emit and store greenhouse gases, and what that means for countries' net-zero plans. As lead author of the mitigation chapter of SIWI's The Essential Drop to Net-Zero, I took this work to COP27, the Bonn Climate Conference, and World Water Week. Today I train floodplain and wetland managers to build emission reduction into their management plans.",
+      "summary": "My mitigation work focuses on how freshwater systems and wetlands emit and store greenhouse gases, and how that knowledge can shape net-zero pathways. I led an international team of scientists researching freshwater's role in climate mitigation and was lead author of the mitigation chapter of SIWI's global report The Essential Drop to Net-Zero, which I presented at COP27, the UN Bonn Climate Conference, and World Water Week. Today I help wetland and floodplain managers, planners, and governments build emission reduction into their management plans and policies.",
       "topics": [
         "Freshwater greenhouse gas emissions",
         "Wetland and river carbon",
-        "Net-zero pathways",
+        "Net-zero pathways and strategy",
+        "Emission reduction in land and water management",
         "Mitigation and adaptation synergies",
-        "Paris Agreement and NDCs",
+        "Paris Agreement and national climate commitments",
         "Low-carbon development"
       ]
     },
     {
       "id": "adaptation",
       "slug": "climate-adaptation",
-      "name": "Climate adaptation and resilience",
-      "short": "Climate risk, adaptation planning, and fundable projects for vulnerable places.",
-      "summary": "My adaptation work links water management with national climate planning, from a background paper for the Global Commission on Adaptation and analysis of NDCs and NAPs to bankable adaptation projects for climate-vulnerable islands and charlands in Bangladesh and resilience programming in the Mekong Delta.",
+      "name": "Climate adaptation and resilience building",
+      "short": "Climate risk, disaster risk reduction, adaptation planning, and resilience projects for vulnerable places.",
+      "summary": "My adaptation work connects water management with climate risk and resilience. It spans climate impact and vulnerability assessment, disaster risk reduction and management for climate-induced disasters, adaptation planning, and the design of fundable resilience projects. I co-authored a background paper for the Global Commission on Adaptation on bringing water and climate action together, developed a bankable adaptation proposal for climate-vulnerable islands and charlands in Bangladesh, and supported resilience programming in the Mekong Delta.",
       "topics": [
         "Climate impact and vulnerability assessment",
-        "Adaptation planning (NAPs)",
+        "Disaster risk reduction",
+        "Climate-induced disaster management",
+        "Adaptation planning",
         "Climate-resilient water management",
-        "Adaptation project design",
+        "Resilience project design",
         "Climate finance"
       ]
     },
@@ -109,30 +112,34 @@
       "id": "policy",
       "slug": "policy-and-global-engagement",
       "name": "Policy and global engagement",
-      "short": "NDCs and NAPs, policy guidance, UN climate conferences, and advocacy.",
-      "summary": "I translate science into policy. I've analyzed national climate plans, written guidance for governments and practitioners, convened sessions at World Water Week, and spoken at UN climate conferences on bringing freshwater into climate action and climate finance. Closer to home, I served on the City of Corvallis Climate Action Advisory Board.",
+      "short": "Policy guidance and advocacy, environmental decision-making, international agreements, and science communication.",
+      "summary": "I work where science meets policy. I have written policy guidance and briefs for governments and practitioners, advocated for freshwater in climate action at UN climate conferences, and analyzed and helped draft policy documents tied to international and regional climate agreements. Science communication runs through all of it: convening sessions at World Water Week, speaking on global panels, and translating research for decision-makers. Closer to home, I served on the City of Corvallis Climate Action Advisory Board.",
       "topics": [
-        "Environmental and climate policy analysis",
-        "NDCs and NAPs",
-        "International climate and biodiversity frameworks",
-        "Science communication and advocacy",
+        "Policy guidance and advocacy",
+        "Environmental decision-making",
+        "International and regional treaties and agreements",
+        "Policy analysis and drafting",
+        "Science communication",
         "Convening and facilitation",
+        "National climate plans (NDCs and NAPs)",
         "Donor and partner engagement"
       ]
     },
     {
       "id": "modeling",
-      "slug": "systems-modeling",
-      "name": "Systems modeling and research",
-      "short": "System dynamics, coupled human–natural systems, and scenario analysis.",
-      "summary": "I use systems thinking and modeling to understand how water, ecosystems, and people shape each other over time. My PhD builds a system dynamics model in Vensim of a Bangladesh wetland, coupling hydrology with agriculture and livelihoods to test management and climate scenarios. I also teach graduate courses in environmental analysis and sustainability assessment.",
+      "slug": "environmental-analysis-and-modeling",
+      "name": "Environmental analysis and modeling",
+      "short": "System dynamics, agent-based, and hydrologic modeling, scenario analysis, and data analysis.",
+      "summary": "I use quantitative analysis and modeling to understand how water, ecosystems, and people shape each other over time, and to test what decisions will do before they are made. My core tool is system dynamics: for my doctoral research I built a model of an ecologically critical wetland in Bangladesh that couples hydrology with land use, agriculture, and livelihoods under climate and management scenarios. Earlier, I analyzed how climate, hydrology, river morphology, and water quality relate in Bangladesh's rivers. I also teach graduate courses in environmental analysis and sustainability assessment.",
       "topics": [
-        "System dynamics (Vensim)",
-        "Coupled human–natural systems",
-        "Socio-hydrology",
+        "System dynamics modeling (Vensim)",
+        "Agent-based modeling",
         "Hydrologic and water balance modeling",
+        "Numerical modeling",
         "Scenario and policy analysis",
+        "Statistical and data analysis",
         "GIS and large datasets",
+        "Coupled human–natural systems",
         "Sustainability assessment"
       ]
     },
@@ -140,15 +147,16 @@
       "id": "communities",
       "slug": "communities-and-development",
       "name": "Communities and development",
-      "short": "Community-centered projects, water access, gender, grants, and training.",
-      "summary": "Across my work I stay close to the communities most affected by water and climate change. I've co-designed community wetland protection projects, written proposals that brought in funding, studied safe drinking water access in coastal Bangladesh, designed workshops and training, and spoken on water and gender at COP27.",
+      "short": "Community-centered projects, water access, gender, grants, and capacity building.",
+      "summary": "My work stays close to the communities most affected by water and climate change. I have co-designed and helped implement community wetland protection projects, written proposals that secured national and international funding, studied safe drinking water access in coastal Bangladesh and water security across the Ganges basin, and designed workshops and training for practitioners. I also support grassroots, community-led organizations with project management and grant development, and have spoken on water and gender at COP27.",
       "topics": [
-        "Community-based project design",
-        "Water access for marginalized communities",
+        "Community-based project design and implementation",
+        "Water access and water security",
         "Gender, water, and climate",
         "Grant writing and fundraising",
         "Stakeholder engagement",
-        "Training and workshop design"
+        "Capacity building and training",
+        "Program monitoring and evaluation"
       ]
     }
   ],
@@ -213,7 +221,8 @@
       "areas": [
         "mitigation",
         "water",
-        "policy"
+        "policy",
+        "modeling"
       ],
       "bullets": [
         "Led an international team of scientists researching greenhouse gas emissions from freshwater systems",
@@ -408,7 +417,8 @@
       "years": "2016–2017",
       "areas": [
         "water",
-        "adaptation"
+        "adaptation",
+        "modeling"
       ],
       "bullets": [
         "Led research on climate impacts on river morphology",
@@ -537,7 +547,8 @@
       "desc": "",
       "areas": [
         "water",
-        "adaptation"
+        "adaptation",
+        "modeling"
       ]
     },
     {
@@ -562,7 +573,8 @@
       "years": "2015",
       "desc": "",
       "areas": [
-        "water"
+        "water",
+        "modeling"
       ],
       "link": "https://www.academia.edu/20268384/ASSESSMENT_OF_RELATIOSHIP_OF_CLIMATIC_HYDROLOGIC_AND_SURFACE_WATER_QUALITY_PARAMETERS_IN_JAMUNA_RIVER"
     },
@@ -574,7 +586,8 @@
       "years": "2015",
       "desc": "",
       "areas": [
-        "water"
+        "water",
+        "modeling"
       ]
     },
     {
@@ -586,7 +599,8 @@
       "desc": "",
       "areas": [
         "water",
-        "adaptation"
+        "adaptation",
+        "modeling"
       ]
     },
     {
