@@ -42,9 +42,14 @@ section.alt{background:var(--alt)}
 .stat b{display:block;font:500 34px var(--serif)}
 .stat span{font-size:15px;opacity:.88}
 
-.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px}
+.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px;align-items:start}
 .cap{border-top:3px solid var(--accent);padding-top:14px}
-.cap h3{font-size:19px}
+.cap h3{font-size:19px;display:inline}
+.cap summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.cap summary::-webkit-details-marker{display:none}
+.cap summary::after{content:"+";font:600 20px var(--sans);color:var(--accent);line-height:1}
+.cap[open] summary::after{content:"−"}
+.cap summary:hover h3{color:var(--accent)}
 .cap p{color:var(--muted);margin:8px 0 0;font-size:16px}
 
 .intro{color:var(--muted);max-width:70ch;margin:-6px 0 26px}
