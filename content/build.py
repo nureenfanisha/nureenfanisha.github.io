@@ -43,8 +43,13 @@ def page(title, desc, body):
 {body}
 <footer id="contact"><div class="wrap">
   <h2>Get in touch</h2>
-  <p>{e(P['location'])}</p>
-  <p class="links"><a href="mailto:{e(P['email'])}">{e(P['email'])}</a> <a href="{e(P['linkedin'])}">LinkedIn</a></p>
+  <p class="avail">{e(P['availability'])}</p>
+  <ul class="contact-list">
+    <li><span>Email</span><a href="mailto:{e(P['email'])}">{e(P['email'])}</a></li>
+    <li><span>Phone</span><a href="tel:+1{e(P['phone'].replace('-', ''))}">{e(P['phone'])}</a></li>
+    <li><span>LinkedIn</span><a href="{e(P['linkedin'])}">linkedin.com/in/nureen-faiza-anisha</a></li>
+    <li><span>Location</span>{e(P['location'])}</li>
+  </ul>
   <p class="fine">© {e(P['name'])}</p>
 </div></footer>
 </body>
@@ -125,6 +130,7 @@ def build_home():
 <section class="hero"><div class="wrap hero-grid">
   {portrait()}
   <div>
+    <p class="open"><a href="#contact">{e(P['open_badge'])}</a></p>
     <p class="eyebrow">{e(P['title'])}</p>
     <h1>{e(P['tagline'])}</h1>
     <p class="lead">{e(P['summary'])}</p>
@@ -148,7 +154,7 @@ def build_home():
       {'<h3>Featured profile</h3>' + profile if profile else ''}
       <h3>Highlights</h3>
       <ul class="hl">{hl}</ul>
-      <h3>In the field and at conferences</h3>
+      <h3>Snapshots</h3>
       <div class="photos">{photos}</div>
     </aside>
   </div>
