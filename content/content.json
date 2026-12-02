@@ -63,7 +63,7 @@
       "slug": "water-and-wetlands",
       "name": "Water and wetlands",
       "short": "Rivers, wetlands, floodplains, transboundary basins, and nature-based solutions.",
-      "summary": "I trained in water resources engineering as an undergraduate and went on to graduate degrees in climate change and water, and much of my work sits where those fields overlap. Over more than a decade, I have worked on surface water quality, transboundary river basins, integrated water resources management, and nature-based solutions for wetlands and floodplains. My PhD studies the hydrology and ecohydrologic connections of Tanguar Haor, a critical wetland in northeast Bangladesh.",
+      "summary": "I received my undergraduate training in water resources engineering and went on to study climate change, water, and the environment in my graduate degrees. Much of my work sits where these fields overlap. I have worked extensively on water and hydrology, including surface water quality, transboundary river basins, integrated water resources management, nature-based solutions in the water sector, and climate change impacts and resilience building in the water sector. My PhD studies the hydrology and ecohydrologic connections of Tanguar Haor, a critical wetland in northeast Bangladesh.",
       "topics": [
         "Wetland and floodplain systems",
         "Integrated water resources management",
@@ -156,19 +156,22 @@
     {
       "id": "consulting-workshops",
       "type": "work",
-      "title": "Climate and water training for wetland and floodplain managers",
-      "org": "Independent consultant · For government agencies and organizations",
-      "years": "2024–present",
+      "title": "Climate, water, and sustainable management consultant",
+      "org": "Independent consultant · For governments, planners, and organizations",
+      "years": "2021–present",
       "areas": [
         "water",
         "mitigation",
+        "policy",
         "adaptation",
         "communities"
       ],
       "bullets": [
-        "Design and deliver workshops, by invitation of government agencies and organizations, for floodplain and wetland managers",
-        "Help managers integrate greenhouse gas emission reduction into their management plans",
-        "Develop training and education materials on freshwater emissions, nature-based solutions, and climate-resilient water management"
+        "Help wetland managers, planners, and governments manage wetlands and floodplains to reduce greenhouse gas emissions",
+        "Advise on building these measures into national and regional policies and plans, and on the science behind them",
+        "Design and deliver workshops for floodplain and wetland managers, by invitation of government agencies and organizations",
+        "Develop training and education materials on freshwater emissions, nature-based solutions, and climate-resilient water management",
+        "Clients have included the National Wetland Trust, New Zealand, as a technical advisor"
       ]
     },
     {
@@ -425,19 +428,6 @@
       ],
       "bullets": [
         "Advised the City of Corvallis on its climate action work"
-      ]
-    },
-    {
-      "id": "nz-wetlands",
-      "type": "work",
-      "title": "Short-term technical advisor",
-      "org": "National Wetland Trust, New Zealand",
-      "years": "2021",
-      "areas": [
-        "water"
-      ],
-      "bullets": [
-        "Provided short-term technical advice on wetland work"
       ]
     },
     {
