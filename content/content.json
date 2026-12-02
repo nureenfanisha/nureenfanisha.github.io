@@ -798,6 +798,11 @@
       "Research fieldwork by boat, Bangladesh"
     ],
     [
+      "images/poster-dont-pack-a-pest.jpg",
+      "Nureen Faiza Anisha presenting a research poster on the Don't Pack a Pest program",
+      "Presenting the Don't Pack a Pest program at a scientific conference"
+    ],
+    [
       "images/field-bangladesh-rice.jpg",
       "Nureen Faiza Anisha standing in a rice field with farmers in Bangladesh",
       "Field visit with rice farmers, Bangladesh, 2019"
@@ -807,5 +812,12 @@
       "Nureen Faiza Anisha holding a soil spade in a wetland meadow",
       "Wetland field sampling, Central Oregon, 2018"
     ]
-  ]
+  ],
+  "profile_card": {
+    "url": "https://colorofwater.waterhub.org/experts/nureen-faiza-anisha/",
+    "image": "images/color-of-water.jpg",
+    "site": "Color of Water by Water Hub",
+    "title": "Expert profile: Nureen Faiza Anisha",
+    "excerpt": "An environmental researcher specializing in freshwater systems and their overlap with climate change. A water resources engineer by training, she has worked on climate change mitigation and adaptation projects in the water sector internationally."
+  }
 }

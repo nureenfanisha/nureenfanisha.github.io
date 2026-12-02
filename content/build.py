@@ -113,6 +113,10 @@ def build_home():
         f'<li><span class="kind">{TYPE_SHORT[BY_ID[i]["type"]]} · {e(BY_ID[i]["years"])}</span>'
         + (f'<a href="{e(BY_ID[i]["link"])}">{e(BY_ID[i]["title"])} ↗</a>' if BY_ID[i].get("link") else e(BY_ID[i]["title"]))
         + "</li>" for i in DATA["highlights"])
+    pc = DATA.get("profile_card")
+    profile = (f'<a class="pcard" href="{e(pc["url"])}"><img src="{e(pc["image"])}" alt="" loading="lazy">'
+               f'<span class="pc-site">{e(pc["site"])}</span><b>{e(pc["title"])}</b>'
+               f'<span class="pc-x">{e(pc["excerpt"])}</span><span class="more">Read the profile ↗</span></a>') if pc else ""
     photos = "".join(f'<figure><img src="{e(src)}" alt="{e(alt)}" loading="lazy"><figcaption>{e(cap)}</figcaption></figure>'
                      for src, alt, cap in DATA.get("field_photos", []))
     awards = "".join(f'<li><span>{e(a)}</span><span class="yr">{e(y)}</span></li>' for a, y in DATA["awards"])
@@ -141,10 +145,11 @@ def build_home():
   <div class="areas-layout">
     <div class="cards">{area_cards()}</div>
     <aside class="side">
+      {'<h3>Featured profile</h3>' + profile if profile else ''}
       <h3>Highlights</h3>
       <ul class="hl">{hl}</ul>
-      <h3>From the field</h3>
-      {photos}
+      <h3>In the field and at conferences</h3>
+      <div class="photos">{photos}</div>
     </aside>
   </div>
 </div></section>

@@ -118,5 +118,18 @@ footer .fine{font-size:14px;opacity:.6;margin-top:24px}
 @media (max-width:900px){
   .areas-layout{grid-template-columns:1fr}
   .side{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
-  .side h3,.hl{grid-column:1/-1}
+  .side h3,.hl,.pcard{grid-column:1/-1}
 }
+.pcard{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--ink);margin:0 0 26px;transition:border-color .15s}
+.pcard:hover{border-color:var(--accent)}
+.pcard img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:60% 35%;border-radius:0}
+.pcard .pc-site,.pcard b,.pcard .pc-x,.pcard .more{display:block;padding:0 14px}
+.pcard .pc-site{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-top:12px}
+.pcard b{font:500 17px var(--serif);margin:4px 0 6px}
+.pcard .pc-x{font-size:14px;color:var(--muted);line-height:1.5}
+.pcard .more{font-size:14px;margin:10px 0 14px}
+.side .photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.side .photos figure{margin:0}
+.side .photos img{aspect-ratio:1/1;object-fit:cover}
+.side .photos figcaption{font-size:12px;line-height:1.35}
+@media (max-width:900px){ .side .photos{grid-column:1/-1} }
