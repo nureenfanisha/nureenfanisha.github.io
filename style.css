@@ -64,7 +64,8 @@ section.alt{background:var(--alt)}
 
 .area-head{padding:44px 0 36px;background:var(--alt)}
 .back{text-decoration:none;font-weight:600;font-size:15px;display:inline-block;margin-bottom:18px}
-.topics{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.label{font:600 13px var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:30px 0 0}
+.topics{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .topics li{background:#fff;border:1px solid var(--line);border-radius:6px;padding:5px 12px;font-size:15px}
 
 .awards{list-style:none;padding:0;margin:0;columns:2;column-gap:40px}

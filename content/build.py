@@ -122,7 +122,7 @@ def build_home():
 
 <section class="alt" id="areas"><div class="wrap">
   <h2>Explore my work by area</h2>
-  <p class="intro">My work overlaps, so many projects appear in more than one area. Pick the area closest to what you're hiring for to see everything relevant: projects, publications, and talks.</p>
+  <p class="intro">Click an area to see the projects, publications, and talks behind it.</p>
   <div class="cards">{area_cards()}</div>
 </div></section>
 
@@ -154,6 +154,7 @@ def build_area(a):
   <a class="back" href="index.html#areas">← All areas</a>
   <h1>{e(a['name'])}</h1>
   <p class="lead">{e(a['summary'])}</p>
+  <h2 class="label">Expertise</h2>
   <ul class="topics">{topics}</ul>
 </div></section>
 <section><div class="wrap">
