@@ -167,6 +167,25 @@
         "Program monitoring and evaluation"
       ],
       "cv": "cv/Nureen-Anisha-CV-communities.pdf"
+    },
+    {
+      "id": "academic",
+      "slug": "teaching-and-academic-research",
+      "name": "Teaching and academic research",
+      "short": "University teaching, course design, and peer-reviewed research from BRAC University to Oregon State University.",
+      "summary": "My academic work spans research and teaching at BRAC University in Bangladesh and Oregon State University. At Oregon State, I have taught and helped design graduate courses in environmental analysis, sustainability assessment, and environmental methods, and I am completing a PhD that uses system dynamics modeling to study an ecologically critical wetland. My research covers climate impacts on rivers and water quality, wetland hydrology, nature-based solutions, and water security, and has been published in journals, books, and conference proceedings.",
+      "topics": [
+        "Graduate teaching in environmental sciences",
+        "Course design and curriculum development",
+        "Environmental analysis and methods",
+        "Sustainability assessment",
+        "System dynamics modeling",
+        "Wetland hydrology",
+        "Climate impacts on rivers and water quality",
+        "Research design and mentoring",
+        "Peer-reviewed publishing"
+      ],
+      "cv": "cv/Nureen-Anisha-CV-academic.pdf"
     }
   ],
   "items": [
@@ -285,7 +304,8 @@
         "modeling",
         "water",
         "adaptation",
-        "communities"
+        "communities",
+        "academic"
       ],
       "link": "https://www.linkedin.com/posts/nureen-faiza-anisha-2b6716a1_my-doctoral-research-is-on-a-critical-wetland-ugcPost-7098491967101161472-oJQX/",
       "bullets": [
@@ -302,7 +322,8 @@
       "years": "2020–present",
       "areas": [
         "modeling",
-        "communities"
+        "communities",
+        "academic"
       ],
       "bullets": [
         "Taught and helped design graduate courses in environmental sciences",
@@ -397,7 +418,8 @@
       "years": "2016",
       "areas": [
         "communities",
-        "water"
+        "water",
+        "academic"
       ],
       "bullets": [
         "Researched water access for marginalized communities across Nepal, India, and Bangladesh",
@@ -427,7 +449,8 @@
       "areas": [
         "water",
         "adaptation",
-        "modeling"
+        "modeling",
+        "academic"
       ],
       "bullets": [
         "Led research on climate impacts on river morphology",
@@ -457,7 +480,8 @@
       "years": "2020–2024",
       "areas": [
         "communities",
-        "policy"
+        "policy",
+        "academic"
       ],
       "bullets": [
         "Co-designed, delivered, and evaluated a national outreach program to stop academic travelers from unknowingly carrying invasive species across borders",
@@ -490,7 +514,8 @@
       "areas": [
         "mitigation",
         "water",
-        "policy"
+        "policy",
+        "academic"
       ],
       "link": "https://siwi.org/wp-content/uploads/2022/11/the-essential-drop-to-reach-net-zero_chapter-5.pdf"
     },
@@ -504,7 +529,8 @@
       "areas": [
         "water",
         "adaptation",
-        "communities"
+        "communities",
+        "academic"
       ],
       "link": "https://shop.elsevier.com/books/nature-based-solutions-and-water-security/cassin/978-0-12-819871-1"
     },
@@ -559,7 +585,8 @@
       "areas": [
         "water",
         "adaptation",
-        "modeling"
+        "modeling",
+        "academic"
       ]
     },
     {
@@ -572,7 +599,8 @@
       "areas": [
         "communities",
         "water",
-        "adaptation"
+        "adaptation",
+        "academic"
       ],
       "link": "https://www.researchgate.net/publication/311739886_COMPARATIVE_STUDY_OF_ACCESS_TO_SAFE_DRINKING_WATER_IN_TWO_COASTAL_DISTRICTS_OF_BANGLADESH"
     },
@@ -585,7 +613,8 @@
       "desc": "",
       "areas": [
         "water",
-        "modeling"
+        "modeling",
+        "academic"
       ],
       "link": "https://www.academia.edu/20268384/ASSESSMENT_OF_RELATIOSHIP_OF_CLIMATIC_HYDROLOGIC_AND_SURFACE_WATER_QUALITY_PARAMETERS_IN_JAMUNA_RIVER"
     },
@@ -598,7 +627,8 @@
       "desc": "",
       "areas": [
         "water",
-        "modeling"
+        "modeling",
+        "academic"
       ]
     },
     {
@@ -611,7 +641,8 @@
       "areas": [
         "water",
         "adaptation",
-        "modeling"
+        "modeling",
+        "academic"
       ]
     },
     {
@@ -716,7 +747,8 @@
       "desc": "",
       "areas": [
         "mitigation",
-        "policy"
+        "policy",
+        "academic"
       ],
       "link": "https://youtu.be/z50Tu2mCdmM"
     },

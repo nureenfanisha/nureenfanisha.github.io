@@ -13,8 +13,8 @@ P = DATA["person"]
 AREAS = {a["id"]: a for a in DATA["areas"]}
 ITEMS = DATA["items"]
 BY_ID = {i["id"]: i for i in ITEMS}
-TYPE_LABEL = {"work": "Projects and experience", "pub": "Publications and reports", "talk": "Talks and media"}
-TYPE_SHORT = {"work": "Project", "pub": "Publication", "talk": "Talk"}
+TYPE_LABEL = {"work": "Projects and experience", "pub": "Publications and reports", "talk": "Speaking and engagement"}
+TYPE_SHORT = {"work": "Project", "pub": "Publication", "talk": "Speaking"}
 
 e = html.escape
 HAS_PHOTO = (ROOT / "images" / "profile.jpg").exists()
@@ -105,7 +105,7 @@ def area_cards(exclude=None):
         out.append(f"""<a class="card" href="{a['slug']}.html">
   <h3>{e(a['name'])}</h3>
   <p>{e(a['short'])}</p>
-  <span class="more">{n} projects, publications, and talks →</span>
+  <span class="more">{n} projects, publications, and experiences →</span>
 </a>""")
     return "\n".join(out)
 
@@ -146,7 +146,7 @@ def build_home():
 
 <section class="alt" id="areas"><div class="wrap">
   <h2>Explore my work by area</h2>
-  <p class="intro">Click an area to see the projects, publications, and other relevant experience behind it.</p>
+  <p class="intro">Click an area to see the projects, publications, and experiences behind it.</p>
   <div class="areas-layout">
     <div class="cards">{area_cards()}</div>
     <aside class="side">
