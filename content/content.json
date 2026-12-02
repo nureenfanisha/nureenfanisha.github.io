@@ -1,9 +1,9 @@
 {
   "person": {
     "name": "Nureen Faiza Anisha",
-    "title": "Environmental scientist · Sustainability, climate, and water",
+    "title": "Environmental scientist · Environment, sustainability, climate, and water",
     "tagline": "Turning environmental science into decisions that work.",
-    "summary": "I'm an environmental scientist with more than ten years of experience turning science into policy, planning, and on-the-ground action. I've worked with national governments, development banks, international organizations, and local communities across Asia, Africa, South America, and Oceania, on challenges ranging from wetland and water management to emissions reduction, climate adaptation, and sustainability strategy. I help decision-makers understand the trade-offs, set priorities, and build plans and projects that hold up in practice. I'm completing my PhD in Environmental Sciences at Oregon State University, where I model how land, water, and livelihoods respond to climate and management change.",
+    "summary": "I'm an environmental scientist with more than ten years of experience translating science into policy, planning, and on-the-ground action across environment, climate, water, and sustainability. I have worked across scales, with local communities, national governments, development banks, and international organizations in Asia, Africa, South America, and Oceania. This work spans wetland and water management, emissions reduction, climate adaptation, and sustainability strategy. My work supports science-informed environmental decision-making, so that decision-makers can weigh trade-offs, set priorities, and build plans and projects that hold up in practice. I'm completing my PhD in Environmental Sciences at Oregon State University, where I study and model how land, water, and livelihoods respond to climate change.",
     "location": "Oregon, USA · open to U.S., remote, and international roles",
     "email": "nureen.anisha2905@gmail.com",
     "linkedin": "https://www.linkedin.com/in/nureen-faiza-anisha-2b6716a1/"
@@ -29,11 +29,11 @@
   "capabilities": [
     [
       "Science-informed decision-making",
-      "I turn complex environmental data, models, and research into clear options, trade-offs, and recommendations that leaders can act on."
+      "I analyze complex environmental data, models, and research, and translate them into clear options, trade-offs, and recommendations that decision-makers and managers can act on."
     ],
     [
       "Environmental policy and planning",
-      "National climate plans (NDCs and NAPs), management plans, and policy guidance for governments, development banks, and international bodies."
+      "Management plans and policy guidance with governments, development banks, international organizations, and NGOs, pairing the technical science with the social side of putting solutions into practice."
     ],
     [
       "Sustainability and climate strategy",
@@ -44,12 +44,12 @@
       "Wetlands, rivers, floodplains, and watersheds, from field hydrology to basin-scale management and restoration."
     ],
     [
-      "Systems modeling and analysis",
-      "System dynamics, scenario analysis, GIS, and Python, to test what a decision will do before it is made."
+      "Environmental modeling and analysis",
+      "Hydrologic, system dynamics, and numerical modeling, with scenario analysis, GIS, and Python, to test what a decision will do before it is made."
     ],
     [
-      "Programs, partnerships, and funding",
-      "Project design, successful grant proposals, stakeholder workshops, and training for practitioners and government staff."
+      "Project management and research design",
+      "Managing projects and partnerships, writing successful grant proposals, designing surveys and research, and leading stakeholder workshops and trainings."
     ]
   ],
   "highlights": [
