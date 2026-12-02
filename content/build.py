@@ -146,7 +146,7 @@ def build_home():
 
 <section class="alt" id="areas"><div class="wrap">
   <h2>Explore my work by area</h2>
-  <p class="intro">Click an area to see the projects, publications, and talks behind it.</p>
+  <p class="intro">Click an area to see the projects, publications, and other relevant experience behind it.</p>
   <div class="areas-layout">
     <div class="cards">{area_cards()}</div>
     <aside class="side">
