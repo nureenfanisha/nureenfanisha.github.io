@@ -70,7 +70,7 @@
     {
       "id": "water",
       "slug": "water-and-wetlands",
-      "name": "Water and wetlands",
+      "name": "Water and Wetlands",
       "short": "Rivers, wetlands, floodplains, transboundary basins, and nature-based solutions.",
       "summary": "I received my undergraduate training in water resources engineering and went on to study climate change, water, and the environment in my graduate degrees. Much of my work sits where these fields overlap. I have worked extensively on water and hydrology, including surface water quality, transboundary river basins, integrated water resources management, nature-based solutions in the water sector, and climate change impacts and resilience building in the water sector. My PhD studies the hydrology and ecohydrologic connections of Tanguar Haor, a critical wetland in northeast Bangladesh.",
       "topics": [
@@ -84,12 +84,14 @@
         "River morphology",
         "Source-to-sea management"
       ],
-      "cv": "cv/Nureen-Anisha-CV-water-and-wetlands.pdf"
+      "cv": "cv/Nureen-Anisha-CV-water-and-wetlands.pdf",
+      "photo": "images/area-water-and-wetlands.jpg",
+      "photo_alt": "Nureen Faiza Anisha sitting among flooded trees in a wetland"
     },
     {
       "id": "mitigation",
       "slug": "climate-mitigation",
-      "name": "Climate mitigation and net-zero emissions",
+      "name": "Climate Mitigation and Net-Zero Emissions",
       "short": "Greenhouse gases from freshwater systems, wetland carbon, and net-zero pathways.",
       "summary": "My mitigation work focuses on how freshwater systems and wetlands emit and store greenhouse gases, and how that knowledge can shape net-zero pathways. I led an international team of scientists researching freshwater's role in climate mitigation and was lead author of the mitigation chapter of SIWI's global report The Essential Drop to Net-Zero, which I presented at COP27, the UN Bonn Climate Conference, and World Water Week. Today I help wetland and floodplain managers, planners, and governments build emission reduction into their management plans and policies.",
       "topics": [
@@ -101,12 +103,15 @@
         "Paris Agreement and national climate commitments",
         "Low-carbon development"
       ],
-      "cv": "cv/Nureen-Anisha-CV-climate-mitigation.pdf"
+      "cv": "cv/Nureen-Anisha-CV-climate-mitigation.pdf",
+      "photo": "images/area-climate-mitigation.jpg",
+      "photo_alt": "A Climate is Water badge on a window looking out at a forest",
+      "photo_tall": true
     },
     {
       "id": "adaptation",
       "slug": "climate-adaptation",
-      "name": "Climate adaptation and resilience building",
+      "name": "Climate Adaptation and Resilience Building",
       "short": "Climate risk, disaster risk reduction, adaptation planning, and resilience projects for vulnerable places.",
       "summary": "My adaptation work connects water management with climate risk and resilience. It spans climate impact and vulnerability assessment, disaster risk reduction and management for climate-induced disasters, adaptation planning, and the design of fundable resilience projects. I co-authored a background paper for the Global Commission on Adaptation on bringing water and climate action together, developed a bankable adaptation proposal for climate-vulnerable islands and charlands in Bangladesh, and supported resilience programming in the Mekong Delta.",
       "topics": [
@@ -118,12 +123,14 @@
         "Resilience project design",
         "Climate finance"
       ],
-      "cv": "cv/Nureen-Anisha-CV-climate-adaptation.pdf"
+      "cv": "cv/Nureen-Anisha-CV-climate-adaptation.pdf",
+      "photo": "images/area-climate-adaptation.jpg",
+      "photo_alt": "Workers building a floating platform structure on the water"
     },
     {
       "id": "policy",
       "slug": "policy-and-global-engagement",
-      "name": "Policy and global engagement",
+      "name": "Policy and Global Engagement",
       "short": "Policy guidance and advocacy, environmental decision-making, international agreements, and science communication.",
       "summary": "I work where science meets policy. I have written policy guidance and briefs for governments and practitioners, advocated for freshwater in climate action at UN climate conferences, and analyzed and helped draft policy documents tied to international and regional climate agreements. Science communication runs through all of it: convening sessions at World Water Week, speaking on global panels, and translating research for decision-makers. Closer to home, I served on the City of Corvallis Climate Action Advisory Board.",
       "topics": [
@@ -136,12 +143,14 @@
         "National climate plans (NDCs and NAPs)",
         "Donor and partner engagement"
       ],
-      "cv": "cv/Nureen-Anisha-CV-policy.pdf"
+      "cv": "cv/Nureen-Anisha-CV-policy.pdf",
+      "photo": "images/area-policy-and-global-engagement.jpg",
+      "photo_alt": "Nureen Faiza Anisha seated at a meeting table with a name card"
     },
     {
       "id": "modeling",
       "slug": "environmental-analysis-and-modeling",
-      "name": "Environmental analysis and modeling",
+      "name": "Environmental Analysis and Modeling",
       "short": "System dynamics, agent-based, and hydrologic modeling, scenario analysis, and data analysis.",
       "summary": "I use quantitative analysis and modeling to understand how water, ecosystems, and people shape each other over time, and to test what decisions will do before they are made. My core tool is system dynamics: for my doctoral research I built a model of an ecologically critical wetland in Bangladesh that couples hydrology with land use, agriculture, and livelihoods under climate and management scenarios. Earlier, I analyzed how climate, hydrology, river morphology, and water quality relate in Bangladesh's rivers. I also teach graduate courses in environmental analysis and sustainability assessment.",
       "topics": [
@@ -155,12 +164,15 @@
         "Coupled human–natural systems",
         "Sustainability assessment"
       ],
-      "cv": "cv/Nureen-Anisha-CV-environmental-modeling.pdf"
+      "cv": "cv/Nureen-Anisha-CV-environmental-modeling.pdf",
+      "photo": "images/area-environmental-analysis-and-modeling.jpg",
+      "photo_alt": "Nureen Faiza Anisha holding a soil spade in a wetland meadow",
+      "photo_tall": true
     },
     {
       "id": "communities",
       "slug": "communities-and-development",
-      "name": "Communities and development",
+      "name": "Communities and Development",
       "short": "Community-centered projects, water access, gender, grants, and capacity building.",
       "summary": "My work stays close to the communities most affected by water and climate change. I have co-designed and helped implement community wetland protection projects, written proposals that secured national and international funding, studied safe drinking water access in coastal Bangladesh and water security across the Ganges basin, and designed workshops and training for practitioners. I also support grassroots, community-led organizations with project management and grant development, and have spoken on water and gender at COP27.",
       "topics": [
@@ -172,12 +184,14 @@
         "Capacity building and training",
         "Program monitoring and evaluation"
       ],
-      "cv": "cv/Nureen-Anisha-CV-communities.pdf"
+      "cv": "cv/Nureen-Anisha-CV-communities.pdf",
+      "photo": "images/area-communities-and-development.jpg",
+      "photo_alt": "A large community meeting under a decorated tent"
     },
     {
       "id": "academic",
       "slug": "teaching-and-mentoring",
-      "name": "Teaching and mentoring",
+      "name": "Teaching and Mentoring",
       "short": "Courses I have taught and helped design, and students I have mentored, at Oregon State University and BRAC University.",
       "summary": "I have taught and mentored students at Oregon State University and BRAC University. At Oregon State, I have been a co-instructor and graduate teaching assistant for undergraduate and graduate courses since 2020. I have helped revise curricula, taught environmental analysis tools, and mentored students through their term projects.",
       "topics": [
@@ -203,14 +217,16 @@
       ],
       "labels": {
         "work": "Research and outreach"
-      }
+      },
+      "photo": "images/area-teaching-and-mentoring.jpg",
+      "photo_alt": "Group photo of Nureen Faiza Anisha with students and colleagues"
     }
   ],
   "items": [
     {
       "id": "consulting-workshops",
       "type": "work",
-      "title": "Climate, water, and sustainable management consultant",
+      "title": "Climate, water, and environmental management consultant",
       "org": "Independent consultant · For governments, planners, and organizations",
       "years": "2021–present",
       "areas": [

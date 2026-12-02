@@ -199,8 +199,8 @@ def build_area(a):
             sections.append(f'<h2>{a.get("labels", {}).get(t, TYPE_LABEL[t])} <span class="count">{len(rows)}</span></h2>'
                             f'<ul class="items">{"".join(item_html(i, a["id"]) for i in rows)}</ul>')
     topics = "".join(f"<li>{e(t)}</li>" for t in a["topics"])
-    photo = (f'<figure class="area-photo"><img src="{e(a["photo"])}" alt="{e(a.get("photo_alt", ""))}">'
-             f'<figcaption>{e(a.get("caption", ""))}</figcaption></figure>') if a.get("photo") else ""
+    photo = (f'<figure class="area-photo{" tall" if a.get("photo_tall") else ""}"><img src="{e(a["photo"])}" alt="{e(a.get("photo_alt", ""))}">'
+             + (f'<figcaption>{e(a["caption"])}</figcaption>' if a.get("caption") else "") + '</figure>') if a.get("photo") else ""
     body = f"""<main>
 <section class="area-head"><div class="wrap">
   <a class="back" href="index.html#areas">← All areas</a>
