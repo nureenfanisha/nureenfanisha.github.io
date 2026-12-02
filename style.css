@@ -96,3 +96,27 @@ footer .fine{font-size:14px;opacity:.6;margin-top:24px}
   .awards{columns:1}
   .top nav a{margin-left:14px}
 }
+
+/* Areas section with sidebar */
+.areas-layout{display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:start}
+.areas-layout .cards{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.side{font-size:15px}
+.side h3{font:600 13px var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:0 0 10px}
+.hl{list-style:none;padding:0;margin:0 0 26px}
+.hl li{padding:8px 0;border-top:1px solid var(--line)}
+.hl li:last-child{border-bottom:1px solid var(--line)}
+.hl .kind{display:block;font-size:11px;margin:0 0 2px}
+.hl a{text-decoration:none} .hl a:hover{text-decoration:underline}
+.side figure{margin:0 0 16px}
+.side img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;display:block}
+.side figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.cv-cta{margin:26px 0 0}
+.btn.big{font-size:17px;padding:13px 22px}
+.awards-sec{padding:28px 0}
+.awards-sec summary{cursor:pointer;font:500 20px var(--serif);color:var(--accent)}
+.awards-sec .awards{margin-top:16px}
+@media (max-width:900px){
+  .areas-layout{grid-template-columns:1fr}
+  .side{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+  .side h3,.hl{grid-column:1/-1}
+}

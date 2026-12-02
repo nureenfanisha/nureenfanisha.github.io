@@ -74,7 +74,8 @@
         "Surface water quality",
         "River morphology",
         "Source-to-sea management"
-      ]
+      ],
+      "cv": "cv/Nureen-Anisha-CV-water-and-wetlands.pdf"
     },
     {
       "id": "mitigation",
@@ -90,7 +91,8 @@
         "Mitigation and adaptation synergies",
         "Paris Agreement and national climate commitments",
         "Low-carbon development"
-      ]
+      ],
+      "cv": "cv/Nureen-Anisha-CV-climate-mitigation.pdf"
     },
     {
       "id": "adaptation",
@@ -106,7 +108,8 @@
         "Climate-resilient water management",
         "Resilience project design",
         "Climate finance"
-      ]
+      ],
+      "cv": "cv/Nureen-Anisha-CV-climate-adaptation.pdf"
     },
     {
       "id": "policy",
@@ -123,7 +126,8 @@
         "Convening and facilitation",
         "National climate plans (NDCs and NAPs)",
         "Donor and partner engagement"
-      ]
+      ],
+      "cv": "cv/Nureen-Anisha-CV-policy.pdf"
     },
     {
       "id": "modeling",
@@ -141,7 +145,8 @@
         "GIS and large datasets",
         "Coupled human–natural systems",
         "Sustainability assessment"
-      ]
+      ],
+      "cv": "cv/Nureen-Anisha-CV-environmental-modeling.pdf"
     },
     {
       "id": "communities",
@@ -157,7 +162,8 @@
         "Stakeholder engagement",
         "Capacity building and training",
         "Program monitoring and evaluation"
-      ]
+      ],
+      "cv": "cv/Nureen-Anisha-CV-communities.pdf"
     }
   ],
   "items": [
@@ -781,6 +787,18 @@
     [
       "Peer reviewer, Society of Wetland Scientists",
       ""
+    ]
+  ],
+  "field_photos": [
+    [
+      "images/field-bangladesh-rice.jpg",
+      "Nureen Faiza Anisha standing in a rice field with farmers in Bangladesh",
+      "Field visit with rice farmers, Bangladesh, 2019"
+    ],
+    [
+      "images/field-wetland-sampling.jpg",
+      "Nureen Faiza Anisha holding a soil spade in a wetland meadow",
+      "Wetland field sampling, 2018"
     ]
   ]
 }

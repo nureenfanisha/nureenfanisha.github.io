@@ -109,7 +109,12 @@ def area_cards(exclude=None):
 def build_home():
     stats = "".join(f'<div class="stat"><b>{e(n)}</b><span>{e(t)}</span></div>' for n, t in DATA["stats"])
     caps = "".join(f'<div class="cap"><h3>{e(t)}</h3><p>{e(x)}</p></div>' for t, x in DATA["capabilities"])
-    hl = "".join(item_html(BY_ID[i], show_type=True) for i in DATA["highlights"])
+    hl = "".join(
+        f'<li><span class="kind">{TYPE_SHORT[BY_ID[i]["type"]]} · {e(BY_ID[i]["years"])}</span>'
+        + (f'<a href="{e(BY_ID[i]["link"])}">{e(BY_ID[i]["title"])} ↗</a>' if BY_ID[i].get("link") else e(BY_ID[i]["title"]))
+        + "</li>" for i in DATA["highlights"])
+    photos = "".join(f'<figure><img src="{e(src)}" alt="{e(alt)}" loading="lazy"><figcaption>{e(cap)}</figcaption></figure>'
+                     for src, alt, cap in DATA.get("field_photos", []))
     awards = "".join(f'<li><span>{e(a)}</span><span class="yr">{e(y)}</span></li>' for a, y in DATA["awards"])
     cv_btn = f'<a class="btn" href="{CV}">Download CV</a>' if HAS_CV else ""
     body = f"""<main>
@@ -133,17 +138,22 @@ def build_home():
 <section class="alt" id="areas"><div class="wrap">
   <h2>Explore my work by area</h2>
   <p class="intro">Click an area to see the projects, publications, and talks behind it.</p>
-  <div class="cards">{area_cards()}</div>
+  <div class="areas-layout">
+    <div class="cards">{area_cards()}</div>
+    <aside class="side">
+      <h3>Highlights</h3>
+      <ul class="hl">{hl}</ul>
+      <h3>From the field</h3>
+      {photos}
+    </aside>
+  </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>Highlights</h2>
-  <ul class="items">{hl}</ul>
-</div></section>
-
-<section class="alt"><div class="wrap">
-  <h2>Awards, fellowships, and service</h2>
-  <ul class="awards">{awards}</ul>
+<section class="awards-sec"><div class="wrap">
+  <details>
+    <summary>Awards, fellowships, and service</summary>
+    <ul class="awards">{awards}</ul>
+  </details>
 </div></section>
 </main>"""
     (ROOT / "index.html").write_text(
@@ -171,6 +181,7 @@ def build_area(a):
   </div>
   {photo}
   </div>
+  {f'<p class="cv-cta"><a class="btn primary big" href="{e(a["cv"])}" download>Download my CV: {e(a["name"])} focus (PDF)</a></p>' if (ROOT / a.get("cv", "-")).exists() else ""}
   <h2 class="label">Expertise</h2>
   <ul class="topics">{topics}</ul>
 </div></section>
