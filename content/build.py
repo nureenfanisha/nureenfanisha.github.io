@@ -1,0 +1,176 @@
+"""Builds the website from content.json.
+
+Run from the website folder:  python3 content/build.py
+Writes index.html and one page per work area. Edit content.json, then rebuild.
+"""
+import html
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = json.loads((ROOT / "content" / "content.json").read_text(encoding="utf-8"))
+P = DATA["person"]
+AREAS = {a["id"]: a for a in DATA["areas"]}
+ITEMS = DATA["items"]
+BY_ID = {i["id"]: i for i in ITEMS}
+TYPE_LABEL = {"work": "Projects and experience", "pub": "Publications and reports", "talk": "Talks and media"}
+TYPE_SHORT = {"work": "Project", "pub": "Publication", "talk": "Talk"}
+
+e = html.escape
+HAS_PHOTO = (ROOT / "images" / "profile.jpg").exists()
+CV = "cv/Nureen-Anisha-CV.pdf"
+HAS_CV = (ROOT / CV).exists()
+
+
+def page(title, desc, body):
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">{e(P['name'])}</a>
+  <nav><a href="index.html#areas">My work</a><a href="index.html#contact">Contact</a></nav>
+</div></header>
+{body}
+<footer id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p>{e(P['location'])}</p>
+  <p class="links"><a href="mailto:{e(P['email'])}">{e(P['email'])}</a> <a href="{e(P['linkedin'])}">LinkedIn</a>{' <a href="' + CV + '">Download CV</a>' if HAS_CV else ''}</p>
+  <p class="fine">© {e(P['name'])}</p>
+</div></footer>
+</body>
+</html>
+"""
+
+
+def area_tags(item, skip=None):
+    return "".join(
+        f'<a class="tag" href="{AREAS[a]["slug"]}.html">{e(AREAS[a]["name"])}</a>'
+        for a in item["areas"] if a != skip)
+
+
+def item_html(item, skip_area=None, show_type=False):
+    title = e(item["title"])
+    if item.get("link"):
+        title = f'<a href="{e(item["link"])}">{title} ↗</a>'
+    kind = f'<span class="kind">{TYPE_SHORT[item["type"]]}</span>' if show_type else ""
+    desc = f'<p class="desc">{e(item["desc"])}</p>' if item.get("desc") else ""
+    return f"""<li class="item">
+  <div class="when">{e(item['years'])}</div>
+  <div>
+    {kind}<h3>{title}</h3>
+    <p class="org">{e(item['org'])}</p>
+    {desc}
+    <div class="tags">{area_tags(item, skip_area)}</div>
+  </div>
+</li>"""
+
+
+def portrait():
+    if HAS_PHOTO:
+        return f'<img class="portrait" src="images/profile.jpg" alt="Portrait of {e(P["name"])}">'
+    initials = "".join(w[0] for w in P["name"].split()[::2])
+    return f'<div class="portrait placeholder" aria-hidden="true">{initials}</div>'
+
+
+def area_cards(exclude=None):
+    out = []
+    for a in DATA["areas"]:
+        if a["id"] == exclude:
+            continue
+        n = sum(a["id"] in i["areas"] for i in ITEMS)
+        out.append(f"""<a class="card" href="{a['slug']}.html">
+  <h3>{e(a['name'])}</h3>
+  <p>{e(a['short'])}</p>
+  <span class="more">{n} projects, publications, and talks →</span>
+</a>""")
+    return "\n".join(out)
+
+
+def build_home():
+    stats = "".join(f'<div class="stat"><b>{e(n)}</b><span>{e(t)}</span></div>' for n, t in DATA["stats"])
+    feat = "".join(f"<li>{e(f)}</li>" for f in DATA["featured_at"])
+    hl = "".join(item_html(BY_ID[i], show_type=True) for i in DATA["highlights"])
+    awards = "".join(f'<li><span>{e(a)}</span><span class="yr">{e(y)}</span></li>' for a, y in DATA["awards"])
+    cv_btn = f'<a class="btn" href="{CV}">Download CV</a>' if HAS_CV else ""
+    body = f"""<main>
+<section class="hero"><div class="wrap hero-grid">
+  {portrait()}
+  <div>
+    <p class="eyebrow">{e(P['title'])}</p>
+    <h1>{e(P['tagline'])}</h1>
+    <p class="lead">{e(P['summary'])}</p>
+    <p class="actions"><a class="btn primary" href="#areas">Explore my work</a>{cv_btn}<a class="btn" href="{e(P['linkedin'])}">LinkedIn</a></p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap stats">{stats}</div></section>
+
+<section><div class="wrap">
+  <h2>Featured at</h2>
+  <ul class="featured">{feat}</ul>
+</div></section>
+
+<section class="alt" id="areas"><div class="wrap">
+  <h2>Explore my work by area</h2>
+  <p class="intro">My work overlaps, so many projects appear in more than one area. Pick the area closest to what you're hiring for to see everything relevant: projects, publications, and talks.</p>
+  <div class="cards">{area_cards()}</div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Highlights</h2>
+  <ul class="items">{hl}</ul>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>Awards and fellowships</h2>
+  <ul class="awards">{awards}</ul>
+</div></section>
+</main>"""
+    (ROOT / "index.html").write_text(
+        page(f"{P['name']}: {P['title']}", P["summary"], body), encoding="utf-8")
+
+
+def build_area(a):
+    mine = [i for i in ITEMS if a["id"] in i["areas"]]
+    sections = []
+    for t in ("work", "pub", "talk"):
+        rows = [i for i in mine if i["type"] == t]
+        if rows:
+            sections.append(f'<h2>{TYPE_LABEL[t]} <span class="count">{len(rows)}</span></h2>'
+                            f'<ul class="items">{"".join(item_html(i, a["id"]) for i in rows)}</ul>')
+    topics = "".join(f"<li>{e(t)}</li>" for t in a["topics"])
+    body = f"""<main>
+<section class="area-head"><div class="wrap">
+  <a class="back" href="index.html#areas">← All areas</a>
+  <h1>{e(a['name'])}</h1>
+  <p class="lead">{e(a['summary'])}</p>
+  <ul class="topics">{topics}</ul>
+</div></section>
+<section><div class="wrap">
+  {''.join(sections)}
+  <p class="note">Tags under each entry show the other areas it connects to.</p>
+</div></section>
+<section class="alt"><div class="wrap">
+  <h2>Other areas of my work</h2>
+  <div class="cards">{area_cards(exclude=a['id'])}</div>
+</div></section>
+</main>"""
+    (ROOT / f"{a['slug']}.html").write_text(
+        page(f"{a['name']}: {P['name']}", a["short"], body), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    build_home()
+    for a in DATA["areas"]:
+        build_area(a)
+    print("built", 1 + len(DATA["areas"]), "pages")
