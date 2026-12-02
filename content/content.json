@@ -63,7 +63,7 @@
       "slug": "water-and-wetlands",
       "name": "Water and wetlands",
       "short": "Rivers, wetlands, floodplains, transboundary basins, and nature-based solutions.",
-      "summary": "I hold a degree in water resources engineering and have more than a decade of experience working on rivers, wetlands, and floodplains. My work ranges from water quality in Bangladesh's major rivers and transboundary basins such as the Ganges and Mekong to wetland valuation and nature-based solutions with Wetlands International and AGWA. My PhD models the hydrology of Tanguar Haor, a critical seasonal wetland in northeast Bangladesh.",
+      "summary": "I trained in water resources engineering as an undergraduate and went on to graduate degrees in climate change and water, and much of my work sits where those fields overlap. Over more than a decade, I have worked on surface water quality, transboundary river basins, integrated water resources management, and nature-based solutions for wetlands and floodplains. My PhD studies the hydrology and ecohydrologic connections of Tanguar Haor, a critical wetland in northeast Bangladesh.",
       "topics": [
         "Wetland and floodplain systems",
         "Integrated water resources management",
@@ -74,10 +74,7 @@
         "Surface water quality",
         "River morphology",
         "Source-to-sea management"
-      ],
-      "photo": "images/field-tanguar-haor.jpg",
-      "photo_alt": "Nureen Faiza Anisha on a boat during fieldwork at Tanguar Haor wetland, Bangladesh",
-      "caption": "Fieldwork at Tanguar Haor, northeast Bangladesh, 2022"
+      ]
     },
     {
       "id": "mitigation",
@@ -162,12 +159,16 @@
       "title": "Climate and water training for wetland and floodplain managers",
       "org": "Independent consultant · For government agencies and organizations",
       "years": "2024–present",
-      "desc": "Design and deliver workshops, by invitation of government agencies and organizations, that help floodplain and wetland managers integrate greenhouse gas emission reduction into their management plans. I also develop the training and education materials behind them, on how climate change and water systems connect: freshwater emissions, nature-based solutions, and climate-resilient water management.",
       "areas": [
         "water",
         "mitigation",
         "adaptation",
         "communities"
+      ],
+      "bullets": [
+        "Design and deliver workshops, by invitation of government agencies and organizations, for floodplain and wetland managers",
+        "Help managers integrate greenhouse gas emission reduction into their management plans",
+        "Develop training and education materials on freshwater emissions, nature-based solutions, and climate-resilient water management"
       ]
     },
     {
@@ -176,10 +177,13 @@
       "title": "Advisor to an early-stage climate startup",
       "org": "Independent consultant",
       "years": "2025–present",
-      "desc": "Advising a founder on shaping and launching a climate venture, from concept through launch planning.",
       "areas": [
         "mitigation",
         "policy"
+      ],
+      "bullets": [
+        "Advise a founder on shaping a climate venture",
+        "Support planning from concept through launch"
       ]
     },
     {
@@ -188,10 +192,13 @@
       "title": "Program and grant development for a grassroots organization",
       "org": "Independent consultant · Bangladesh (remote)",
       "years": "2025–present",
-      "desc": "Supporting a newly founded community organization with project management and grant development.",
       "areas": [
         "communities",
         "adaptation"
+      ],
+      "bullets": [
+        "Support a newly founded community organization in Bangladesh, working remotely",
+        "Lead project management and grant development"
       ]
     },
     {
@@ -200,11 +207,16 @@
       "title": "Freshwater's role in climate change mitigation",
       "org": "Stockholm International Water Institute (SIWI) · Consultant and Scientific Programme Committee Member",
       "years": "2020–2023",
-      "desc": "Led research with an international team of scientists on greenhouse gas emissions from freshwater systems, analyzed national climate plans (NDCs and NAPs), and developed net-zero guidance for policymakers and practitioners.",
       "areas": [
         "mitigation",
         "water",
         "policy"
+      ],
+      "bullets": [
+        "Led an international team of scientists researching greenhouse gas emissions from freshwater systems",
+        "Lead author of “Mitigation measures in freshwater ecosystems,” a chapter of SIWI's global report The Essential Drop to Net-Zero",
+        "Analyzed national climate plans (NDCs and NAPs) and developed net-zero guidance for policymakers and practitioners",
+        "Served on the Scientific Programme Committee for World Water Week"
       ]
     },
     {
@@ -213,12 +225,15 @@
       "title": "World Water Week sessions on nature-based solutions and adaptation–mitigation synergies",
       "org": "SIWI · Session coordinator",
       "years": "2020–2021",
-      "desc": "Designed and convened sessions with government, UN, and research speakers.",
       "areas": [
         "policy",
         "water",
         "mitigation",
         "adaptation"
+      ],
+      "bullets": [
+        "Designed and convened World Water Week sessions on nature-based solutions and adaptation–mitigation synergies",
+        "Brought together speakers from governments, UN agencies, and research institutions"
       ]
     },
     {
@@ -227,11 +242,16 @@
       "title": "Community wetland protection in Bangladesh",
       "org": "Daahuk · Research Consultant (Sociohydrology)",
       "years": "2022–2023",
-      "desc": "Co-designed and helped implement a project for climate-vulnerable communities in a wetland region, wrote proposals that secured national and international grants, and assessed impact and resilience. The project won the PMI South Asia Award 2023 (Contribution to Community).",
       "areas": [
         "communities",
         "water",
         "adaptation"
+      ],
+      "bullets": [
+        "Co-designed and helped implement a project for climate-vulnerable communities in a wetland region",
+        "Wrote proposals that secured national and international grants",
+        "Assessed project impact and community resilience",
+        "The project won the PMI South Asia Award 2023 (Contribution to Community)"
       ]
     },
     {
@@ -240,14 +260,18 @@
       "title": "System dynamics of Tanguar Haor wetland",
       "org": "Oregon State University · PhD research",
       "years": "2019–present",
-      "desc": "Building a system dynamics model of a seasonal wetland in northeast Bangladesh that couples hydrology with land use, agriculture, and livelihoods, to explore management and climate scenarios.",
       "areas": [
         "modeling",
         "water",
         "adaptation",
         "communities"
       ],
-      "link": "https://www.linkedin.com/posts/nureen-faiza-anisha-2b6716a1_my-doctoral-research-is-on-a-critical-wetland-ugcPost-7098491967101161472-oJQX/"
+      "link": "https://www.linkedin.com/posts/nureen-faiza-anisha-2b6716a1_my-doctoral-research-is-on-a-critical-wetland-ugcPost-7098491967101161472-oJQX/",
+      "bullets": [
+        "Building a system dynamics model of a seasonal wetland in northeast Bangladesh",
+        "Couples hydrology with land use, agriculture, and livelihoods",
+        "Explores how the wetland responds to climate and management scenarios"
+      ]
     },
     {
       "id": "osu-teaching",
@@ -255,10 +279,13 @@
       "title": "Graduate teaching in environmental sciences",
       "org": "Oregon State University · Graduate Teaching Assistant",
       "years": "2020–present",
-      "desc": "Taught and helped design graduate courses: Environmental Analysis, Environmental Perspectives and Methods, Sustainability Assessment, and Case Studies in Humanitarian Engineering.",
       "areas": [
         "modeling",
         "communities"
+      ],
+      "bullets": [
+        "Taught and helped design graduate courses in environmental sciences",
+        "Courses: Environmental Analysis, Environmental Perspectives and Methods, Sustainability Assessment, and Case Studies in Humanitarian Engineering"
       ]
     },
     {
@@ -267,11 +294,14 @@
       "title": "Research Fellow, water and climate adaptation",
       "org": "Alliance for Global Water Adaptation (AGWA)",
       "years": "2019–2020",
-      "desc": "Led research and policy recommendations on adaptation and mitigation in the water sector with partners including Wetlands International, Ramsar, IUCN, TNC, GIZ, UNFCCC, and UNDP.",
       "areas": [
         "adaptation",
         "policy",
         "water"
+      ],
+      "bullets": [
+        "Led research and policy recommendations on adaptation and mitigation in the water sector",
+        "Worked with partners including Wetlands International, Ramsar, IUCN, TNC, GIZ, UNFCCC, and UNDP"
       ]
     },
     {
@@ -280,13 +310,16 @@
       "title": "Valuing wetlands for a 1.5°C future",
       "org": "AGWA with Wetlands International, GIZ, and UNDP · Lead researcher",
       "years": "2019–2020",
-      "desc": "Led research on how wetlands can be built into national climate and biodiversity commitments.",
       "areas": [
         "water",
         "mitigation",
         "policy"
       ],
-      "link": "https://sdg.iisd.org/news/agwa-wetlands-international-brief-on-mitigation-potential-of-wetlands/"
+      "link": "https://sdg.iisd.org/news/agwa-wetlands-international-brief-on-mitigation-potential-of-wetlands/",
+      "bullets": [
+        "Led research on how wetlands can be built into national climate and biodiversity commitments",
+        "Lead author of the resulting report with Wetlands International"
+      ]
     },
     {
       "id": "source-to-sea",
@@ -294,13 +327,16 @@
       "title": "Source-to-sea approaches in national climate planning",
       "org": "SIWI · Researcher",
       "years": "2019",
-      "desc": "Examined how source-to-sea management appears in countries' NDCs and NAPs.",
       "areas": [
         "water",
         "adaptation",
         "policy"
       ],
-      "link": "https://siwi.org/publications/foundations-for-source-to-sea-management-toolkit"
+      "link": "https://siwi.org/publications/foundations-for-source-to-sea-management-toolkit",
+      "bullets": [
+        "Examined how source-to-sea management appears in countries' NDCs and NAPs",
+        "Contributed to SIWI's source-to-sea policy brief and toolkit"
+      ]
     },
     {
       "id": "mekong",
@@ -308,10 +344,12 @@
       "title": "Mekong Delta Climate Resilience Programme (inception)",
       "org": "GIZ and Viet Nam Ministry of Agriculture and Environment · Research Consultant",
       "years": "2017–2018",
-      "desc": "Supported inception of a transboundary basin resilience programme.",
       "areas": [
         "adaptation",
         "water"
+      ],
+      "bullets": [
+        "Supported the inception of a climate resilience programme for the transboundary Mekong Delta"
       ]
     },
     {
@@ -320,11 +358,14 @@
       "title": "Adaptation for climate-vulnerable offshore islands and charlands",
       "org": "UNDP Bangladesh and Department of Environment · Research Associate",
       "years": "2016–2017",
-      "desc": "Led the social dimension and hydrology input to a bankable adaptation project proposal.",
       "areas": [
         "adaptation",
         "communities",
         "water"
+      ],
+      "bullets": [
+        "Led the social dimension and hydrology input to a bankable adaptation project proposal",
+        "Focused on climate-vulnerable offshore islands and charlands in Bangladesh"
       ]
     },
     {
@@ -333,10 +374,13 @@
       "title": "Water security for marginalized communities, Karnali–Ganges basin",
       "org": "BRAC University C3ER with WaterAid · Research Associate",
       "years": "2016",
-      "desc": "Research on water access for communities across Nepal, India, and Bangladesh, funded by The Asia Foundation.",
       "areas": [
         "communities",
         "water"
+      ],
+      "bullets": [
+        "Researched water access for marginalized communities across Nepal, India, and Bangladesh",
+        "Funded by The Asia Foundation, in partnership with WaterAid"
       ]
     },
     {
@@ -345,10 +389,12 @@
       "title": "Climate Finance Transparency Mechanism",
       "org": "British Council Bangladesh (DFID-funded) · Researcher",
       "years": "2017",
-      "desc": "Research on transparency in climate finance flows.",
       "areas": [
         "policy",
         "adaptation"
+      ],
+      "bullets": [
+        "Researched transparency in climate finance flows in Bangladesh"
       ]
     },
     {
@@ -357,10 +403,13 @@
       "title": "Climate impacts on rivers and water quality",
       "org": "BRAC University, Centre for Climate Change and Environmental Research · Research Associate",
       "years": "2016–2017",
-      "desc": "Led research on climate impacts on river morphology, surface and groundwater quality, and water access.",
       "areas": [
         "water",
         "adaptation"
+      ],
+      "bullets": [
+        "Led research on climate impacts on river morphology",
+        "Assessed surface and groundwater quality and community water access"
       ]
     },
     {
@@ -369,11 +418,13 @@
       "title": "Climate Action Advisory Board",
       "org": "City of Corvallis, Oregon · Board member",
       "years": "2018–2020",
-      "desc": "Advised the city on its climate action work.",
       "areas": [
         "policy",
         "mitigation",
         "adaptation"
+      ],
+      "bullets": [
+        "Advised the City of Corvallis on its climate action work"
       ]
     },
     {
@@ -382,9 +433,11 @@
       "title": "Short-term technical advisor",
       "org": "National Wetland Trust, New Zealand",
       "years": "2021",
-      "desc": "Technical advice on wetland work.",
       "areas": [
         "water"
+      ],
+      "bullets": [
+        "Provided short-term technical advice on wetland work"
       ]
     },
     {
@@ -393,9 +446,12 @@
       "title": "Don't Pack a Pest for Academic Travelers",
       "org": "Oregon Sea Grant · Graduate Researcher and Student Ambassador",
       "years": "2020–2024",
-      "desc": "Co-designed, evaluated, and published on an invasive species prevention outreach program with state and national partners.",
       "areas": [
         "communities"
+      ],
+      "bullets": [
+        "Co-designed and evaluated an invasive species prevention outreach program",
+        "Worked with state and national partners and published on the results"
       ]
     },
     {
@@ -404,12 +460,14 @@
       "title": "Water and climate expert",
       "org": "Water Hub · Advocacy and outreach",
       "years": "2022–present",
-      "desc": "Advocacy and public outreach on water and climate.",
       "areas": [
         "policy",
         "communities"
       ],
-      "link": "https://colorofwater.waterhub.org/experts/nureen-faiza-anisha/"
+      "link": "https://colorofwater.waterhub.org/experts/nureen-faiza-anisha/",
+      "bullets": [
+        "Advocacy and public outreach on water and climate as a featured expert"
+      ]
     },
     {
       "id": "siwi-chapter",

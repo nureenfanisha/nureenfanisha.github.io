@@ -52,6 +52,14 @@ def page(title, desc, body):
 """
 
 
+def year_key(item):
+    """Newest first: sort by end year ('present' counts as latest), then start year."""
+    parts = item["years"].replace("–", "-").split("-")
+    start = int(parts[0][:4])
+    end = 9999 if "present" in parts[-1] else int(parts[-1][:4])
+    return (end, start)
+
+
 def area_tags(item, skip=None):
     return "".join(
         f'<a class="tag" href="{AREAS[a]["slug"]}.html">{e(AREAS[a]["name"])}</a>'
@@ -64,6 +72,8 @@ def item_html(item, skip_area=None, show_type=False):
         title = f'<a href="{e(item["link"])}">{title} ↗</a>'
     kind = f'<span class="kind">{TYPE_SHORT[item["type"]]}</span>' if show_type else ""
     desc = f'<p class="desc">{e(item["desc"])}</p>' if item.get("desc") else ""
+    if item.get("bullets"):
+        desc = '<ul class="points">' + "".join(f"<li>{e(b)}</li>" for b in item["bullets"]) + "</ul>"
     return f"""<li class="item">
   <div class="when">{e(item['years'])}</div>
   <div>
@@ -144,7 +154,7 @@ def build_area(a):
     mine = [i for i in ITEMS if a["id"] in i["areas"]]
     sections = []
     for t in ("work", "pub", "talk"):
-        rows = [i for i in mine if i["type"] == t]
+        rows = sorted((i for i in mine if i["type"] == t), key=year_key, reverse=True)
         if rows:
             sections.append(f'<h2>{TYPE_LABEL[t]} <span class="count">{len(rows)}</span></h2>'
                             f'<ul class="items">{"".join(item_html(i, a["id"]) for i in rows)}</ul>')

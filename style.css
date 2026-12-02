@@ -55,6 +55,8 @@ section.alt{background:var(--alt)}
 .item h3 a{text-decoration:none} .item h3 a:hover{text-decoration:underline}
 .org{margin:4px 0 0;color:var(--muted);font-size:15.5px}
 .desc{margin:8px 0 0}
+.points{margin:8px 0 0;padding-left:20px}
+.points li{margin:3px 0}
 .kind{display:inline-block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-bottom:4px}
 .tags{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-size:13px;background:var(--accent-soft);color:#0b4a46;border-radius:4px;padding:2px 9px;text-decoration:none}
