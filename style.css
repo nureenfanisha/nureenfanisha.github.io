@@ -64,6 +64,10 @@ section.alt{background:var(--alt)}
 
 .area-head{padding:44px 0 36px;background:var(--alt)}
 .back{text-decoration:none;font-weight:600;font-size:15px;display:inline-block;margin-bottom:18px}
+.area-grid{display:grid;grid-template-columns:1fr 380px;gap:40px;align-items:center}
+.area-photo{margin:0}
+.area-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+.area-photo figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 .label{font:600 13px var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:30px 0 0}
 .topics{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .topics li{background:#fff;border:1px solid var(--line);border-radius:6px;padding:5px 12px;font-size:15px}
@@ -85,6 +89,7 @@ footer .fine{font-size:14px;opacity:.6;margin-top:24px}
   .portrait{width:150px;height:150px} .portrait.placeholder{font-size:44px}
   .stats{grid-template-columns:1fr 1fr}
   .caps{grid-template-columns:1fr}
+  .area-grid{grid-template-columns:1fr;gap:24px}
   .item{grid-template-columns:1fr;gap:4px}
   .awards{columns:1}
   .top nav a{margin-left:14px}

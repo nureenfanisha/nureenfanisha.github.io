@@ -74,7 +74,10 @@
         "Surface water quality",
         "River morphology",
         "Source-to-sea management"
-      ]
+      ],
+      "photo": "images/field-tanguar-haor.jpg",
+      "photo_alt": "Nureen Faiza Anisha on a boat during fieldwork at Tanguar Haor wetland, Bangladesh",
+      "caption": "Fieldwork at Tanguar Haor, northeast Bangladesh, 2022"
     },
     {
       "id": "mitigation",
@@ -156,27 +159,14 @@
     {
       "id": "consulting-workshops",
       "type": "work",
-      "title": "Workshops on greenhouse gas reduction for floodplain and wetland managers",
-      "org": "Independent consultant",
+      "title": "Climate and water training for wetland and floodplain managers",
+      "org": "Independent consultant · For government agencies and organizations",
       "years": "2024–present",
-      "desc": "Designed and delivered training, by invitation of governments and organizations, on integrating emission reduction into floodplain and wetland management plans.",
+      "desc": "Design and deliver workshops, by invitation of government agencies and organizations, that help floodplain and wetland managers integrate greenhouse gas emission reduction into their management plans. I also develop the training and education materials behind them, on how climate change and water systems connect: freshwater emissions, nature-based solutions, and climate-resilient water management.",
       "areas": [
+        "water",
         "mitigation",
-        "water",
-        "communities"
-      ]
-    },
-    {
-      "id": "consulting-materials",
-      "type": "work",
-      "title": "Climate–water training materials",
-      "org": "Independent consultant",
-      "years": "2024–present",
-      "desc": "Developed workshop and training materials on the intersection of climate change and water for organizations working in the sector.",
-      "areas": [
-        "water",
         "adaptation",
-        "mitigation",
         "communities"
       ]
     },
@@ -256,7 +246,8 @@
         "water",
         "adaptation",
         "communities"
-      ]
+      ],
+      "link": "https://www.linkedin.com/posts/nureen-faiza-anisha-2b6716a1_my-doctoral-research-is-on-a-critical-wetland-ugcPost-7098491967101161472-oJQX/"
     },
     {
       "id": "osu-teaching",
@@ -294,7 +285,8 @@
         "water",
         "mitigation",
         "policy"
-      ]
+      ],
+      "link": "https://sdg.iisd.org/news/agwa-wetlands-international-brief-on-mitigation-potential-of-wetlands/"
     },
     {
       "id": "source-to-sea",
@@ -307,7 +299,8 @@
         "water",
         "adaptation",
         "policy"
-      ]
+      ],
+      "link": "https://siwi.org/publications/foundations-for-source-to-sea-management-toolkit"
     },
     {
       "id": "mekong",
@@ -415,7 +408,8 @@
       "areas": [
         "policy",
         "communities"
-      ]
+      ],
+      "link": "https://colorofwater.waterhub.org/experts/nureen-faiza-anisha/"
     },
     {
       "id": "siwi-chapter",
@@ -428,7 +422,8 @@
         "mitigation",
         "water",
         "policy"
-      ]
+      ],
+      "link": "https://siwi.org/wp-content/uploads/2022/11/the-essential-drop-to-reach-net-zero_chapter-5.pdf"
     },
     {
       "id": "nbs-chapter",
@@ -441,7 +436,8 @@
         "water",
         "adaptation",
         "communities"
-      ]
+      ],
+      "link": "https://shop.elsevier.com/books/nature-based-solutions-and-water-security/cassin/978-0-12-819871-1"
     },
     {
       "id": "valuing-wetlands",
@@ -454,7 +450,8 @@
         "water",
         "mitigation",
         "policy"
-      ]
+      ],
+      "link": "https://www.wetlands.org/publication/locking-carbon-in-wetlands/"
     },
     {
       "id": "adaptations-thirst",
@@ -467,7 +464,8 @@
         "adaptation",
         "policy",
         "water"
-      ]
+      ],
+      "link": "https://www.alliance4water.org/resources/gca-water-background-paper"
     },
     {
       "id": "s2s-brief",
@@ -505,7 +503,8 @@
         "communities",
         "water",
         "adaptation"
-      ]
+      ],
+      "link": "https://www.researchgate.net/publication/311739886_COMPARATIVE_STUDY_OF_ACCESS_TO_SAFE_DRINKING_WATER_IN_TWO_COASTAL_DISTRICTS_OF_BANGLADESH"
     },
     {
       "id": "jamuna",
@@ -516,7 +515,8 @@
       "desc": "",
       "areas": [
         "water"
-      ]
+      ],
+      "link": "https://www.academia.edu/20268384/ASSESSMENT_OF_RELATIOSHIP_OF_CLIMATIC_HYDROLOGIC_AND_SURFACE_WATER_QUALITY_PARAMETERS_IN_JAMUNA_RIVER"
     },
     {
       "id": "buriganga",
@@ -577,7 +577,21 @@
       "desc": "",
       "areas": [
         "mitigation"
-      ]
+      ],
+      "link": "https://www.youtube.com/watch?v=66RQmmwqPLE"
+    },
+    {
+      "id": "siwi-interview",
+      "type": "talk",
+      "title": "What role does freshwater play in climate mitigation? Three questions to Nureen Faiza Anisha",
+      "org": "Stockholm International Water Institute · Interview",
+      "years": "2023",
+      "areas": [
+        "mitigation",
+        "water",
+        "policy"
+      ],
+      "link": "https://siwi.org/news/what-role-does-freshwater-play-in-climate-mitigation-3-questions-to-nureen-faiza-anisha"
     },
     {
       "id": "cop27",
@@ -590,7 +604,8 @@
         "communities",
         "policy",
         "adaptation"
-      ]
+      ],
+      "link": "https://www.wedonthavetime.org/play?4f28f318_page=2&ac_vh_s=link&lwrt=%23%2Fsearch%2Flb2wm3jvn5iue2kpmrewkmsqiuwwsrd2%3Fq%3Dwater"
     },
     {
       "id": "one-water",
@@ -616,19 +631,21 @@
         "mitigation",
         "water",
         "policy"
-      ]
+      ],
+      "link": "https://youtu.be/dSh0cFWqAIk"
     },
     {
       "id": "uswa-symposium",
       "type": "talk",
       "title": "State of the science: Water and climate mitigation",
       "org": "International Water and Climate Mitigation Symposium, US Water Alliance · Speaker",
-      "years": "2022",
+      "years": "2021",
       "desc": "",
       "areas": [
         "mitigation",
         "policy"
-      ]
+      ],
+      "link": "https://youtu.be/z50Tu2mCdmM"
     },
     {
       "id": "bonn",
@@ -640,7 +657,8 @@
       "areas": [
         "mitigation",
         "policy"
-      ]
+      ],
+      "link": "https://www.youtube.com/watch?v=YzaqkcztDO4"
     },
     {
       "id": "www-2021",
@@ -652,7 +670,21 @@
       "areas": [
         "mitigation",
         "policy"
-      ]
+      ],
+      "link": "https://youtu.be/wcJ5EdgTJG8"
+    },
+    {
+      "id": "www-2021-crises",
+      "type": "talk",
+      "title": "Navigating multiple crises: Between adaptation and mitigation",
+      "org": "World Water Week 2021 · Panelist",
+      "years": "2021",
+      "areas": [
+        "adaptation",
+        "mitigation",
+        "policy"
+      ],
+      "link": "https://youtu.be/Ip75_PIPtMg"
     }
   ],
   "awards": [
@@ -683,6 +715,10 @@
     [
       "Asia Foundation Development Fellowship",
       "2017"
+    ],
+    [
+      "Peer reviewer, Society of Wetland Scientists",
+      ""
     ]
   ]
 }

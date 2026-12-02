@@ -132,7 +132,7 @@ def build_home():
 </div></section>
 
 <section class="alt"><div class="wrap">
-  <h2>Awards and fellowships</h2>
+  <h2>Awards, fellowships, and service</h2>
   <ul class="awards">{awards}</ul>
 </div></section>
 </main>"""
@@ -149,11 +149,18 @@ def build_area(a):
             sections.append(f'<h2>{TYPE_LABEL[t]} <span class="count">{len(rows)}</span></h2>'
                             f'<ul class="items">{"".join(item_html(i, a["id"]) for i in rows)}</ul>')
     topics = "".join(f"<li>{e(t)}</li>" for t in a["topics"])
+    photo = (f'<figure class="area-photo"><img src="{e(a["photo"])}" alt="{e(a.get("photo_alt", ""))}">'
+             f'<figcaption>{e(a.get("caption", ""))}</figcaption></figure>') if a.get("photo") else ""
     body = f"""<main>
 <section class="area-head"><div class="wrap">
   <a class="back" href="index.html#areas">← All areas</a>
+  <div class="{'area-grid' if photo else ''}">
+  <div>
   <h1>{e(a['name'])}</h1>
   <p class="lead">{e(a['summary'])}</p>
+  </div>
+  {photo}
+  </div>
   <h2 class="label">Expertise</h2>
   <ul class="topics">{topics}</ul>
 </div></section>
