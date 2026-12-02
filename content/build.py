@@ -48,6 +48,7 @@ def page(title, desc, body):
     <li><span>Email</span><a href="mailto:{e(P['email'])}">{e(P['email'])}</a></li>
     <li><span>Phone</span><a href="tel:+1{e(P['phone'].replace('-', ''))}">{e(P['phone'])}</a></li>
     <li><span>LinkedIn</span><a href="{e(P['linkedin'])}">linkedin.com/in/nureen-faiza-anisha</a></li>
+    <li><span>Scholar</span><a href="{e(P['scholar'])}">Google Scholar profile</a></li>
   </ul>
   <p class="fine">© {e(P['name'])}</p>
 </div></footer>
@@ -96,6 +97,16 @@ def portrait():
     return f'<div class="portrait placeholder" aria-hidden="true">{initials}</div>'
 
 
+def id_block():
+    aff = "".join(f"<span>{e(x)}</span>" for x in P.get("affiliation", []))
+    li = P["linkedin"].rstrip("/").split("linkedin.com/")[-1]
+    return (f'<div class="id"><b>{e(P["name"])}</b><p class="aff">{aff}</p>'
+            f'<p class="links"><a href="mailto:{e(P["email"])}">{e(P["email"])}</a>'
+            f'<a href="tel:+1{e(P["phone"].replace("-", ""))}">{e(P["phone"])}</a>'
+            f'<a href="{e(P["linkedin"])}">LinkedIn</a>'
+            f'<a href="{e(P["scholar"])}">Google Scholar</a></p></div>')
+
+
 def area_cards(exclude=None):
     out = []
     for a in DATA["areas"]:
@@ -127,7 +138,10 @@ def build_home():
     cv_btn = f'<a class="btn" href="{CV}">Download CV</a>' if HAS_CV else ""
     body = f"""<main>
 <section class="hero"><div class="wrap hero-grid">
-  {portrait()}
+  <div class="id-card">
+    {portrait()}
+    {id_block()}
+  </div>
   <div>
     <p class="open"><a href="#contact">{e(P['open_badge'])}</a></p>
     <p class="eyebrow">{e(P['title'])}</p>
@@ -173,7 +187,8 @@ def build_home():
 def build_area(a):
     mine = [i for i in ITEMS if a["id"] in i["areas"]]
     sections = []
-    for t in ("course", "work", "pub", "talk"):
+    order = ("course", "work", "pub", "talk") if a["id"] == "academic" else ("work", "course", "pub", "talk")
+    for t in order:
         rows = sorted((i for i in mine if i["type"] == t), key=year_key, reverse=True)
         pin = a.get("pin_first", [])
         rows.sort(key=lambda i: pin.index(i["id"]) if i["id"] in pin else len(pin))

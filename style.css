@@ -24,6 +24,12 @@ section.alt{background:var(--alt)}
 .hero-grid{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:center}
 .portrait{width:240px;height:240px;border-radius:50%;object-fit:cover;display:block;box-shadow:0 0 0 6px var(--accent-soft),0 8px 24px rgba(15,95,90,.15)}
 .portrait.placeholder{background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font:500 64px var(--serif)}
+.id-card{display:flex;flex-direction:column;align-items:center;text-align:center}
+.id{margin-top:22px;font-size:15px;line-height:1.5}
+.id b{display:block;font:500 20px var(--serif);color:var(--ink)}
+.id .aff{margin:4px 0 0;color:var(--muted)} .id .aff span{display:block}
+.id .links{margin:10px 0 0} .id .links a{display:block;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.id .links a:hover{text-decoration:underline}
 .eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:600;color:var(--accent);margin:0 0 10px}
 .lead{font-size:19px;color:var(--muted);max-width:68ch;margin:18px 0 0}
 .actions{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
@@ -88,7 +94,8 @@ footer .fine{font-size:14px;opacity:.6;margin-top:24px}
   body{font-size:16px}
   section{padding:40px 0}
   .hero-grid{grid-template-columns:1fr;gap:24px}
-  .portrait{width:150px;height:150px} .portrait.placeholder{font-size:44px}
+  .id{margin-top:16px}
+  .portrait{width:150px;height:150px;flex:none} .portrait.placeholder{font-size:44px}
   .stats{grid-template-columns:1fr 1fr}
   .caps{grid-template-columns:1fr}
   .area-grid{grid-template-columns:1fr;gap:24px}
