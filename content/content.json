@@ -170,28 +170,34 @@
     },
     {
       "id": "academic",
-      "slug": "teaching-and-academic-work",
-      "name": "Teaching and academic work",
-      "short": "University teaching, course and module design, and academic research at Oregon State University and BRAC University.",
-      "summary": "My academic work spans research and teaching. At Oregon State University, I co-instructed and helped design undergraduate and graduate courses in environmental analysis, environmental methods, sustainability assessment, and humanitarian engineering, supporting more than 1,000 students in large in-person and online classes from 2020 through spring 2026. At BRAC University in Bangladesh, I co-instructed a Master of Public Health course on environment, health, and climate change, designing and teaching its climate modules, and gave guest lectures on climate change to undergraduate students. I build my classes around systems thinking and real-world cases so that students can apply what they learn in their own fields.",
+      "slug": "teaching-and-mentoring",
+      "name": "Teaching and mentoring",
+      "short": "Courses I have taught and helped design, and students I have mentored, at Oregon State University and BRAC University.",
+      "summary": "I have taught and mentored students at Oregon State University and BRAC University. At Oregon State, I have been a co-instructor and graduate teaching assistant for undergraduate and graduate courses since 2020. I have helped revise curricula, taught environmental analysis tools, and mentored students through their term projects.",
       "topics": [
-        "Undergraduate and graduate teaching",
-        "Course and module design",
-        "Large in-person and online classes",
-        "Systems thinking",
-        "Environmental analysis and methods",
-        "Sustainability assessment",
-        "Humanitarian engineering",
-        "Nature-based solutions",
-        "Climate change, environment, and health",
+        "Course design and curriculum revision",
+        "Co-instruction and graduate teaching assistance",
         "Student mentoring and term projects",
+        "GIS and Google Earth Engine",
+        "System dynamics (Vensim)",
+        "Hydrologic modeling (HEC-HMS, HEC-GeoHMS)",
+        "Nature-based solutions",
+        "Climate-induced human migration",
+        "Greenhouse gas tracking and reduction",
+        "Humanitarian engineering",
         "Extension and community engagement"
       ],
       "cv": "cv/Nureen-Anisha-CV-academic.pdf",
       "pin_first": [
-        "osu-teaching",
-        "brac-teaching"
-      ]
+        "hest",
+        "ensc520",
+        "ensc515",
+        "ensc517",
+        "brac-guest"
+      ],
+      "labels": {
+        "work": "Research and outreach"
+      }
     }
   ],
   "items": [
@@ -321,37 +327,82 @@
       ]
     },
     {
-      "id": "osu-teaching",
-      "type": "work",
-      "title": "University teaching and course design in environmental sciences",
-      "org": "Oregon State University · Co-Instructor and Graduate Teaching Assistant",
-      "years": "2020–2026",
+      "id": "hest",
+      "type": "course",
+      "title": "Multidisciplinary Case Studies in Humanitarian Engineering, Science, and Technology (HEST 412/512)",
+      "org": "Oregon State University · Co-Instructor",
+      "years": "2022–2024",
       "areas": [
-        "modeling",
-        "communities",
-        "academic"
+        "academic",
+        "communities"
       ],
       "bullets": [
-        "Multidisciplinary Case Studies in Humanitarian Engineering, Science, and Technology (HEST 412/512), Co-Instructor: co-designed the curriculum and taught undergraduate and graduate students, many of them engineers preparing for humanitarian work. The course covers how to design solutions such as water and sanitation in refugee camps or technology for rural communities in developing countries, where needs and constraints differ from those in the U.S. Mentored student term projects on humanitarian solutions.",
-        "Environmental Analysis (ENSC 520), core graduate course: designed modules on system dynamics, water resources, and climate change; led class discussions and mentored student term projects.",
-        "Environmental Perspectives and Methods (ENSC 515), core graduate course: co-developed the nature-based solutions module and term project and designed modules on climate migration and water resources, for in-person and online classes.",
-        "Sustainability Assessment (ENSC 517): guided students through methods for evaluating progress toward environmental management and sustainability goals.",
-        "Supported more than 1,000 students across these courses, including working professionals and international students learning on campus and online."
+        "Co-instructed the course and updated its curriculum and course content",
+        "Taught several classes of undergraduate and graduate students, many of them engineers preparing for humanitarian work",
+        "Taught how to design solutions for developing-country contexts, such as water and sanitation in refugee camps or technology for rural communities, where needs and constraints differ from those in the U.S.",
+        "Mentored students on term projects designing humanitarian solutions"
       ]
     },
     {
-      "id": "brac-teaching",
-      "type": "work",
-      "title": "University teaching and guest lecturing on climate change",
-      "org": "BRAC University · Co-Instructor and Guest Lecturer",
-      "years": "2016–2017",
+      "id": "ensc520",
+      "type": "course",
+      "title": "Environmental Analysis (ENSC 520)",
+      "org": "Oregon State University · Graduate Teaching Assistant",
+      "years": "2020–2026",
       "areas": [
         "academic",
-        "adaptation"
+        "modeling"
       ],
       "bullets": [
-        "Environment, Health and Climate Change (MPH 541), James P. Grant School of Public Health, Co-Instructor: helped design the curriculum, and designed and taught modules on climate change impacts and adaptation for a class of about 50 Master of Public Health students",
-        "Guest lecturer on climate change in undergraduate courses"
+        "Core graduate course in the Environmental Sciences Graduate Program, focused on tools for environmental analysis",
+        "Taught students GIS analysis with open-source tools and Google Earth Engine, system dynamics analysis in Vensim, and hydrologic modeling with tools such as HEC-HMS and HEC-GeoHMS",
+        "Guided students throughout the course and mentored their term projects"
+      ]
+    },
+    {
+      "id": "ensc515",
+      "type": "course",
+      "title": "Environmental Perspectives and Methods (ENSC 515)",
+      "org": "Oregon State University · Graduate Teaching Assistant",
+      "years": "2020–2026",
+      "areas": [
+        "academic",
+        "communities"
+      ],
+      "bullets": [
+        "Core graduate course in the Environmental Sciences Graduate Program",
+        "Played a major role in revising the curriculum, and helped introduce nature-based solutions to the course, which became the basis of the final project",
+        "Teach a module on climate change–induced human migration: how to study human-centered environmental issues, track them, and assess their impacts",
+        "Taught and guided many students in person and online"
+      ]
+    },
+    {
+      "id": "ensc517",
+      "type": "course",
+      "title": "Sustainability Assessment (ENSC 517)",
+      "org": "Oregon State University · Graduate Teaching Assistant",
+      "years": "2023–2024",
+      "areas": [
+        "academic",
+        "mitigation"
+      ],
+      "bullets": [
+        "Graduate course on methods for evaluating progress toward environmental management and sustainability goals",
+        "Supported the lead instructor, including grading",
+        "Brought in expertise on greenhouse gas emission tracking and reduction, and guided students through course material and term projects"
+      ]
+    },
+    {
+      "id": "brac-guest",
+      "type": "course",
+      "title": "Guest lecturing on climate change and water resources",
+      "org": "BRAC University, Bangladesh · Guest Lecturer",
+      "years": "2016–2017",
+      "areas": [
+        "academic"
+      ],
+      "bullets": [
+        "Guest lectures on climate change and water resources for university students"
       ]
     },
     {

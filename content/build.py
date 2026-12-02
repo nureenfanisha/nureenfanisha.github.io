@@ -13,8 +13,8 @@ P = DATA["person"]
 AREAS = {a["id"]: a for a in DATA["areas"]}
 ITEMS = DATA["items"]
 BY_ID = {i["id"]: i for i in ITEMS}
-TYPE_LABEL = {"work": "Projects and experience", "pub": "Publications and reports", "talk": "Speaking and engagement"}
-TYPE_SHORT = {"work": "Project", "pub": "Publication", "talk": "Speaking"}
+TYPE_LABEL = {"course": "Courses", "work": "Projects and experience", "pub": "Publications and reports", "talk": "Speaking and engagement"}
+TYPE_SHORT = {"course": "Course", "work": "Project", "pub": "Publication", "talk": "Speaking"}
 
 e = html.escape
 HAS_PHOTO = (ROOT / "images" / "profile.jpg").exists()
@@ -173,12 +173,12 @@ def build_home():
 def build_area(a):
     mine = [i for i in ITEMS if a["id"] in i["areas"]]
     sections = []
-    for t in ("work", "pub", "talk"):
+    for t in ("course", "work", "pub", "talk"):
         rows = sorted((i for i in mine if i["type"] == t), key=year_key, reverse=True)
         pin = a.get("pin_first", [])
         rows.sort(key=lambda i: pin.index(i["id"]) if i["id"] in pin else len(pin))
         if rows:
-            sections.append(f'<h2>{TYPE_LABEL[t]} <span class="count">{len(rows)}</span></h2>'
+            sections.append(f'<h2>{a.get("labels", {}).get(t, TYPE_LABEL[t])} <span class="count">{len(rows)}</span></h2>'
                             f'<ul class="items">{"".join(item_html(i, a["id"]) for i in rows)}</ul>')
     topics = "".join(f"<li>{e(t)}</li>" for t in a["topics"])
     photo = (f'<figure class="area-photo"><img src="{e(a["photo"])}" alt="{e(a.get("photo_alt", ""))}">'
