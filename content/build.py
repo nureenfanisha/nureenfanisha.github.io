@@ -8,6 +8,8 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+import hashlib
+CSS_V = hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:8]  # changes when style.css changes, so browsers reload it
 DATA = json.loads((ROOT / "content" / "content.json").read_text(encoding="utf-8"))
 P = DATA["person"]
 AREAS = {a["id"]: a for a in DATA["areas"]}
@@ -33,7 +35,7 @@ def page(title, desc, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v={CSS_V}">
 </head>
 <body>
 <header class="top"><div class="wrap">
