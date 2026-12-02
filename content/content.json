@@ -170,22 +170,28 @@
     },
     {
       "id": "academic",
-      "slug": "teaching-and-academic-research",
-      "name": "Teaching and academic research",
-      "short": "University teaching, course design, and peer-reviewed research from BRAC University to Oregon State University.",
-      "summary": "My academic work spans research and teaching at BRAC University in Bangladesh and Oregon State University. At Oregon State, I have taught and helped design graduate courses in environmental analysis, sustainability assessment, and environmental methods, and I am completing a PhD that uses system dynamics modeling to study an ecologically critical wetland. My research covers climate impacts on rivers and water quality, wetland hydrology, nature-based solutions, and water security, and has been published in journals, books, and conference proceedings.",
+      "slug": "teaching-and-academic-work",
+      "name": "Teaching and academic work",
+      "short": "University teaching, course and module design, and academic research at Oregon State University and BRAC University.",
+      "summary": "My academic work spans research and teaching. At Oregon State University, I co-instructed and helped design undergraduate and graduate courses in environmental analysis, environmental methods, sustainability assessment, and humanitarian engineering, supporting more than 1,000 students in large in-person and online classes from 2020 through spring 2026. At BRAC University in Bangladesh, I co-instructed a Master of Public Health course on environment, health, and climate change, designing and teaching its climate modules, and gave guest lectures on climate change to undergraduate students. I build my classes around systems thinking and real-world cases so that students can apply what they learn in their own fields.",
       "topics": [
-        "Graduate teaching in environmental sciences",
-        "Course design and curriculum development",
+        "Undergraduate and graduate teaching",
+        "Course and module design",
+        "Large in-person and online classes",
+        "Systems thinking",
         "Environmental analysis and methods",
         "Sustainability assessment",
-        "System dynamics modeling",
-        "Wetland hydrology",
-        "Climate impacts on rivers and water quality",
-        "Research design and mentoring",
-        "Peer-reviewed publishing"
+        "Humanitarian engineering",
+        "Nature-based solutions",
+        "Climate change, environment, and health",
+        "Student mentoring and term projects",
+        "Extension and community engagement"
       ],
-      "cv": "cv/Nureen-Anisha-CV-academic.pdf"
+      "cv": "cv/Nureen-Anisha-CV-academic.pdf",
+      "pin_first": [
+        "osu-teaching",
+        "brac-teaching"
+      ]
     }
   ],
   "items": [
@@ -317,17 +323,35 @@
     {
       "id": "osu-teaching",
       "type": "work",
-      "title": "Graduate teaching in environmental sciences",
-      "org": "Oregon State University · Graduate Teaching Assistant",
-      "years": "2020–present",
+      "title": "University teaching and course design in environmental sciences",
+      "org": "Oregon State University · Co-Instructor and Graduate Teaching Assistant",
+      "years": "2020–2026",
       "areas": [
         "modeling",
         "communities",
         "academic"
       ],
       "bullets": [
-        "Taught and helped design graduate courses in environmental sciences",
-        "Courses: Environmental Analysis, Environmental Perspectives and Methods, Sustainability Assessment, and Case Studies in Humanitarian Engineering"
+        "Multidisciplinary Case Studies in Humanitarian Engineering, Science, and Technology (HEST 412/512), Co-Instructor: co-designed the curriculum and taught undergraduate and graduate students, many of them engineers preparing for humanitarian work. The course covers how to design solutions such as water and sanitation in refugee camps or technology for rural communities in developing countries, where needs and constraints differ from those in the U.S. Mentored student term projects on humanitarian solutions.",
+        "Environmental Analysis (ENSC 520), core graduate course: designed modules on system dynamics, water resources, and climate change; led class discussions and mentored student term projects.",
+        "Environmental Perspectives and Methods (ENSC 515), core graduate course: co-developed the nature-based solutions module and term project and designed modules on climate migration and water resources, for in-person and online classes.",
+        "Sustainability Assessment (ENSC 517): guided students through methods for evaluating progress toward environmental management and sustainability goals.",
+        "Supported more than 1,000 students across these courses, including working professionals and international students learning on campus and online."
+      ]
+    },
+    {
+      "id": "brac-teaching",
+      "type": "work",
+      "title": "University teaching and guest lecturing on climate change",
+      "org": "BRAC University · Co-Instructor and Guest Lecturer",
+      "years": "2016–2017",
+      "areas": [
+        "academic",
+        "adaptation"
+      ],
+      "bullets": [
+        "Environment, Health and Climate Change (MPH 541), James P. Grant School of Public Health, Co-Instructor: helped design the curriculum, and designed and taught modules on climate change impacts and adaptation for a class of about 50 Master of Public Health students",
+        "Guest lecturer on climate change in undergraduate courses"
       ]
     },
     {
@@ -418,8 +442,7 @@
       "years": "2016",
       "areas": [
         "communities",
-        "water",
-        "academic"
+        "water"
       ],
       "bullets": [
         "Researched water access for marginalized communities across Nepal, India, and Bangladesh",
@@ -449,8 +472,7 @@
       "areas": [
         "water",
         "adaptation",
-        "modeling",
-        "academic"
+        "modeling"
       ],
       "bullets": [
         "Led research on climate impacts on river morphology",
@@ -476,7 +498,7 @@
       "id": "sea-grant",
       "type": "work",
       "title": "Don't Pack a Pest: invasive species prevention for academic travelers",
-      "org": "Oregon Sea Grant · Graduate Researcher and Student Ambassador",
+      "org": "Oregon Sea Grant and Oregon State University Extension · Graduate Assistant",
       "years": "2020–2024",
       "areas": [
         "communities",
@@ -484,9 +506,10 @@
         "academic"
       ],
       "bullets": [
-        "Co-designed, delivered, and evaluated a national outreach program to stop academic travelers from unknowingly carrying invasive species across borders",
-        "Worked with federal and state partners, including U.S. Customs and Border Protection, USDA, the U.S. Forest Service, and state departments of agriculture",
-        "Co-author of a peer-reviewed paper on the program (in press)"
+        "Co-designed, delivered, and evaluated Don't Pack a Pest for Academic Travelers, a national outreach program to stop university travelers from unknowingly carrying invasive species across borders",
+        "Worked closely with Oregon Sea Grant, university Extension educators, and federal and state partners, including U.S. Customs and Border Protection, USDA, the U.S. Forest Service, and state departments of agriculture",
+        "Led community and stakeholder engagement across multiple universities",
+        "Co-author of a peer-reviewed paper (in press) on how universities and Extension educators can reach academic travelers through invasive species prevention programming"
       ]
     },
     {
@@ -585,8 +608,7 @@
       "areas": [
         "water",
         "adaptation",
-        "modeling",
-        "academic"
+        "modeling"
       ]
     },
     {
@@ -599,8 +621,7 @@
       "areas": [
         "communities",
         "water",
-        "adaptation",
-        "academic"
+        "adaptation"
       ],
       "link": "https://www.researchgate.net/publication/311739886_COMPARATIVE_STUDY_OF_ACCESS_TO_SAFE_DRINKING_WATER_IN_TWO_COASTAL_DISTRICTS_OF_BANGLADESH"
     },
@@ -613,8 +634,7 @@
       "desc": "",
       "areas": [
         "water",
-        "modeling",
-        "academic"
+        "modeling"
       ],
       "link": "https://www.academia.edu/20268384/ASSESSMENT_OF_RELATIOSHIP_OF_CLIMATIC_HYDROLOGIC_AND_SURFACE_WATER_QUALITY_PARAMETERS_IN_JAMUNA_RIVER"
     },
@@ -627,8 +647,7 @@
       "desc": "",
       "areas": [
         "water",
-        "modeling",
-        "academic"
+        "modeling"
       ]
     },
     {
@@ -641,8 +660,7 @@
       "areas": [
         "water",
         "adaptation",
-        "modeling",
-        "academic"
+        "modeling"
       ]
     },
     {
@@ -747,8 +765,7 @@
       "desc": "",
       "areas": [
         "mitigation",
-        "policy",
-        "academic"
+        "policy"
       ],
       "link": "https://youtu.be/z50Tu2mCdmM"
     },

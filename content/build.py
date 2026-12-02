@@ -175,6 +175,8 @@ def build_area(a):
     sections = []
     for t in ("work", "pub", "talk"):
         rows = sorted((i for i in mine if i["type"] == t), key=year_key, reverse=True)
+        pin = a.get("pin_first", [])
+        rows.sort(key=lambda i: pin.index(i["id"]) if i["id"] in pin else len(pin))
         if rows:
             sections.append(f'<h2>{TYPE_LABEL[t]} <span class="count">{len(rows)}</span></h2>'
                             f'<ul class="items">{"".join(item_html(i, a["id"]) for i in rows)}</ul>')
