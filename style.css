@@ -22,7 +22,7 @@ section.alt{background:var(--alt)}
 
 .hero{padding:64px 0 56px}
 .hero-grid{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:center}
-.portrait{width:240px;height:240px;border-radius:50%;object-fit:cover;display:block}
+.portrait{width:240px;height:240px;border-radius:50%;object-fit:cover;display:block;box-shadow:0 0 0 6px var(--accent-soft),0 8px 24px rgba(15,95,90,.15)}
 .portrait.placeholder{background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font:500 64px var(--serif)}
 .eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:600;color:var(--accent);margin:0 0 10px}
 .lead{font-size:19px;color:var(--muted);max-width:68ch;margin:18px 0 0}
