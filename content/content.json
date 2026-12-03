@@ -59,6 +59,10 @@
     [
       "Environmental policy and planning",
       "Management plans and policy guidance with governments, development banks, international organizations, and NGOs, pairing the technical science with the social side of putting solutions into practice."
+    ],
+    [
+      "Environmental regulation and compliance",
+      "Working fluency in the Clean Water Act, NEPA, and the documents they require, from academic training and professional work with agencies, applied to environmental review, permitting, and compliance support."
     ]
   ],
   "highlights": [
@@ -149,6 +153,22 @@
       "cv": "cv/Nureen-Anisha-CV-policy.pdf",
       "photo": "images/area-policy-and-global-engagement.jpg",
       "photo_alt": "Nureen Faiza Anisha seated at a meeting table with a name card"
+    },
+    {
+      "id": "compliance",
+      "slug": "environmental-regulation-and-compliance",
+      "name": "Environmental Regulation and Compliance",
+      "short": "Clean Water Act, NEPA, environmental review, and regulatory analysis.",
+      "summary": "I am fluent in the environmental regulations and documents that guide how projects are planned, permitted, and reviewed, including the National Environmental Policy Act (NEPA) and the Clean Water Act. I built this knowledge through both my academic training and my professional experience. Through my graduate coursework, I studied how these laws and the documents they require shape environmental decisions. At the Alliance for Global Water Adaptation, I reviewed and analyzed national policies, plans, and regulatory frameworks for wetland and water management. With Oregon Sea Grant, I worked with federal and state agencies, including U.S. Customs and Border Protection and USDA, and worked through the regulations and guidance that shape how they prevent the spread of invasive species. Across this work, I have read, analyzed, and interpreted regulatory documents and guidance, and turned them into clear, practical direction.",
+      "topics": [
+        "Clean Water Act",
+        "NEPA and environmental review",
+        "Wetland regulation and permitting",
+        "Water quality standards",
+        "Biosecurity and import regulations",
+        "Regulatory document review and analysis",
+        "Environmental policy analysis"
+      ]
     },
     {
       "id": "modeling",
@@ -440,7 +460,8 @@
       "areas": [
         "adaptation",
         "policy",
-        "water"
+        "water",
+        "compliance"
       ],
       "bullets": [
         "Led research and policy recommendations on adaptation and mitigation in the water sector",
@@ -456,7 +477,8 @@
       "areas": [
         "water",
         "mitigation",
-        "policy"
+        "policy",
+        "compliance"
       ],
       "link": "https://sdg.iisd.org/news/agwa-wetlands-international-brief-on-mitigation-potential-of-wetlands/",
       "bullets": [
@@ -580,7 +602,8 @@
       "areas": [
         "communities",
         "policy",
-        "academic"
+        "academic",
+        "compliance"
       ],
       "bullets": [
         "Co-designed, delivered, and evaluated Don't Pack a Pest for Academic Travelers, a national outreach program to stop university travelers from unknowingly carrying invasive species across borders",
