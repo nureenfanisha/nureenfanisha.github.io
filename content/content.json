@@ -155,15 +155,16 @@
       "slug": "environmental-analysis-and-modeling",
       "name": "Environmental Analysis and Modeling",
       "short": "System dynamics, agent-based, and hydrologic modeling, scenario analysis, and data analysis.",
-      "summary": "I use quantitative analysis and modeling to understand how water, ecosystems, and people shape each other over time, and to test what decisions will do before they are made. My core tool is system dynamics: for my doctoral research I built a model of an ecologically critical wetland in Bangladesh that couples hydrology with land use, agriculture, and livelihoods under climate and management scenarios. Earlier, I analyzed how climate, hydrology, river morphology, and water quality relate in Bangladesh's rivers. I also teach graduate courses in environmental analysis and sustainability assessment.",
+      "summary": "As a hydrologist by training, I apply a range of environmental analysis and modeling tools to study environmental issues, including GIS and remote sensing, hydrologic modeling, systems modeling, and climate models. I often use these tools together, with a particular focus on scenario analysis that can inform decision-making and the formulation of policy and practice. For my doctoral research, I built a system dynamics model of an ecologically critical wetland in Bangladesh that couples hydrology with land use, agriculture, and livelihoods under climate and management scenarios.",
       "topics": [
         "System dynamics modeling (Vensim)",
         "Agent-based modeling",
         "Hydrologic and water balance modeling",
         "Numerical modeling",
+        "Climate model analysis",
         "Scenario and policy analysis",
         "Statistical and data analysis",
-        "GIS and large datasets",
+        "GIS and remote sensing",
         "Coupled human–natural systems",
         "Sustainability assessment"
       ],
