@@ -15,7 +15,7 @@ P = DATA["person"]
 AREAS = {a["id"]: a for a in DATA["areas"]}
 ITEMS = DATA["items"]
 BY_ID = {i["id"]: i for i in ITEMS}
-TYPE_LABEL = {"course": "Courses", "work": "Projects and experience", "pub": "Publications and reports", "talk": "Speaking and engagement"}
+TYPE_LABEL = {"course": "Relevant courses", "work": "Relevant projects and experiences", "pub": "Publications and reports", "talk": "Speaking and engagement"}
 TYPE_SHORT = {"course": "Course", "work": "Project", "pub": "Publication", "talk": "Speaking"}
 
 e = html.escape
