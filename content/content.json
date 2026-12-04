@@ -3,7 +3,7 @@
     "name": "Nureen Faiza Anisha",
     "title": "Environmental scientist · Climate, water, and sustainability",
     "tagline": "Bridging environmental science, policy, and practice.",
-    "summary": "I'm an environmental scientist with more than ten years of experience across environment, climate, water, and sustainability, grounded in science and engineering. I have worked in environmental management, planning, policy, and on-the-ground action with communities, governments, development organizations, think tanks, and businesses in the United States and across Asia, Africa, South America, and Oceania. I believe that working on environmental challenges requires understanding both the science and the social, economic, and community realities on the ground. My work primarily focuses on the scientific understanding of environmental issues, and on designing and delivering solutions that are evidence-based and work for the communities who live with them. I'm finishing my PhD in Environmental Sciences at Oregon State University and am actively seeking a full-time position.",
+    "summary": "I'm an environmental scientist with more than ten years of experience across environment, climate, water, and sustainability, grounded in science and engineering. I have worked in environmental management, planning, policy, and on-the-ground action with communities, governments, development organizations, think tanks, and businesses in the United States and across Asia, Africa, South America, and Oceania. Through this work, I bring experience solving problems at many scales, from local communities to national and global policy, with an analytical, systems-based approach. I combine academic training with varied, hands-on experience in freshwater and wetland systems, and I am used to working across very different settings and partners. Freshwater systems such as rivers, wetlands, and floodplains can either store carbon or release greenhouse gases, depending on how they are managed. Our work has helped bring freshwater greenhouse gas emissions into environmental planning around the world, including the Kunming-Montreal Global Biodiversity Framework. I believe that working on environmental challenges requires understanding both the science and the social, economic, and community realities on the ground. My work primarily focuses on the scientific understanding of environmental issues, and on designing and delivering solutions that are evidence-based and work for the communities who live with them. I'm finishing my PhD in Environmental Sciences at Oregon State University and am actively seeking a full-time position.",
     "location": "Based in Oregon, USA · willing to relocate",
     "email": "nureen.anisha2905@gmail.com",
     "linkedin": "https://www.linkedin.com/in/nureen-faiza-anisha-2b6716a1/",
@@ -49,8 +49,8 @@
       "Emissions reduction, net-zero pathways, nature-based solutions, and climate risk, for organizations as well as landscapes."
     ],
     [
-      "Science-informed decision-making",
-      "I analyze complex environmental data, models, and research, and translate them into clear options, trade-offs, and recommendations that decision-makers and managers can act on."
+      "Science-informed decisions and regulatory compliance",
+      "I understand, interpret, and apply environmental regulations and compliance documents, including NEPA, CEQA, the Clean Water Act (NPDES, Section 404), Section 408, the Endangered Species Act, SPCC, FRP, SWPPP, RMP, ERP/EAP, hazardous waste plans, NSPS, and NESHAP. I translate science and data into clear options and decisions that meet them, drawing on both professional experience and academic training."
     ],
     [
       "Project management and research design",
@@ -59,10 +59,6 @@
     [
       "Environmental policy and planning",
       "Management plans and policy guidance with governments, development banks, international organizations, and NGOs, pairing the technical science with the social side of putting solutions into practice."
-    ],
-    [
-      "Environmental regulation and compliance",
-      "Working fluency in the Clean Water Act, NEPA, and the documents they require, from academic training and professional work with agencies, applied to environmental review, permitting, and compliance support."
     ]
   ],
   "highlights": [
@@ -158,16 +154,18 @@
       "id": "compliance",
       "slug": "environmental-regulation-and-compliance",
       "name": "Environmental Regulation and Compliance",
-      "short": "Clean Water Act, NEPA, environmental review, and regulatory analysis.",
-      "summary": "I am fluent in the environmental regulations and documents that guide how projects are planned, permitted, and reviewed, including the National Environmental Policy Act (NEPA) and the Clean Water Act. I built this knowledge through both my academic training and my professional experience. Through my graduate coursework, I studied how these laws and the documents they require shape environmental decisions. At the Alliance for Global Water Adaptation, I reviewed and analyzed national policies, plans, and regulatory frameworks for wetland and water management. With Oregon Sea Grant, I worked with federal and state agencies, including U.S. Customs and Border Protection and USDA, and worked through the regulations and guidance that shape how they prevent the spread of invasive species. Across this work, I have read, analyzed, and interpreted regulatory documents and guidance, and turned them into clear, practical direction.",
+      "short": "NEPA, CEQA, Clean Water Act, permits, and compliance plans.",
+      "summary": "I know and understand the environmental laws, permits, and compliance documents that guide how projects are planned, permitted, and operated, and I can interpret and apply them. These include the National Environmental Policy Act (NEPA), the California Environmental Quality Act (CEQA), the Clean Water Act (including NPDES and Section 404 permits), Section 408 permissions, and the Endangered Species Act. They also include the plans that facilities must prepare and keep, such as Spill Prevention, Control, and Countermeasure (SPCC) plans, Facility Response Plans (FRPs), Stormwater Pollution Prevention Plans (SWPPPs), Risk Management Plans (RMPs), emergency response and action plans (ERPs/EAPs), and hazardous waste plans, as well as air quality standards such as NSPS and NESHAP. I built this knowledge through both my academic training and my professional experience. Through my graduate coursework, I studied how these laws and the documents they require shape environmental decisions. At the Alliance for Global Water Adaptation, I reviewed and analyzed national policies, plans, and regulatory frameworks for wetland and water management. With Oregon Sea Grant, I worked with federal and state agencies, including U.S. Customs and Border Protection and USDA, and worked through the regulations and guidance that shape how they prevent the spread of invasive species. Across this work, I have read, analyzed, and interpreted regulatory documents and guidance, and turned them into clear, practical direction.",
       "topics": [
-        "Clean Water Act",
-        "NEPA and environmental review",
-        "Wetland regulation and permitting",
-        "Water quality standards",
+        "NEPA and CEQA environmental review",
+        "Clean Water Act: NPDES, Section 404, Section 408",
+        "Endangered Species Act",
+        "Spill and emergency plans: SPCC, FRP, ERP/EAP",
+        "Stormwater (SWPPP) and Risk Management Plans (RMP)",
+        "Air quality standards: NSPS and NESHAP",
+        "Hazardous waste plans",
         "Biosecurity and import regulations",
-        "Regulatory document review and analysis",
-        "Environmental policy analysis"
+        "Regulatory document review and analysis"
       ]
     },
     {
