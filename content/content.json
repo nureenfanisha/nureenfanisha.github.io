@@ -50,11 +50,11 @@
     ],
     [
       "Sustainability and climate strategy",
-      "Emissions reduction, net-zero pathways, nature-based solutions, and climate risk analysis."
+      "Emissions reduction; Scope 1, 2, and 3 emissions; greenhouse gas accounting; life cycle analysis; net-zero pathways; nature-based solutions; and climate risk analysis."
     ],
     [
       "Interpretation and application of policies, protocols, and regulations",
-      "U.S. environmental laws and permits, including NEPA, CEQA, the Clean Water Act (NPDES and Section 404), Section 408 of the Rivers and Harbors Act, the Endangered Species Act, and related federal and state regulations; compliance plans such as SPCC, FRP, SWPPP, RMP, ERP/EAP, and hazardous waste plans; and air quality standards (NSPS, NESHAP). International frameworks, including Nationally Determined Contributions (NDCs), National Adaptation Plans (NAPs), the Paris Agreement, the Ramsar Convention, and the Kunming-Montreal Global Biodiversity Framework."
+      "U.S.: NEPA, CEQA, the Clean Water Act (NPDES and Section 404), Section 408 of the Rivers and Harbors Act, the Endangered Species Act, and related federal and state regulations, including SPCC and other compliance plans and protocols.\n\nInternational: Nationally Determined Contributions (NDCs), National Adaptation Plans (NAPs), the Paris Agreement, the Ramsar Convention, and the Kunming-Montreal Global Biodiversity Framework."
     ],
     [
       "Evidence-based decision-making and planning",
@@ -158,16 +158,15 @@
       "id": "compliance",
       "slug": "environmental-regulation-and-compliance",
       "name": "Environmental Regulation and Compliance",
-      "short": "NEPA, CEQA, Clean Water Act, permits, and compliance plans.",
-      "summary": "I know and understand the environmental laws, permits, and compliance documents that guide how projects are planned, permitted, and operated, and I can interpret and apply them. These include the National Environmental Policy Act (NEPA), the California Environmental Quality Act (CEQA), the Clean Water Act (including NPDES and Section 404 permits), Section 408 permissions, and the Endangered Species Act. They also include the plans that facilities must prepare and keep, such as Spill Prevention, Control, and Countermeasure (SPCC) plans, Facility Response Plans (FRPs), Stormwater Pollution Prevention Plans (SWPPPs), Risk Management Plans (RMPs), emergency response and action plans (ERPs/EAPs), and hazardous waste plans, as well as air quality standards such as NSPS and NESHAP. I built this knowledge through both my academic training and my professional experience. Through my graduate coursework, I studied how these laws and the documents they require shape environmental decisions. At the Alliance for Global Water Adaptation, I reviewed and analyzed national policies, plans, and regulatory frameworks for wetland and water management. With Oregon Sea Grant, I worked with federal and state agencies, including U.S. Customs and Border Protection and USDA, and worked through the regulations and guidance that shape how they prevent the spread of invasive species. Across this work, I have read, analyzed, and interpreted regulatory documents and guidance, and turned them into clear, practical direction.",
+      "short": "NEPA, CEQA, Clean Water Act, Endangered Species Act, and compliance plans.",
+      "summary": "I know and understand the environmental laws, permits, and compliance documents that guide how projects are planned, permitted, and operated, and I can interpret and apply them. These include the National Environmental Policy Act (NEPA), the California Environmental Quality Act (CEQA), the Clean Water Act (including NPDES and Section 404 permits), Section 408 permissions, and the Endangered Species Act. They also include Spill Prevention, Control, and Countermeasure (SPCC) plans and other compliance plans and protocols, as well as international frameworks such as Nationally Determined Contributions (NDCs) and National Adaptation Plans (NAPs). I built this knowledge through both my academic training and my professional experience. Through my graduate coursework, I studied how these laws and the documents they require shape environmental decisions. At the Alliance for Global Water Adaptation, I reviewed and analyzed national policies, plans, and regulatory frameworks for wetland and water management. With Oregon Sea Grant, I worked with federal and state agencies, including U.S. Customs and Border Protection and USDA, and worked through the regulations and guidance that shape how they prevent the spread of invasive species. Across this work, I have read, analyzed, and interpreted regulatory documents and guidance, and turned them into clear, practical direction.",
       "topics": [
         "NEPA and CEQA environmental review",
-        "Clean Water Act: NPDES, Section 404, Section 408",
+        "Clean Water Act: NPDES and Section 404",
+        "Rivers and Harbors Act Section 408",
         "Endangered Species Act",
-        "Spill and emergency plans: SPCC, FRP, ERP/EAP",
-        "Stormwater (SWPPP) and Risk Management Plans (RMP)",
-        "Air quality standards: NSPS and NESHAP",
-        "Hazardous waste plans",
+        "SPCC and other compliance plans",
+        "International frameworks: NDCs and NAPs",
         "Biosecurity and import regulations",
         "Regulatory document review and analysis"
       ]

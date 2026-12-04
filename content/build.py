@@ -127,7 +127,7 @@ def area_cards(exclude=None):
 
 def build_home():
     stats = "".join(f'<div class="stat"><b>{e(n)}</b><span>{e(t)}</span></div>' for n, t in DATA["stats"])
-    caps = "".join(f'<details class="cap"><summary><h3>{e(t)}</h3></summary><p>{e(x)}</p></details>' for t, x in DATA["capabilities"])
+    caps = "".join(f'<details class="cap"><summary><h3>{e(t)}</h3></summary>' + "".join(f"<p>{e(y)}</p>" for y in x.split(chr(10)+chr(10))) + '</details>' for t, x in DATA["capabilities"])
     hl = "".join(
         f'<li><span class="kind">{TYPE_SHORT[BY_ID[i]["type"]]} · {e(BY_ID[i]["years"])}</span>'
         + (f'<a href="{e(BY_ID[i]["link"])}">{e(BY_ID[i]["title"])} ↗</a>' if BY_ID[i].get("link") else e(BY_ID[i]["title"]))
