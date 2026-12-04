@@ -208,7 +208,7 @@ def build_area(a):
   <div class="{'area-grid' if photo else ''}">
   <div>
   <h1>{e(a['name'])}</h1>
-  <p class="lead">{e(a['summary'])}</p>
+  {"".join(f'<p class="lead">{e(x)}</p>' for x in a['summary'].split(chr(10)+chr(10)))}
   </div>
   {photo}
   </div>

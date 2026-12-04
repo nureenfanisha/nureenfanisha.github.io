@@ -156,19 +156,19 @@
     },
     {
       "id": "compliance",
-      "slug": "environmental-regulation-and-compliance",
-      "name": "Environmental Regulation and Compliance",
-      "short": "NEPA, CEQA, Clean Water Act, Endangered Species Act, and compliance plans.",
-      "summary": "I know and understand the environmental laws, permits, and compliance documents that guide how projects are planned, permitted, and operated, and I can interpret and apply them. These include the National Environmental Policy Act (NEPA), the California Environmental Quality Act (CEQA), the Clean Water Act (including NPDES and Section 404 permits), Section 408 permissions, and the Endangered Species Act. They also include Spill Prevention, Control, and Countermeasure (SPCC) plans and other compliance plans and protocols, as well as international frameworks such as Nationally Determined Contributions (NDCs) and National Adaptation Plans (NAPs). I built this knowledge through both my academic training and my professional experience. Through my graduate coursework, I studied how these laws and the documents they require shape environmental decisions. At the Alliance for Global Water Adaptation, I reviewed and analyzed national policies, plans, and regulatory frameworks for wetland and water management. With Oregon Sea Grant, I worked with federal and state agencies, including U.S. Customs and Border Protection and USDA, and worked through the regulations and guidance that shape how they prevent the spread of invasive species. Across this work, I have read, analyzed, and interpreted regulatory documents and guidance, and turned them into clear, practical direction.",
+      "slug": "environmental-policy-protocols-and-regulations",
+      "name": "Environmental Policy, Protocols, and Regulations",
+      "short": "NEPA, Clean Water Act, Endangered Species Act, and international frameworks such as NDCs and NAPs.",
+      "summary": "I am trained to read, understand, interpret, and apply environmental laws, permits, regulations, and compliance documents, and to integrate them into project planning and decision-making. I have worked with the National Environmental Policy Act (NEPA), the Clean Water Act (including NPDES and Section 404), Section 408 of the Rivers and Harbors Act, and the Endangered Species Act, and I can work across other federal and state regulations and legislation. Because I understand the science behind these requirements, I can interpret what they mean for a specific project and turn them into clear, practical steps.\n\nInternationally, I have worked extensively with climate and environmental frameworks and protocols, including Nationally Determined Contributions (NDCs) and National Adaptation Plans (NAPs), analyzing how countries build water, wetlands, and freshwater emissions into their national commitments.\n\nIn my work, I have collaborated with organizations whose work depends on this kind of regulatory and policy knowledge: U.S. Customs and Border Protection, USDA, the U.S. Forest Service, and state departments of agriculture through Oregon Sea Grant, and wetland and river basin authorities, managers, and practitioners on the sustainable management of freshwater systems for emission reduction.",
       "topics": [
         "NEPA and CEQA environmental review",
         "Clean Water Act: NPDES and Section 404",
         "Rivers and Harbors Act Section 408",
         "Endangered Species Act",
-        "SPCC and other compliance plans",
+        "Federal and state regulations and compliance plans",
         "International frameworks: NDCs and NAPs",
         "Biosecurity and import regulations",
-        "Regulatory document review and analysis"
+        "Integrating regulations into decision-making"
       ]
     },
     {
@@ -260,7 +260,8 @@
         "mitigation",
         "policy",
         "adaptation",
-        "communities"
+        "communities",
+        "compliance"
       ],
       "bullets": [
         "Help wetland managers, planners, and governments manage wetlands and floodplains to reduce greenhouse gas emissions",
@@ -310,7 +311,8 @@
         "mitigation",
         "water",
         "policy",
-        "modeling"
+        "modeling",
+        "compliance"
       ],
       "bullets": [
         "Led an international team of scientists researching greenhouse gas emissions from freshwater systems",
@@ -496,7 +498,8 @@
       "areas": [
         "water",
         "adaptation",
-        "policy"
+        "policy",
+        "compliance"
       ],
       "link": "https://siwi.org/publications/foundations-for-source-to-sea-management-toolkit",
       "bullets": [
@@ -639,7 +642,8 @@
         "mitigation",
         "water",
         "policy",
-        "academic"
+        "academic",
+        "compliance"
       ],
       "link": "https://siwi.org/wp-content/uploads/2022/11/the-essential-drop-to-reach-net-zero_chapter-5.pdf"
     },
@@ -668,7 +672,8 @@
       "areas": [
         "water",
         "mitigation",
-        "policy"
+        "policy",
+        "compliance"
       ],
       "link": "https://www.wetlands.org/publication/locking-carbon-in-wetlands/"
     },
@@ -696,7 +701,8 @@
       "areas": [
         "water",
         "adaptation",
-        "policy"
+        "policy",
+        "compliance"
       ]
     },
     {
