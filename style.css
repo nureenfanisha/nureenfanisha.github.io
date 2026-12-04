@@ -27,6 +27,7 @@ section.alt{background:var(--alt)}
 .id-card{display:flex;flex-direction:column;align-items:center;text-align:center}
 .id{margin-top:22px;font-size:15px;line-height:1.5}
 .id b{display:block;font:500 20px var(--serif);color:var(--ink)}
+.id .role{display:block;font-weight:600;color:var(--accent)} .id .role+.aff{margin-top:8px}
 .id .aff{margin:4px 0 0;color:var(--muted)} .id .aff span{display:block}
 .id .links{margin:10px 0 0} .id .links a{display:block;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
 .id .links a:hover{text-decoration:underline}
@@ -155,3 +156,5 @@ footer .avail{font-size:18px;max-width:60ch;margin:0 0 18px}
 .contact-list li{display:flex;gap:14px}
 .contact-list span{width:84px;flex:none;opacity:.6;font-size:14px;text-transform:uppercase;letter-spacing:.08em;padding-top:2px}
 footer .contact-list a{margin:0}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

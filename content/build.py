@@ -102,7 +102,9 @@ def portrait():
 def id_block():
     aff = "".join(f"<span>{e(x)}</span>" for x in P.get("affiliation", []))
     li = P["linkedin"].rstrip("/").split("linkedin.com/")[-1]
-    return (f'<div class="id"><b>{e(P["name"])}</b><p class="aff">{aff}</p>'
+    return (f'<div class="id"><b>{e(P["name"])}</b>'
+            + "".join(f'<span class="role">{e(x)}</span>' for x in P.get("role", []))
+            + f'<p class="aff">{aff}</p>'
             f'<p class="links"><a href="mailto:{e(P["email"])}">{e(P["email"])}</a>'
             f'<a href="tel:+1{e(P["phone"].replace("-", ""))}">{e(P["phone"])}</a>'
             f'<a href="{e(P["linkedin"])}">LinkedIn</a>'
@@ -146,9 +148,8 @@ def build_home():
   </div>
   <div>
     <p class="open"><a href="#contact">{e(P['open_badge'])}</a></p>
-    <p class="eyebrow">{e(P['title'])}</p>
-    <h1>{e(P['tagline'])}</h1>
-    <p class="lead">{e(P['summary'])}</p>
+    <h1 class="sr-only">{e(P['name'])}</h1>
+    {"".join(f'<p class="lead">{e(x)}</p>' for x in P['summary'].split(chr(10)+chr(10)))}
     <p class="actions"><a class="btn primary" href="#areas">Explore my work</a><a class="btn" href="{e(P['linkedin'])}">LinkedIn</a></p>
   </div>
 </div></section>
@@ -184,7 +185,7 @@ def build_home():
 </div></section>
 </main>"""
     (ROOT / "index.html").write_text(
-        page(f"{P['name']}: {P['title']}", P["summary"], body), encoding="utf-8")
+        page(f"{P['name']}: {P['title']}", P["summary"].replace(chr(10)+chr(10), " "), body), encoding="utf-8")
 
 
 def build_area(a):
